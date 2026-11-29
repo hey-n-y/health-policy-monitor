@@ -1,6 +1,134 @@
 {
  "items": [
   {
+   "q": "notice",
+   "t": "2026년 하반기 기관생명윤리위원회 평가·인증(재인증) 결과 공고",
+   "s": "보건복지부",
+   "su": "https://www.mohw.go.kr",
+   "d": "2026-11-27",
+   "l": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&act=view&list_no=1492687&tag=&nPage=1"
+  },
+  {
+   "q": "notice",
+   "t": "응급의료기관 재지정에 따른 「포괄 2차 종합병원 지원사업」관련 안내",
+   "s": "건강보험심사평가원",
+   "su": "https://www.hira.or.kr",
+   "d": "2026-11-27",
+   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12366&pageIndex=1&pageIndex2=1"
+  },
+  {
+   "q": "notice",
+   "t": "「심사지침」신설 및 개정 안내(건강보험심사평가원 공고 제2026-269호)",
+   "s": "건강보험심사평가원",
+   "su": "https://www.hira.or.kr",
+   "d": "2026-11-27",
+   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12365&pageIndex=1&pageIndex2=1"
+  },
+  {
+   "q": "notice",
+   "t": "[청구방법] 고시 제2026-241호 「요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령」 일부개정",
+   "s": "건강보험심사평가원",
+   "su": "https://www.hira.or.kr",
+   "d": "2026-11-27",
+   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12364&pageIndex=1&pageIndex2=1"
+  },
+  {
+   "q": "notice",
+   "t": "Lumasiran sodium 주사제(품명:옥스루모주) 성과평가 운영계획 안내",
+   "s": "건강보험심사평가원",
+   "su": "https://www.hira.or.kr",
+   "d": "2026-11-27",
+   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12362&pageIndex=1&pageIndex2=1"
+  },
+  {
+   "q": "notice",
+   "t": "[약제] 고시 제2026-242호 요양급여의 적용기준 및 방법에 관한 세부사항 안내",
+   "s": "건강보험심사평가원",
+   "su": "https://www.hira.or.kr",
+   "d": "2026-11-27",
+   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12361&pageIndex=1&pageIndex2=1"
+  },
+  {
+   "q": "notice",
+   "t": "첩약 시범사업 한약재 제품코드 (2026.11.)",
+   "s": "건강보험심사평가원",
+   "su": "https://www.hira.or.kr",
+   "d": "2026-11-27",
+   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12360&pageIndex=1&pageIndex2=1"
+  },
+  {
+   "q": "notice",
+   "t": "[요양비] 중증 소아·청소년 재가치료기기 준요양기관 등록 및 운영 기준 등에 관한 공고",
+   "s": "국민건강보험공단",
+   "su": "https://www.nhis.or.kr",
+   "d": "2026-11-27",
+   "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015419"
+  },
+  {
+   "q": "notice",
+   "t": "[요양비] 양압기 치료서비스 준요양기관 등록 및 운영 기준 등에 관한 공고",
+   "s": "국민건강보험공단",
+   "su": "https://www.nhis.or.kr",
+   "d": "2026-11-27",
+   "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015418"
+  },
+  {
+   "q": "notice",
+   "t": "[요양비] 기침유발기 치료서비스 준요양기관 등록 및 운영 기준 등에 관한 공고",
+   "s": "국민건강보험공단",
+   "su": "https://www.nhis.or.kr",
+   "d": "2026-11-27",
+   "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015417"
+  },
+  {
+   "q": "notice",
+   "t": "[요양비] 인공호흡기 치료서비스 준요양기관 등록 및 운영 기준 등에 관한 공고",
+   "s": "국민건강보험공단",
+   "su": "https://www.nhis.or.kr",
+   "d": "2026-11-27",
+   "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015416"
+  },
+  {
+   "q": "notice",
+   "t": "[요양비] 산소치료서비스 준요양기관 등록 및 운영 기준 등에 관한 공고",
+   "s": "국민건강보험공단",
+   "su": "https://www.nhis.or.kr",
+   "d": "2026-11-27",
+   "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015415"
+  },
+  {
+   "q": "notice",
+   "t": "[요양비] 자가도뇨 소모성 재료 준요양기관 등록 및 운영 기준 등에 관한 공고",
+   "s": "국민건강보험공단",
+   "su": "https://www.nhis.or.kr",
+   "d": "2026-11-27",
+   "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015414"
+  },
+  {
+   "q": "notice",
+   "t": "[요양비] 당뇨병 관리기기 준요양기관 등록 및 운영 기준 등에 관한 공고",
+   "s": "국민건강보험공단",
+   "su": "https://www.nhis.or.kr",
+   "d": "2026-11-27",
+   "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015413"
+  },
+  {
+   "q": "notice",
+   "t": "[요양비] 당뇨병 소모성 재료 준요양기관 등록 및 운영 기준 등에 관한 공고",
+   "s": "국민건강보험공단",
+   "su": "https://www.nhis.or.kr",
+   "d": "2026-11-27",
+   "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015412"
+  },
+  {
+   "q": "notice",
+   "t": "[요양비] 자동복막투석 소모성 재료 준요양기관 등록 및 운영 기준 등에 관한 공고",
+   "s": "국민건강보험공단",
+   "su": "https://www.nhis.or.kr",
+   "d": "2026-11-27",
+   "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015411"
+  },
+  {
    "q": "fee",
    "t": "새해 의료기관 진찰료 지각변동…의원급 초진료, 종합병원 '역전현상' - 뉴스더보이스헬스케어",
    "s": "뉴스더보이스헬스케어",
@@ -385,134 +513,6 @@
    "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9meGwtMXFkbGFWT1JPanNFZDV6S2NuZFdwWGhJbjhsSlhyb1BGa0U4Q2s0RC1TY2RraWNPTmhKa3BYSzZDaHVtUnFqbERuMTBpV1FSbXZlWUdXTng2TWVJVGhUYk1FdHc2aUlz?oc=5"
   },
   {
-   "q": "notice",
-   "t": "2026년 하반기 기관생명윤리위원회 평가·인증(재인증) 결과 공고",
-   "s": "보건복지부",
-   "su": "https://www.mohw.go.kr",
-   "d": "2026-11-27",
-   "l": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&act=view&list_no=1492687&tag=&nPage=1"
-  },
-  {
-   "q": "notice",
-   "t": "응급의료기관 재지정에 따른 「포괄 2차 종합병원 지원사업」관련 안내",
-   "s": "건강보험심사평가원",
-   "su": "https://www.hira.or.kr",
-   "d": "2026-11-27",
-   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12366&pageIndex=1&pageIndex2=1"
-  },
-  {
-   "q": "notice",
-   "t": "「심사지침」신설 및 개정 안내(건강보험심사평가원 공고 제2026-269호)",
-   "s": "건강보험심사평가원",
-   "su": "https://www.hira.or.kr",
-   "d": "2026-11-27",
-   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12365&pageIndex=1&pageIndex2=1"
-  },
-  {
-   "q": "notice",
-   "t": "[청구방법] 고시 제2026-241호 「요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령」 일부개정",
-   "s": "건강보험심사평가원",
-   "su": "https://www.hira.or.kr",
-   "d": "2026-11-27",
-   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12364&pageIndex=1&pageIndex2=1"
-  },
-  {
-   "q": "notice",
-   "t": "Lumasiran sodium 주사제(품명:옥스루모주) 성과평가 운영계획 안내",
-   "s": "건강보험심사평가원",
-   "su": "https://www.hira.or.kr",
-   "d": "2026-11-27",
-   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12362&pageIndex=1&pageIndex2=1"
-  },
-  {
-   "q": "notice",
-   "t": "[약제] 고시 제2026-242호 요양급여의 적용기준 및 방법에 관한 세부사항 안내",
-   "s": "건강보험심사평가원",
-   "su": "https://www.hira.or.kr",
-   "d": "2026-11-27",
-   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12361&pageIndex=1&pageIndex2=1"
-  },
-  {
-   "q": "notice",
-   "t": "첩약 시범사업 한약재 제품코드 (2026.11.)",
-   "s": "건강보험심사평가원",
-   "su": "https://www.hira.or.kr",
-   "d": "2026-11-27",
-   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12360&pageIndex=1&pageIndex2=1"
-  },
-  {
-   "q": "notice",
-   "t": "[요양비] 중증 소아·청소년 재가치료기기 준요양기관 등록 및 운영 기준 등에 관한 공고",
-   "s": "국민건강보험공단",
-   "su": "https://www.nhis.or.kr",
-   "d": "2026-11-27",
-   "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015419"
-  },
-  {
-   "q": "notice",
-   "t": "[요양비] 양압기 치료서비스 준요양기관 등록 및 운영 기준 등에 관한 공고",
-   "s": "국민건강보험공단",
-   "su": "https://www.nhis.or.kr",
-   "d": "2026-11-27",
-   "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015418"
-  },
-  {
-   "q": "notice",
-   "t": "[요양비] 기침유발기 치료서비스 준요양기관 등록 및 운영 기준 등에 관한 공고",
-   "s": "국민건강보험공단",
-   "su": "https://www.nhis.or.kr",
-   "d": "2026-11-27",
-   "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015417"
-  },
-  {
-   "q": "notice",
-   "t": "[요양비] 인공호흡기 치료서비스 준요양기관 등록 및 운영 기준 등에 관한 공고",
-   "s": "국민건강보험공단",
-   "su": "https://www.nhis.or.kr",
-   "d": "2026-11-27",
-   "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015416"
-  },
-  {
-   "q": "notice",
-   "t": "[요양비] 산소치료서비스 준요양기관 등록 및 운영 기준 등에 관한 공고",
-   "s": "국민건강보험공단",
-   "su": "https://www.nhis.or.kr",
-   "d": "2026-11-27",
-   "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015415"
-  },
-  {
-   "q": "notice",
-   "t": "[요양비] 자가도뇨 소모성 재료 준요양기관 등록 및 운영 기준 등에 관한 공고",
-   "s": "국민건강보험공단",
-   "su": "https://www.nhis.or.kr",
-   "d": "2026-11-27",
-   "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015414"
-  },
-  {
-   "q": "notice",
-   "t": "[요양비] 당뇨병 관리기기 준요양기관 등록 및 운영 기준 등에 관한 공고",
-   "s": "국민건강보험공단",
-   "su": "https://www.nhis.or.kr",
-   "d": "2026-11-27",
-   "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015413"
-  },
-  {
-   "q": "notice",
-   "t": "[요양비] 당뇨병 소모성 재료 준요양기관 등록 및 운영 기준 등에 관한 공고",
-   "s": "국민건강보험공단",
-   "su": "https://www.nhis.or.kr",
-   "d": "2026-11-27",
-   "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015412"
-  },
-  {
-   "q": "notice",
-   "t": "[요양비] 자동복막투석 소모성 재료 준요양기관 등록 및 운영 기준 등에 관한 공고",
-   "s": "국민건강보험공단",
-   "su": "https://www.nhis.or.kr",
-   "d": "2026-11-27",
-   "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015411"
-  },
-  {
    "q": "chronic",
    "t": "엔지티비 모바일 사이트, 기사상세페이지, 전남광주 광산구, 고혈압·당뇨병 등록관리사업 개편 !! - www.ngtv.tv",
    "s": "www.ngtv.tv",
@@ -785,6 +785,30 @@
    "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1SbUE0WU1RRG1XM0g1VEhabnRMb1V6ZHBnMnpwc2RlbFBiRkduY0FzX2hkdzhaWFkzdnlvTmdiN1h6TU5OOG1zNmNqWmFSNHFDYW9XWEtyenJhX3lB?oc=5"
   },
   {
+   "q": "notice",
+   "t": "2027년도 노인실명예방관리 사업 수행기관 공모",
+   "s": "보건복지부",
+   "su": "https://www.mohw.go.kr",
+   "d": "2026-11-25",
+   "l": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&act=view&list_no=1492660&tag=&nPage=1"
+  },
+  {
+   "q": "notice",
+   "t": "2027년도 노인 무릎인공관절 수술 지원 사업 수행기관 공모",
+   "s": "보건복지부",
+   "su": "https://www.mohw.go.kr",
+   "d": "2026-11-25",
+   "l": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&act=view&list_no=1492659&tag=&nPage=1"
+  },
+  {
+   "q": "notice",
+   "t": "「2주기 3차 암 적정성 평가」 온라인 의견수렴 안내",
+   "s": "건강보험심사평가원",
+   "su": "https://www.hira.or.kr",
+   "d": "2026-11-25",
+   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12357&pageIndex=1&pageIndex2=1"
+  },
+  {
    "q": "chronic",
    "t": "여수시, 고혈압·당뇨병 등록환자 의료비 지원 연말 종료 - 여수시청",
    "s": "여수시청",
@@ -929,30 +953,6 @@
    "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SUlhqTVMxU05uVDJpX3ZMcnY0ejBxaFU3NTRVVXctRlNPTkRlZVl3d0VnLThWS3Q2MVpOMHQtcnhiZjRpYkp5WG9fa3BvRi0tUjNwNkVNaGVZckU4Qnd0SVhoMW4?oc=5"
   },
   {
-   "q": "notice",
-   "t": "2027년도 노인실명예방관리 사업 수행기관 공모",
-   "s": "보건복지부",
-   "su": "https://www.mohw.go.kr",
-   "d": "2026-11-25",
-   "l": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&act=view&list_no=1492660&tag=&nPage=1"
-  },
-  {
-   "q": "notice",
-   "t": "2027년도 노인 무릎인공관절 수술 지원 사업 수행기관 공모",
-   "s": "보건복지부",
-   "su": "https://www.mohw.go.kr",
-   "d": "2026-11-25",
-   "l": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&act=view&list_no=1492659&tag=&nPage=1"
-  },
-  {
-   "q": "notice",
-   "t": "「2주기 3차 암 적정성 평가」 온라인 의견수렴 안내",
-   "s": "건강보험심사평가원",
-   "su": "https://www.hira.or.kr",
-   "d": "2026-11-25",
-   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12357&pageIndex=1&pageIndex2=1"
-  },
-  {
    "q": "council",
    "t": "질병청, 다발-계통 위축 등 희귀질환 77개 신규 지정 - 메디포뉴스",
    "s": "메디포뉴스",
@@ -1073,6 +1073,62 @@
    "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwNU1ndnRJRktYVHRZa1JyMzl2Nnp5ZUhnMTh5NVhqT3FDdks5T2EyemgxdjBHaDJzWm5oRjJfZmRaUHZaLTJyQzNkbFd1UEtWWFZreTc2S3I4cWlpMkpETzRRWWQ3eVJhdnBCRHR2OA?oc=5"
   },
   {
+   "q": "notice",
+   "t": "2027년 정신질환자 공공후견활동 법인 지정 공모",
+   "s": "보건복지부",
+   "su": "https://www.mohw.go.kr",
+   "d": "2026-11-24",
+   "l": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&act=view&list_no=1492644&tag=&nPage=1"
+  },
+  {
+   "q": "notice",
+   "t": "2027년 정신질환자 공공후견사업단 공모",
+   "s": "보건복지부",
+   "su": "https://www.mohw.go.kr",
+   "d": "2026-11-24",
+   "l": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&act=view&list_no=1492643&tag=&nPage=1"
+  },
+  {
+   "q": "notice",
+   "t": "2027년 정신질환자 절차조력지원 사업단 공모",
+   "s": "보건복지부",
+   "su": "https://www.mohw.go.kr",
+   "d": "2026-11-24",
+   "l": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&act=view&list_no=1492642&tag=&nPage=1"
+  },
+  {
+   "q": "notice",
+   "t": "2027년도 영유아 사전예방적 건강관리(미숙아 지속관리 시범사업)사업 수행기관 공모 ..",
+   "s": "보건복지부",
+   "su": "https://www.mohw.go.kr",
+   "d": "2026-11-24",
+   "l": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&act=view&list_no=1492640&tag=&nPage=1"
+  },
+  {
+   "q": "notice",
+   "t": "「건강보험 수가 구조 혁신방안」 수가 개편 온라인 설명회 개최 안내",
+   "s": "건강보험심사평가원",
+   "su": "https://www.hira.or.kr",
+   "d": "2026-11-24",
+   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12356&pageIndex=1&pageIndex2=1"
+  },
+  {
+   "q": "notice",
+   "t": "[행위] 고시 제2026-236호「건강보험 행위 급여ㆍ비급여 목록표 및 급여 상대가치점수」일부개정",
+   "s": "건강보험심사평가원",
+   "su": "https://www.hira.or.kr",
+   "d": "2026-11-24",
+   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12355&pageIndex=1&pageIndex2=1"
+  },
+  {
+   "q": "notice",
+   "t": "[행위] 고시 제2026-238호 「건강보험 행위 급여·비급여 목록표 및 급여 상대가치점수」 일부개정",
+   "s": "건강보험심사평가원",
+   "su": "https://www.hira.or.kr",
+   "d": "2026-11-24",
+   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12354&pageIndex=1&pageIndex2=1"
+  },
+  {
    "q": "reform",
    "t": "복지부, 특수의료장비 설치기준 개선 필요성 공감…품질관리 체계 개편 우선 추진 - MEDI:GATE NEWS",
    "s": "MEDI:GATE NEWS",
@@ -1135,62 +1191,6 @@
    "su": "https://www.dailymedi.com",
    "d": "2026-11-24",
    "l": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ibDFBRTBNR0pWLWZtWHBGcHBWeUpqZkl1dHhXZ0taZmVLa0Joc1Z3dkgxdUF2Q0p5czZpVmZBcnBsTVloQ1p0ajdpSTYtankyOFIyQ3FyQVlyX0lsd001NGRfTlp5ZXEzTzVIT0dLbG9ES2V4?oc=5"
-  },
-  {
-   "q": "notice",
-   "t": "2027년 정신질환자 공공후견활동 법인 지정 공모",
-   "s": "보건복지부",
-   "su": "https://www.mohw.go.kr",
-   "d": "2026-11-24",
-   "l": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&act=view&list_no=1492644&tag=&nPage=1"
-  },
-  {
-   "q": "notice",
-   "t": "2027년 정신질환자 공공후견사업단 공모",
-   "s": "보건복지부",
-   "su": "https://www.mohw.go.kr",
-   "d": "2026-11-24",
-   "l": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&act=view&list_no=1492643&tag=&nPage=1"
-  },
-  {
-   "q": "notice",
-   "t": "2027년 정신질환자 절차조력지원 사업단 공모",
-   "s": "보건복지부",
-   "su": "https://www.mohw.go.kr",
-   "d": "2026-11-24",
-   "l": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&act=view&list_no=1492642&tag=&nPage=1"
-  },
-  {
-   "q": "notice",
-   "t": "2027년도 영유아 사전예방적 건강관리(미숙아 지속관리 시범사업)사업 수행기관 공모 ..",
-   "s": "보건복지부",
-   "su": "https://www.mohw.go.kr",
-   "d": "2026-11-24",
-   "l": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&act=view&list_no=1492640&tag=&nPage=1"
-  },
-  {
-   "q": "notice",
-   "t": "「건강보험 수가 구조 혁신방안」 수가 개편 온라인 설명회 개최 안내",
-   "s": "건강보험심사평가원",
-   "su": "https://www.hira.or.kr",
-   "d": "2026-11-24",
-   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12356&pageIndex=1&pageIndex2=1"
-  },
-  {
-   "q": "notice",
-   "t": "[행위] 고시 제2026-236호「건강보험 행위 급여ㆍ비급여 목록표 및 급여 상대가치점수」일부개정",
-   "s": "건강보험심사평가원",
-   "su": "https://www.hira.or.kr",
-   "d": "2026-11-24",
-   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12355&pageIndex=1&pageIndex2=1"
-  },
-  {
-   "q": "notice",
-   "t": "[행위] 고시 제2026-238호 「건강보험 행위 급여·비급여 목록표 및 급여 상대가치점수」 일부개정",
-   "s": "건강보험심사평가원",
-   "su": "https://www.hira.or.kr",
-   "d": "2026-11-24",
-   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12354&pageIndex=1&pageIndex2=1"
   },
   {
    "q": "council",
@@ -1297,6 +1297,14 @@
    "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zenBaUVF1bEpFNlhOT20wV3R6cEVkRmg3Y1FURFM5ZlNCZHhmMGJwUmhNQ0hHTm5BRnRKTGY0NUc2VnBUTF9mT25mT21UT2xBajhSbkFJN3pCMDdQVW9YaUlXRFBXUTlfbkFVbDN5MA?oc=5"
   },
   {
+   "q": "notice",
+   "t": "2027년 군인 금연지원서비스 민간위탁사업 수행기관 공모",
+   "s": "보건복지부",
+   "su": "https://www.mohw.go.kr",
+   "d": "2026-11-23",
+   "l": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&act=view&list_no=1492636&tag=&nPage=1"
+  },
+  {
    "q": "fee",
    "t": "내년 지역·필수의료에 2.7조 투입…검체·CT·MRI 2.6조 감축 - 청년의사",
    "s": "청년의사",
@@ -1391,14 +1399,6 @@
    "su": "https://www.bosa.co.kr",
    "d": "2026-11-23",
    "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nYjFzYjlKRTkzd3hnNUs2YnNYSjR3b09nLWc5Z0NuY2xLNFVCaHB6V0VFUjRYYlMyNTgtSHVFQmlGZXBOWF9WeDNSY1Q5TnRfZTd0YWhVZkZ1Q0kxRGNNMEIyamhZM0UtWGc?oc=5"
-  },
-  {
-   "q": "notice",
-   "t": "2027년 군인 금연지원서비스 민간위탁사업 수행기관 공모",
-   "s": "보건복지부",
-   "su": "https://www.mohw.go.kr",
-   "d": "2026-11-23",
-   "l": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&act=view&list_no=1492636&tag=&nPage=1"
   },
   {
    "q": "council",
@@ -3201,13 +3201,15 @@
    "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42blZRWWFXZzJCODZnTTBQZ3hrZGY0XzM1d2ZldV9HTkNCb2hWWlROMnBDUHRyUE8wYk5WM1h5d3AwOXduZ1hsM1RzTHJuRFFRX1NBQjlKQ0FMMWJOV2RLOFlDUUNBdnlxY1BNMw?oc=5"
   }
  ],
- "updatedAt": "2026-11-28T00:56:14.519Z",
+ "updatedAt": "2026-11-29T00:52:31.790Z",
  "source": "auto",
  "queries": 33,
- "failed": 3,
+ "failed": 33,
  "errors": [
-  "임상결과 분석관리료 고시 → HTTP 429",
-  "검체검사 위수탁 고시 개정 → HTTP 429",
-  "비대면진료 관리료 가산 폐지 건정심 → HTTP 429"
+  "2027 수가 협상 환산지수 → HTTP 503",
+  "2027년 수가 인상률 → HTTP 503",
+  "진찰료 입원료 2027 인상 → HTTP 503",
+  "건강보험정책심의위원회 → HTTP 503",
+  "건정심 의결 → HTTP 503"
  ]
 }
