@@ -263,6 +263,88 @@ footer{color:var(--muted);font-size:12px}
 .fbblock details summary{cursor:pointer;font-size:12.5px;color:var(--muted)}
 .fbblock details .fbrel{margin-top:6px}
 #h-posts{width:100%}
+/* 교육자료 만들기·편집 */
+.matbox{border:1.5px solid var(--accent);border-radius:10px;padding:12px;background:var(--panel);gap:10px}
+.mat-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.mat-h b{font-size:14px;color:var(--brand-dark)}
+.mat-h .msm{margin-left:auto;padding:5px 10px;font-size:12.5px;text-decoration:none}
+.mflow{display:inline-flex;gap:4px;align-items:center;font-size:11.5px}
+.mflow span{padding:1px 8px;border-radius:999px;background:var(--soft);color:var(--muted)}
+.mflow span.on{background:var(--accent);color:var(--accent-ink);font-weight:600}
+.mflow span.done.on{background:var(--brand-teal);color:#fff}
+.mat-gen{display:flex;flex-direction:column;gap:6px;background:var(--accent-soft);border-radius:8px;padding:8px 10px}
+.mat-gen textarea{min-height:52px}
+.mtb{display:flex;gap:2px;flex-wrap:wrap;padding:5px 6px;border:1px solid var(--line);border-radius:6px 6px 0 0;background:var(--soft);margin-bottom:-10px}
+.mtb button{border:0;background:transparent;border-radius:5px;min-width:30px;height:28px;padding:0 7px;font-size:13px;color:var(--ink);cursor:pointer}
+.mtb button:hover{background:var(--panel);color:var(--accent)}
+.mtb .sep{width:1px;background:var(--line);margin:4px 3px}
+.mat-title{border:1px solid var(--line);border-top:0;border-bottom:0;padding:10px 14px;font-size:16px;font-weight:600;background:var(--panel);color:var(--ink);margin-bottom:-10px}
+.mat-ed{border:1px solid var(--line);border-radius:0 0 6px 6px;min-height:220px;max-height:520px;overflow:auto;padding:12px 16px;background:var(--panel);outline:none}
+.mat-ed:empty::before{content:attr(data-ph);color:var(--muted)}
+.mat-ed[contenteditable="false"]{background:var(--soft)}
+.doc-body{font-size:14px;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere;color:var(--ink)}
+.doc-body h2{font-size:18px;color:var(--brand-dark);margin:16px 0 6px}
+.doc-body h3{font-size:15.5px;color:var(--brand-dark);margin:14px 0 4px}
+.doc-body p{margin:0 0 8px}
+.doc-body ul,.doc-body ol{margin:0 0 8px;padding-left:22px}
+.doc-body blockquote{margin:0 0 10px;padding:8px 12px;border-left:3px solid var(--brand-teal);background:var(--soft);border-radius:0 6px 6px 0}
+.doc-body a{color:var(--accent)}
+.doc-body table{border-collapse:collapse;width:100%;margin:6px 0 12px;font-size:13px}
+.doc-body th,.doc-body td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+.mat-refs{font-size:13px;display:flex;flex-direction:column;gap:6px}
+.mat-refs ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:2px}
+.mat-refs a{color:var(--accent)}
+.mref-add{display:flex;gap:6px}
+.mref-add input{flex:1;min-width:0;font:inherit;border:1px solid var(--line);border-radius:6px;padding:6px 10px;background:var(--panel);color:var(--ink)}
+.post .mat{border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:var(--soft);display:flex;flex-direction:column;gap:6px}
+.post .mat .mh{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px}
+.post .mat .mh b{color:var(--brand-dark)}
+.post .mat details summary{cursor:pointer;font-size:12.5px;color:var(--accent)}
+.post .mat .doc-body{background:var(--panel);border-radius:6px;padding:10px 14px;margin-top:6px;max-height:560px;overflow:auto}
+/* 참고 파일 */
+.msrc{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.msrc label.btn{cursor:pointer}
+.msrc-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:3px;font-size:12.5px}
+.msrc-list:empty{display:none}
+.msrc-list li{display:flex;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:4px 8px}
+.msrc-list .nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.msrc-list .st{color:var(--muted);white-space:nowrap}
+/* 슬라이드 편집기 */
+.sed{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;align-items:start}
+@media (max-width:760px){ .sed{grid-template-columns:minmax(0,1fr)} .sed-thumbs{flex-direction:row;overflow-x:auto;max-height:none} .sed-th{flex:0 0 130px} }
+.sed-side{display:flex;flex-direction:column;gap:8px;min-width:0}
+.sed-thumbs{display:flex;flex-direction:column;gap:8px;max-height:560px;overflow-y:auto;padding:2px}
+.sed-th{position:relative;border:2px solid var(--line);border-radius:6px;padding:0;background:var(--panel);cursor:pointer;text-align:left}
+.sed-th.on{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
+.sed-th .no{position:absolute;left:4px;top:3px;z-index:2;font-size:10.5px;font-weight:700;background:rgba(17,24,39,.65);color:#fff;border-radius:3px;padding:0 5px}
+.sed-sbtn{display:flex;flex-wrap:wrap;gap:4px}
+.sed-sbtn .btn{padding:4px 8px;font-size:12px}
+.sed-main{display:flex;flex-direction:column;gap:8px;min-width:0}
+.sed-tb{display:flex;gap:2px;flex-wrap:wrap;align-items:center;padding:5px 6px;border:1px solid var(--line);border-radius:6px;background:var(--soft)}
+.sed-tb button{border:0;background:transparent;border-radius:5px;min-width:28px;height:28px;padding:0 7px;font-size:12.5px;color:var(--ink);cursor:pointer}
+.sed-tb button:hover{background:var(--panel);color:var(--accent)}
+.sed-tb button:disabled{opacity:.4;cursor:default}
+.sed-tb .sep{width:1px;height:20px;background:var(--line);margin:0 3px}
+.sed-tb select{font:inherit;font-size:12px;border:1px solid var(--line);border-radius:5px;padding:3px 4px;background:var(--panel);color:var(--ink)}
+.sed-colors{display:inline-flex;gap:3px}
+.sed-colors button{min-width:18px!important;width:18px;height:18px!important;padding:0!important;border-radius:50%!important;background:var(--c)!important;border:1.5px solid var(--line)!important}
+.sed-stage-wrap{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:10px}
+.pslide{position:relative;width:100%;aspect-ratio:16/9;container-type:inline-size;background:#fff;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.18);color:#1B2440;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;line-height:1.3;color-scheme:light}
+.pslide.mini{pointer-events:none}
+.sel-el{position:absolute;box-sizing:border-box;padding:.4cqw .6cqw;overflow:hidden}
+.sel-tx{white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;outline:none;min-height:1em}
+#sedStage:not(.locked) .sel-el{cursor:move}
+#sedStage:not(.locked) .sel-el:hover{outline:1px dashed #9AA8C7}
+.sel-el.on{outline:2px solid #3E71F0!important;overflow:visible}
+.sel-el.editing{cursor:text}
+.sel-rs{position:absolute;right:-6px;bottom:-6px;width:12px;height:12px;border-radius:50%;background:#3E71F0;border:2px solid #fff;cursor:nwse-resize;display:none}
+.sel-el.on .sel-rs{display:block}
+.sed-empty{position:absolute;inset:0;display:grid;place-items:center;color:#8B94AD;font-size:2cqw}
+.sed-note{min-height:54px;font:inherit;font-size:13px;border:1px solid var(--line);border-radius:6px;padding:6px 10px;background:var(--panel);color:var(--ink);resize:vertical}
+.mat-strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin-top:6px}
+.mat-sl{position:relative}
+.mat-sl span{position:absolute;left:4px;top:3px;font-size:10.5px;font-weight:700;background:rgba(17,24,39,.65);color:#fff;border-radius:3px;padding:0 5px}
+.mat-title{margin-bottom:0!important;border-bottom:1px solid var(--line)!important;border-radius:6px}
 .brand h1{color:var(--brand-dark)}
 .purpose{margin:0;font-size:13.5px;color:var(--muted);max-width:80ch}
 .purpose b{color:var(--ink);font-weight:600}
@@ -292,6 +374,10 @@ footer{color:var(--muted);font-size:12px}
 .iss .act li::before{content:"";width:12px;height:12px;border:1.5px solid var(--accent);border-radius:3px;margin-top:4px}
 .iss .act .who{font-size:11.5px;color:var(--muted);white-space:nowrap}
 .iss .open{font-size:12.5px;color:var(--warn)}
+.iss .fresh{font-size:12.5px;border:1px solid var(--warn);background:var(--warn-soft);border-radius:6px;padding:8px 10px}
+.iss .fresh ul{margin:4px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:2px}
+.iss .fresh span{color:var(--muted)}
+.iss .fresh a{text-decoration:none}
 .dday{font-family:var(--font-mono);font-size:12px;font-weight:600;padding:1px 8px;border-radius:4px;background:var(--accent);color:var(--accent-ink)}
 .dday.plan{background:var(--warn-soft);color:var(--warn)}
 /* 영향 매트릭스 */
@@ -315,6 +401,30 @@ table.matrix th.svc,table.matrix td.svc{background:var(--accent-soft)}
 .nbox li a:hover{color:var(--accent);text-decoration:underline}
 .nbox li.new a{font-weight:600}
 .nbox .more{margin:auto 14px 10px;align-self:flex-start;background:none;border:0;color:var(--accent);font-size:12.5px;padding:0;cursor:pointer}
+/* 비대면진료 중개매체 신고·인증 */
+.iss.broker{border-left:4px solid var(--accent)}
+.iss.broker .tbl{margin:0}
+.bfacts td{vertical-align:top;font-size:13px;line-height:1.5}
+.bsrc{font-size:12px;color:var(--accent);text-decoration:none;white-space:nowrap}
+.iss.broker .open ul{margin:4px 0 0;padding-left:18px}
+.blog{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.blog li{display:grid;grid-template-columns:88px minmax(0,1fr);gap:8px;font-size:13px;line-height:1.45}
+.blog li>span:first-child{font-family:var(--font-mono);font-size:11.5px;color:var(--muted);padding-top:1px}
+/* 복지부 원문 점검·대조 */
+.mstrip{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--ok);border-radius:8px;padding:9px 14px;margin:0 0 14px;font-size:13px}
+.mstrip.warn{border-left-color:var(--bad);background:var(--bad-soft)}
+.mstrip a{color:var(--accent);text-decoration:none;font-size:12.5px}
+.mv{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:600;padding:2px 7px;border-radius:4px;white-space:nowrap}
+.mv.ok{background:var(--ok-soft);color:var(--ok)} .mv.cand{background:var(--info-soft);color:var(--info)} .mv.no{background:var(--warn-soft);color:var(--warn)} .mv.bad{background:var(--bad-soft);color:var(--bad)}
+.mvline{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px;font-size:12.5px}
+.mvline a{color:var(--accent);text-decoration:none}
+.mvlist{display:flex;flex-direction:column;gap:8px}
+.mvrow{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:start;font-size:13.5px}
+.mvrow .k{font-size:11.5px;color:var(--muted)}
+.mvrow .src{grid-column:1/-1;font-size:12.5px;color:var(--muted)}
+.mvrow .src a{color:var(--accent);text-decoration:none}
+#mohwAll .row .meta .b{font-size:11.5px;color:var(--muted)}
+#mohwAll .row.dim{opacity:.62}
 /* Watch banner */
 .watch{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--warn);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;margin-bottom:10px}
 .watch.hit{border-left-color:var(--bad);background:var(--bad-soft)}
@@ -367,7 +477,7 @@ table.matrix th.svc,table.matrix td.svc{background:var(--accent-soft)}
   </div>
   <a href="#notices" data-route="notices"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg>실무 정보<span class="n" id="nNotices"></span></a>
   <a href="#news" data-route="news"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>뉴스 동향<span class="n" id="nNews"></span></a>
-  <a href="#factcheck" data-route="factcheck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/><path d="M8 11l2 2 4-4"/></svg>팩트체크</a>
+  <a href="#factcheck" data-route="factcheck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/><path d="M8 11l2 2 4-4"/></svg>팩트체크<span class="n" id="nFact"></span></a>
 </nav>
 <main class="content">
   <div class="notice" id="notice" hidden></div>
@@ -376,6 +486,7 @@ table.matrix th.svc,table.matrix td.svc{background:var(--accent-soft)}
 <!-- ===== 페이지: 대시보드 ===== -->
 <div class="page" data-page="dashboard">
   <p class="purpose">국가사업·의료 법령·건강보험 제도 변경을 분석해 <b>웰체크 서비스 적용 영향</b>과 <b>현장 의료기관 영향</b>을 함께 보고, 시행 전에 준비할 대응 방향을 정리합니다.</p>
+  <div class="mstrip" id="mohwStrip"></div>
 
   <section aria-labelledby="h-time">
     <h2 id="h-time">시행 일정 <small>오늘 기준 D-day · 확정과 예정을 구분</small></h2>
@@ -385,6 +496,11 @@ table.matrix th.svc,table.matrix td.svc{background:var(--accent-soft)}
   <section aria-labelledby="h-issue">
     <h2 id="h-issue">선제 대응 과제 <small>무엇이 바뀌나 → 의료기관 영향 → 웰체크 영향 → 대응 방향</small></h2>
     <div class="issues" id="issues"></div>
+  </section>
+
+  <section aria-labelledby="h-broker" id="broker-sec">
+    <h2 id="h-broker">비대면진료 중개매체 신고·인증 <small>개정 의료법 시행(2026.12.24)에 따른 플랫폼 신고제·인증제 · 복지부 원문 기준 정리</small></h2>
+    <div id="broker"></div>
   </section>
 
   <section aria-labelledby="h-matrix">
@@ -468,6 +584,57 @@ table.matrix th.svc,table.matrix td.svc{background:var(--accent-soft)}
             <div class="field"><label for="postEduDate">교육 진행일</label><input id="postEduDate" type="date"></div>
             <div class="field"><label>게시일</label><input id="postDate" type="text" readonly aria-readonly="true"><span class="hint">올린 날이 자동으로 기록됩니다</span></div>
             <div class="field wide"><label for="postSummary">간략 내용</label><textarea id="postSummary" placeholder="교육 목적, 핵심 내용, 결정·후속 조치"></textarea></div>
+            <!-- 교육자료 만들기·편집 (슬라이드): 참고 파일 → Claude 초안 → 슬라이드 편집 → 편집완료 → PPTX -->
+            <div class="field wide matbox" id="matBox">
+              <div class="mat-h"><b>교육자료 만들기·편집 (슬라이드)</b><span class="mflow" id="matFlow"></span></div>
+              <div class="mat-gen">
+                <div class="msrc">
+                  <label class="btn ghost2" for="matSrcIn">참고 파일 올리기</label>
+                  <input type="file" id="matSrcIn" multiple hidden accept=".pdf,.docx,.pptx,.txt,.md,.csv,.png,.jpg,.jpeg,.webp,.gif">
+                  <span class="hint">PDF·Word·PowerPoint·텍스트·이미지 파일의 내용을 읽어 초안에 반영합니다. 여기로 끌어다 놓아도 됩니다.</span>
+                </div>
+                <ul class="msrc-list" id="matSrcList"></ul>
+                <textarea id="matNeed" placeholder="자료에 꼭 들어갈 내용·대상·분량 (예: 의원 원장 대상 10분 교육, 청구 방법 변경 중심, 10장 내외)"></textarea>
+                <div class="erow"><button type="button" class="btn" id="matGen">Claude로 초안 만들기</button><span class="hint" id="matGenMsg">올린 파일, 관련 기획 항목·근거 자료, 정책 분석을 바탕으로 슬라이드 초안을 만듭니다.</span></div>
+              </div>
+              <input id="matTitle" class="mat-title" placeholder="교육자료 제목" aria-label="교육자료 제목">
+              <div class="sed" id="sed">
+                <div class="sed-side">
+                  <div class="sed-thumbs" id="sedThumbs" aria-label="슬라이드 목록"></div>
+                  <div class="sed-sbtn">
+                    <button type="button" class="btn ghost2" id="sedAddSlide">+ 슬라이드</button>
+                    <button type="button" class="btn ghost2" id="sedDupSlide">복제</button>
+                    <button type="button" class="btn ghost2" id="sedUp" aria-label="앞으로">↑</button>
+                    <button type="button" class="btn ghost2" id="sedDown" aria-label="뒤로">↓</button>
+                    <button type="button" class="btn ghost2" id="sedDelSlide" style="color:var(--bad)">삭제</button>
+                  </div>
+                </div>
+                <div class="sed-main">
+                  <div class="sed-tb" role="toolbar" aria-label="슬라이드 편집 도구">
+                    <button type="button" data-sed="addText">+ 텍스트 상자</button>
+                    <button type="button" data-sed="addBox">+ 색 상자</button><span class="sep"></span>
+                    <button type="button" data-sed="smaller" title="글자 작게">가−</button>
+                    <button type="button" data-sed="bigger" title="글자 크게">가+</button>
+                    <button type="button" data-sed="bold" title="굵게"><b>B</b></button><span class="sep"></span>
+                    <span class="sed-colors" aria-label="글자색">
+                      <button type="button" data-color="ink" title="검정" style="--c:#1B2440"></button><button type="button" data-color="navy" title="남색" style="--c:#113694"></button><button type="button" data-color="blue" title="파랑" style="--c:#3E71F0"></button><button type="button" data-color="teal" title="청록" style="--c:#20C4A0"></button><button type="button" data-color="red" title="빨강" style="--c:#C93A3A"></button><button type="button" data-color="white" title="흰색" style="--c:#FFFFFF"></button>
+                    </span><span class="sep"></span>
+                    <button type="button" data-sed="left" title="왼쪽 정렬">좌</button><button type="button" data-sed="center" title="가운데 정렬">중</button><button type="button" data-sed="right" title="오른쪽 정렬">우</button><span class="sep"></span>
+                    <select id="sedFill" aria-label="상자 배경"><option value="">배경 없음</option><option value="soft">연회색</option><option value="bluesoft">연파랑</option><option value="teal">청록</option><option value="navy">남색</option><option value="blue">파랑</option></select>
+                    <button type="button" data-sed="front" title="맨 앞으로">앞</button><button type="button" data-sed="back" title="맨 뒤로">뒤</button>
+                    <button type="button" data-sed="delEl" style="color:var(--bad)">요소 삭제</button>
+                  </div>
+                  <div class="sed-stage-wrap"><div class="pslide" id="sedStage" tabindex="0" aria-label="슬라이드 편집 화면"></div></div>
+                  <div class="hint">상자를 끌어 옮기고, 오른쪽 아래 점으로 크기를 바꿉니다. 두 번 누르면 글을 고칠 수 있습니다. Delete 키로 선택한 상자를 지웁니다.</div>
+                  <textarea id="sedNote" class="sed-note" placeholder="발표자 메모 (PPTX의 슬라이드 노트로 들어갑니다)"></textarea>
+                </div>
+              </div>
+              <div class="mat-refs"><b>참고문헌 · 출처</b><ul id="matRefs"></ul>
+                <div class="mref-add"><input id="matRefIn" placeholder="직접 추가: 문헌 제목 또는 링크 주소"><button type="button" class="btn ghost2" id="matRefAdd">추가</button></div></div>
+              <div class="erow"><button type="button" class="btn" id="matDone">편집완료</button><button type="button" class="btn ghost2" id="matReopen" hidden>편집중으로 되돌리기</button>
+                <button type="button" class="btn ghost2" id="matPptx">PPTX로 내려받기</button>
+                <span class="hint">편집완료한 자료는 게시물에서 슬라이드로 보고 PPTX로 내려받을 수 있습니다.</span></div>
+            </div>
             <div class="field wide" id="postFileWrap"><label for="postFiles">교육자료 파일</label><input id="postFiles" type="file" multiple accept=".pdf,.png,.jpg,.jpeg,.gif,.webp,.mp4,.webm,.txt,.md,.csv,.json">
               <span class="hint">PDF·이미지·동영상·텍스트 파일, 한 파일 20MB까지. PPT·한글·워드는 PDF로 저장해 올리거나 아래 링크로 첨부해 주세요.</span></div>
             <div class="field wide"><label for="postLinks">참고 링크</label><textarea id="postLinks" placeholder="한 줄에 하나씩 (예: 사내 드라이브 PPT 주소)" style="min-height:56px"></textarea></div>
@@ -549,6 +716,17 @@ table.matrix th.svc,table.matrix td.svc{background:var(--accent-soft)}
     <h2 id="h-notice">기관별 최근 공지 <button type="button" class="chip" id="noticeAll">뉴스 피드에서 전체 보기</button></h2>
     <div class="notices" id="notices"></div>
   </section>
+  <section aria-labelledby="h-mohwall">
+    <h2 id="h-mohwall">보건복지부 게시판 전체 <small>보도자료·보도설명·공지·고시·법령 공포·입법예고·현지조사·포토/현장앨범 · 최근 30일</small></h2>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="복지부 글 범위">
+        <button type="button" id="mAllHealth" aria-pressed="true">보건의료 관련</button>
+        <button type="button" id="mAllAll" aria-pressed="false">전체 (연금·아동 등 포함)</button>
+      </div>
+      <select id="mBoardSel" aria-label="복지부 게시판"><option value="">모든 게시판</option></select>
+    </div>
+    <div id="mohwAll"></div>
+  </section>
 </div>
 
 <!-- ===== 페이지: 뉴스 동향 ===== -->
@@ -579,6 +757,8 @@ table.matrix th.svc,table.matrix td.svc{background:var(--accent-soft)}
         <option value="gov">공식확인</option>
         <option value="cross">교차확인(2개 이상 출처)</option>
         <option value="single">단일보도</option>
+        <option value="mohw">복지부 원문 있음</option>
+        <option value="nomohw">복지부 원문 없음</option>
       </select>
       <input type="search" id="q" placeholder="제목·출처 검색 (예: 환산지수, 특사경)" aria-label="검색">
     </div>
@@ -591,11 +771,22 @@ table.matrix th.svc,table.matrix td.svc{background:var(--accent-soft)}
 <!-- ===== 페이지: 팩트체크 ===== -->
 <div class="page" data-page="factcheck" hidden>
   <h2 class="ptitle">팩트체크</h2>
-  <p class="purpose">보도에 나온 수치와 주장을 정부·공단·심평원 발표, 고시 원문과 대조한 결과입니다. ‘기준 상이’는 보도마다 다른 기준(점수·금액 등)을 써서 숫자가 달라 보이는 경우입니다.</p>
+  <p class="purpose">보도에 나온 수치와 주장을 정부·공단·심평원 발표, 고시 원문과 대조한 결과입니다. <b>최종 검증 기준은 보건복지부 사이트에 올라온 원문</b>입니다. ‘기준 상이’는 보도마다 다른 기준(점수·금액 등)을 써서 숫자가 달라 보이는 경우입니다.</p>
+  <section aria-labelledby="h-mcov">
+    <h2 id="h-mcov">보건복지부 사이트 점검 현황 <small id="mcovMeta">매일 09:00 게시판별로 지난번 읽은 글까지 이어 읽어 누락 여부 확인</small></h2>
+    <div class="tbl"><table>
+      <thead><tr><th style="width:24%">게시판</th><th style="width:18%">마지막 점검</th><th style="width:16%">읽은 범위</th><th style="width:14%">최신 글</th><th>상태</th></tr></thead>
+      <tbody id="mcov"></tbody>
+    </table></div>
+  </section>
+  <section aria-labelledby="h-mver">
+    <h2 id="h-mver">복지부 원문 대조 <small>요약·팩트체크 항목마다 복지부 원문이 있는지 표시 · 자동 대조는 제목 유사도 기준이라 링크를 열어 최종 확인</small></h2>
+    <div id="mver"></div>
+  </section>
   <section aria-labelledby="h-fact">
     <h2 id="h-fact">팩트체크 노트 <small>보도 수치를 공식 출처와 대조한 결과</small></h2>
     <div class="tbl"><table>
-      <thead><tr><th style="width:26%">확인 대상</th><th>확인 결과</th><th style="width:12%">판정</th><th style="width:24%">근거</th></tr></thead>
+      <thead><tr><th style="width:22%">확인 대상</th><th>확인 결과</th><th style="width:11%">판정</th><th style="width:14%">복지부 원문</th><th style="width:20%">근거</th></tr></thead>
       <tbody id="facts"></tbody>
     </table></div>
   </section>
@@ -614,8 +805,12 @@ const CATS = [
   {k:"fee",   name:"2027 수가",    q:["2027 수가 협상 환산지수","2027년 수가 인상률","진찰료 입원료 2027 인상"]},
   {k:"council",name:"건강보험정책심의위원회", q:["건강보험정책심의위원회","건정심 의결"]},
   {k:"reform", name:"개편",        q:["건강보험 수가 개편","보건의료 제도 개편 보건복지부"]},
-  {k:"tele",   name:"비대면진료",  q:["비대면진료 제도화","비대면진료 시행규칙"]},
-  {k:"chronic",name:"만성질환관리료", q:["만성질환관리료","일차의료 만성질환관리"]},
+  {k:"tele",   name:"비대면진료",  q:["비대면진료 제도화","비대면진료 시행규칙","비대면진료 중개매체 신고","비대면진료 플랫폼 인증"]},
+  // ※ 아래 세 가지는 서로 다른 제도 — 섞지 않는다
+  {k:"chronic_pc", name:"일차의료 만성질환관리", q:["일차의료 만성질환관리","만관제 본사업 통합관리료"]},           // 복지부·건보 수가 (2024.9 본사업)
+  {k:"chronic_reg",name:"고혈압·당뇨 등록관리사업", q:["고혈압 당뇨병 등록관리사업","만성질환 통합관리센터 질병관리청"]}, // 질병청·지자체 사업
+  {k:"chronic",    name:"만성질환관리료", q:["만성질환관리료"]},                                                 // 의원급 건강보험 수가 항목
+  {k:"chronic_etc",name:"만성질환(제도 미분류)", q:[]},                                                          // 위 셋 중 어디인지 제목으로 판단이 안 되는 기사
   {k:"mohw",  name:"복지부 제도",  q:["보건복지부 건강보험 제도 개선","보건복지부 고시 개정 건강보험"]},
   {k:"premium",name:"보험료·재정", q:["2027년 건강보험료율","건강보험 재정"]},
   {k:"kha",   name:"병원협회",     q:["대한병원협회"]},
@@ -625,6 +820,7 @@ const CATS = [
   {k:"tech",  name:"의료기사",     q:["임상병리사 OR 방사선사 OR 물리치료사 협회","치과위생사 OR 작업치료사 협회"]},
   {k:"auto",  name:"자동차보험",   q:["자동차보험 진료수가","자동차보험 진료비 심사"]},
   {k:"hira",  name:"심평원·청구",  q:["심평원 청구 심사","요양급여 청구 변경 2027"]},
+  {k:"press",  name:"복지부 보도자료", q:[]},  // 정부 원문: 복지부 보도자료 게시판에서 직접 수집 (건정심 의결 등)
   {k:"notice", name:"실무 정보",   q:[]},  // 복지부·심평원·건보공단 공지사항 (검색어 없이 게시판에서 직접 수집)
   {k:"watch", name:"고시 감시",    q:["임상결과 분석관리료 고시","검체검사 위수탁 고시 개정","검체검사 구분지급 고시","상대가치점수 고시 개정 검체검사","비대면진료 관리료 가산 폐지 건정심","비대면진료 수가 고시","비대면진료 청구 심평원"]},
 ];
@@ -644,7 +840,8 @@ const WATCHES = [{
     "기본 배분 확정 보도: 진단검사 위탁 25%·수탁 45%, 병리 10%·80% (나머지는 조건부 보상)",
     "청구: 위탁기관 일괄청구 유지, 위탁의뢰관리료(A)+수탁검사료(B) PAIR 코드, JS005에 수탁기관 기호·의뢰일·PAIR번호·재위탁 여부 (11.23 보도)",
     "지급: 공단이 수탁검사료를 수탁기관에 직접 지급, 본인부담금은 위탁기관이 수납",
-    "「검체검사 위탁에 관한 기준」 개정안 행정예고(11.16) · 계약현황 신고 11.23~12.18 (1월 청구는 12.31까지 신고 필수)"
+    "「검체검사 위탁에 관한 기준」 개정안 행정예고(11.16, 의견 12.6까지) · 계약현황 신고 11.23~12.18 (1월 청구는 12.31까지 신고 필수)",
+    "11.30 확인: 분석·관리료 세부 고시는 아직 없음 (11.26~27 나온 청구방법 고시 제2026-241호는 고가약 특정내역 MT072 개정으로 무관)"
   ],
   todo:"아직 미확정: 임상결과 분석·관리료의 대상 상병·공유체계 요건·청구코드 · 수탁기관 질관리 평가 지표 · 행정예고 최종 고시"
 },{
@@ -656,7 +853,7 @@ const WATCHES = [{
   known:[
     "개정 의료법·시행령 2026.12.24 시행 (시범사업 → 본사업)",
     "현행: 진찰료·조제료 + 시범사업 관리료 30% 가산",
-    "제도화 후: 관리료 가산 폐지, 진찰료·조제료 100%로 환원 방침 (11월 건정심 의결 예정, 미확인)",
+    "✅ 11.27 제21차 건정심 의결(복지부 보도자료): 일률 30% 가산 삭제, 야간·공휴·토요·소아 가산 적용(중복 가능), 의원 ‘초·재진 비대면 진찰료’·약국 ‘비대면 약제비’, 같은 기관 월 최대 2회, 2027.1 시행 — 남은 것: 연내 고시 원문·청구코드",
     "폐지 시 연 약 120억원 절감 (의료기관 107억 · 약국 13억)",
     "신설 수가·새 청구코드는 아직 보도 없음",
     "시행규칙안: 초진 같은 시·도, 처방 7일(1회 30일), 반기 진료의 30% 이내, 의사 월평균 500건"
@@ -694,19 +891,24 @@ const PINNED = [
   {label:"건강보험정책심의위원회", match:["건강보험정책심의위원회","건정심"]},
   {label:"개편", match:["개편"]},
   {label:"비대면진료", match:["비대면진료","비대면 진료"]},
-  {label:"만성질환관리료", match:["만성질환관리료","만성질환관리","만성질환 관리"]},
+  {label:"중개매체 신고", match:["중개매체","중개업자","플랫폼 인증","플랫폼 신고"]},
+  // 만성질환 세 제도는 키워드도 따로 (서로 섞이지 않게 고유 표현만)
+  {label:"일차의료 만성질환관리", match:["일차의료 만성질환","만관제","통합관리료"]},
+  {label:"고혈압·당뇨 등록관리사업", match:["등록관리사업","등록교육센터","만성질환 통합관리센터","통합관리센터"]},
+  {label:"만성질환관리료", match:["만성질환관리료"]},
 ];
 const pinHit = (it,label) => { const p=PINNED.find(x=>x.label===label); return !!p && p.match.some(m=>it.title.includes(m)); };
 const catName = k => (CATS.find(c=>c.k===(LEGACY[k]||k))||{name:k}).name;
 
 const TIERS = {
-  gov:   {label:"공식기관", names:["보건복지부","대한민국 정책브리핑","국민건강보험공단","건강보험심사평가원","국토교통부","국회","식품의약품안전처","질병관리청"], dom:[/\.go\.kr/,/korea\.kr/,/nhis\.or\.kr/,/hira\.or\.kr/,/assembly/]},
+  gov:   {label:"공식기관", names:["보건복지부","보건복지부(고시·지침)","대한민국 정책브리핑","국민건강보험공단","건강보험심사평가원","국토교통부","국회","식품의약품안전처","질병관리청","한국보건의료정보원"], dom:[/\.go\.kr/,/khis\.kr/,/korea\.kr/,/nhis\.or\.kr/,/hira\.or\.kr/,/assembly/]},
   assoc: {label:"협회·기관지", names:["의협신문","병원신문","간호사신문","약사공론","치의신보","한의신문","의사신문"], dom:[/kha\.or\.kr/,/kma\.org/,/koreanurse/,/kpanet/,/doctorsnews/,/khanews/,/nursenews/,/kpanews/,/dailydental/,/akomnews/,/doctorstimes/]},
   major: {label:"주요 언론", names:["연합뉴스","연합뉴스TV","뉴스1","뉴시스","중앙일보","조선일보","Chosunbiz","동아일보","한겨레","경향신문","서울경제","서울경제TV","매일경제","한국경제","한경매거진","SBS","SBS Biz","KBS","MBC 뉴스","YTN","서울신문","머니투데이","이투데이","아시아경제","파이낸셜뉴스","헤럴드경제","국민일보","세계일보","전자신문","쿠키뉴스","더팩트","노컷뉴스","오마이뉴스"], dom:[]},
   trade: {label:"전문지", names:["청년의사","데일리메디","MEDI:GATE NEWS","메디게이트뉴스","메디칼타임즈","메디파나뉴스","데일리팜","약업신문","히트뉴스","의학신문","메디칼업저버","라포르시안","의약뉴스","팜뉴스","메디포뉴스","후생신보","메디컬투데이","한국의약통신","팍스메디컬뉴스","경기메디뉴스","데일리메디팜","뉴스더보이스헬스케어","코리아헬스로그","메디소비자뉴스","헬스경향","매경헬스","의료&복지뉴스","보험신보","보험저널","팜이데일리","의약일보"], dom:[]},
 };
 function tierOf(s, su){
   s = s||""; su = su||"";
+  if (s.startsWith("보건복지부")) return "gov";
   for (const k of ["gov","assoc","major","trade"]){
     const t = TIERS[k];
     if (t.names.includes(s) || t.dom.some(r=>r.test(su))) return k;
@@ -722,9 +924,11 @@ const SERVICE_PROFILE = "웰체크((주)엠서클): 고혈압·당뇨 등 만성
 // ---------- 시행 일정 (Claude 세션에서 공식자료로 확인, 2026-11-19) ----------
 // d: 날짜(YYYY-MM-DD, 월만 아는 경우 그 달 말일) · approx: 날짜가 '중/상반기' 등 근사치 · st: done(확정) | plan(예정·미확정)
 const TIMELINE = [
-  {d:"2026-11-30", approx:"11월 중", st:"plan", t:"상대가치점수·검체 위·수탁 고시 개정", s:"복지부 예고. 진찰료·입원료 인상, 검체 인하, 구분지급, 조건부 보상 세부 확정", issue:"lab"},
-  {d:"2026-11-30", approx:"11월 중", st:"plan", t:"건정심: 비대면 관리료 30% 가산 폐지 의결", s:"의결 예정 보도만 있음", issue:"tele"},
+  {d:"2026-12-04", st:"done", t:"상대가치점수 개정 고시 제2026-252호 발령 (2027.1.1 시행)", s:"수가 구조 혁신방안·환산지수 연계 점수 조정(검체 점수 인하 포함). 위탁기관 ‘임상결과 분석·관리료’ 신설은 이 고시에 없음 — 별도 고시 대기", issue:"lab"},
+  {d:"2026-11-27", st:"done", t:"제21차 건정심: 비대면 본 수가·포괄수가·도수치료 의결", s:"비대면 30% 가산 삭제·야간 등 가산 적용, 7개 질병군 포괄수가 전면 개정 (2027.1 시행)", issue:"tele"},
+  {d:"2026-12-21", st:"done", t:"건강보험법 하위법령 입법예고 의견 마감", s:"공공정책급여·지역 가산분 본인부담 면제 (2027.1 시행 목표)", issue:"ppay"},
   {d:"2026-12-03", st:"done", t:"심평원 수가 개편 온라인 설명회(청구SW 업체 대상)", s:"지역우대 수가 등 청구 변경 사항. 사전신청 11.24~11.27", issue:"fee"},
+  {d:"2026-12-06", st:"done", t:"「검체검사 위탁에 관한 기준」 개정안 의견 마감", s:"행정예고(11.16) 의견수렴 기한. 재위탁 제한·예외 기준 논의", issue:"lab"},
   {d:"2026-12-18", st:"done", t:"검체 위·수탁 계약현황 신고 집중기간 마감", s:"위탁기관이 보건의료자원통합신고포털에서 신고 (11.23 시작)", issue:"lab"},
   {d:"2026-12-31", st:"done", t:"계약현황 신고 최종 기한 (1월 청구분)", s:"미신고·불일치 시 요양급여비용 지급 차질", issue:"lab"},
   {d:"2026-12-24", st:"done", t:"비대면진료 제도화 시행", s:"개정 의료법·시행령. 초진 같은 시·도, 처방 7일, 반기 30% 한도(시행규칙안)", issue:"tele"},
@@ -732,7 +936,10 @@ const TIMELINE = [
   {d:"2027-01-01", st:"done", t:"검체 수가 인하 · 위·수탁 구분지급 · 조건부 보상 시작", s:"702개 항목 인하, 위탁관리료 폐지, 분석·관리료 1,400원 (2년)", issue:"lab"},
   {d:"2027-01-01", st:"done", t:"건보료율 7.19% 동결 · 장기요양보험료 인상", s:"세대당 월평균 약 1,100원 증가", issue:null},
   {d:"2027-03-31", approx:"3월", st:"done", t:"비수도권 수술·처치 2,740개 10% 가산", s:"종합병원급 이상", issue:"fee"},
+  {d:"2027-06-30", approx:"상반기", st:"plan", t:"[등록관리사업] 만성질환 통합관리센터 신규 지역 공모", s:"질병관리청. 선정 지역은 7월부터 운영", issue:"chronic_reg"},
+  {d:"2027-07-01", st:"plan", t:"[등록관리사업] 신규 지역 만성질환 통합관리센터 운영 시작", s:"대상 전 연령, 이상지질혈증 등 단계적 확대", issue:"chronic_reg"},
   {d:"2027-06-30", approx:"상반기", st:"plan", t:"희귀·중증난치 본인부담 10%→5%", s:"건정심 의결, 세부 시기 미정", issue:null},
+  {d:"2028-01-01", approx:"2028년", st:"plan", t:"[등록관리사업] 기존 19개 센터 → 만성질환 통합관리센터 개편", s:"2027년 말 실적 평가 후 전환", issue:"chronic_reg"},
   {d:"2028-12-31", approx:"2028년 말", st:"plan", t:"위·수탁 조건부 보상 2년 종료 · 재평가", s:"2단계 검사 수가 조정과 함께 재논의", issue:"lab"},
 ];
 
@@ -746,23 +953,65 @@ const ISSUES = [
    actions:[["의원 고객에 계약현황 신고(12.18 집중·12.31 마감) 안내","운영"],["심평원 11.13 온라인 설명회 자료·질의응답 검토","기획"],["고시 공개 즉시 산정 요건을 기능 요건으로 매핑","기획"],["수탁기관(검사센터) 검사결과 연동 방식·API 사전 조사","개발"],["의원용 ‘분석·관리료 산정 지원’ 기능 기획안 작성","기획"],["의원 대상 안내 콘텐츠(바뀌는 점·준비할 것) 준비","운영"]],
    open:"확정 보도(11.23): 위탁기관 일괄청구·공단 구분지급, 기본 배분 25/45(병리 10/80), 계약현황 신고 12.31 마감. 미확정: 분석·관리료 대상 상병·공유체계 요건·청구코드",
    impact:{clinic:"m", hosp:-1, lab:"m", pharm:0, svc:3},
-   refs:[["의학신문 10.28","https://www.bosa.co.kr/news/articleView.html?idxno=3015044"],["심평원 설명회 자료","https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12348"],["메디파나(내과의사회)","https://www.medipana.com/news/articleView.html?idxno=421018"]]},
+   refs:[["복지부 보도자료 10.28 (제19차 건정심, 원문)","https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492342"],["의학신문 10.28","https://www.bosa.co.kr/news/articleView.html?idxno=3015044"],["심평원 설명회 자료","https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12348"],["메디파나(내과의사회)","https://www.medipana.com/news/articleView.html?idxno=421018"]]},
   {id:"tele", title:"비대면진료 제도화 (2026.12.24)", st:"done", d:"2026-12-24", cats:["tele","watch"],
-   what:"시범사업이 본사업으로 바뀜. 초진은 주소지와 같은 시·도, 처방 7일(1회 30일), 의료기관별 반기 30% 한도, 의사 월평균 500건(시행규칙안). 관리료 30% 가산은 폐지 방침(11월 건정심 예정). 중개 플랫폼은 보건의료정보원 신고·인증 대상.",
-   clinic:"가산 폐지로 비대면 건당 수익 감소, 건수 한도·기록·보고 의무 관리 필요. 재진 중심 운영이 유리해짐.",
+   asOf:"2026-12-03",
+   what:"시범사업이 본사업으로 바뀜(의료법 12.24 시행). 【11.27 제21차 건정심 의결】 본 수가는 일률적 비대면 진료 가산 30%를 삭제하고, 대면 진찰료처럼 야간·공휴·토요·소아 등 가산을 적용(중복 가능). 의원은 ‘초·재진 비대면 진찰료’, 약국은 ‘비대면 약제비’로 청구. 환자당 같은 의료기관 월 최대 2회 급여. 연내 고시 개정 후 2027년 1월 시행. 진료 기준(시행규칙안): 초진은 주소지와 같은 시·도, 처방 7일(1회 30일), 반기 30% 한도, 의사 월평균 500건.",
+   clinic:"일률 30% 가산이 없어져 낮 시간 비대면 진료 수익은 줄고, 야간·공휴·토요·소아 진료는 가산이 붙음. 월 2회 한도·건수 한도·기록·보고 의무 관리 필요.",
    service:"기회: 재진 환자의 혈압·혈당 기록이 비대면 재진의 판단 근거가 될 수 있음. 확인 필요: 웰체크가 ‘비대면진료 중개매체’에 해당하는지(해당 시 신고·인증), 처방·약 배송 관련 기능 제한.",
    actions:[["중개매체 해당 여부 법률 검토","법무"],["비대면 재진 시 측정 데이터 공유 화면 검토","기획"],["12.24 전 약관·개인정보처리방침 점검","법무"],["시행규칙 확정본(처방일수·건수 한도) 반영","기획"]],
-   open:"미확정: 관리료 폐지 의결·시행일, 본사업 청구코드, 시행규칙 확정본",
+   open:"확정(11.27 건정심): 30% 가산 삭제·야간 등 가산 적용·월 2회·2027.1 시행. 미확정: 본 수가 고시 원문과 청구코드(연내 고시 예정), 시행규칙 확정본",
    impact:{clinic:-1, hosp:-1, lab:0, pharm:-1, svc:"m"},
-   refs:[["정책브리핑 10.19","https://www.korea.kr/news/policyNewsView.do?newsId=148973762"],["데일리팜 11.12","https://dailypharm.com/user/news/344461"],["의학신문 9.28","https://www.bosa.co.kr/news/articleView.html?idxno=3012809"]]},
-  {id:"chronic", title:"만성질환 관리체계 개편 (일차의료·등록관리사업·관리료 확대)", st:"plan", d:"2027-01-01", cats:["chronic"],
-   what:"고혈압·당뇨 등록관리사업이 전국 단위로 개편되고(질병청), 일차의료 만성질환관리 참여 시 본인부담 20%·포인트 연 8만원 방안이 거론됨. 2027년부터 COPD·천식에 만성질환관리료 적용 보도(단일 보도).",
-   clinic:"참여 의원 확대, 케어플랜·교육상담 등 관리 업무와 보상이 함께 늘어남. 사업이 여러 갈래라 의원이 따라가기 어려움.",
-   service:"핵심 시장. 대상 질환이 COPD·천식으로 넓어지면 기능 확장 검토 대상. 환자 인센티브(포인트)·등록사업 통합 흐름에 맞춘 연계 기회.",
-   actions:[["COPD·천식 관리료 고시 확인 후 확장 범위 판단","기획"],["등록관리사업 개편안 원문 확보","기획"],["사업 참여 의원 대상 파트너십·영업 메시지 정리","사업"]],
-   open:"미확정: COPD·천식 적용 고시, 포인트·본인부담 확정안",
+   refs:[["복지부 보도자료 11.27(원문)","https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492696"],["정책브리핑 10.19","https://www.korea.kr/news/policyNewsView.do?newsId=148973762"],["데일리팜 11.12","https://dailypharm.com/user/news/344461"],["의학신문 9.28","https://www.bosa.co.kr/news/articleView.html?idxno=3012809"]]},
+  {id:"drg", title:"7개 질병군 포괄수가 6년 만에 전면 개정 (2027.1)", st:"done", d:"2027-01-01", cats:["council","fee"], asOf:"2026-12-03",
+   what:"【11.27 제21차 건정심 의결】 수정체 절개술, 편도·아데노이드 절제술, 충수절제술, 서혜·대퇴부 탈장, 항문 수술, 자궁·자궁부속기 수술, 제왕절개술 7개 질병군 포괄수가를 2020년 이후 처음 전면 개정. 연 1,132억 원 추가. 분만·수술·야간·공휴 수가 인상과 지역 우대 수가 반영. 환자가 80%를 따로 내던 절삭기·유착방지제를 포괄수가에 넣어 본인부담 20%로 완화(예: 복강경 충수절제술 환자부담 122만→87만 원). 2028년부터 정기·상시 조정.",
+   clinic:"7개 질병군 수술을 하는 병원·의원(안과·이비인후과·외과·산부인과)은 수가 인상, 치료재료 별도 청구 구조 변경. 청구 프로그램 갱신 필요.",
+   service:"직접 영향 낮음(웰체크 주 대상인 만성질환 관리와 무관). 의원 고객 중 안과·산부인과 등에는 참고 안내 수준.",
+   actions:[["포괄수가 고시 원문 확인 후 관련 의원 고객 안내 여부 판단","운영"]],
+   open:"미확정: 질병군별 고시 금액표(연내 고시)",
+   impact:{clinic:1, hosp:2, lab:0, pharm:0, svc:0},
+   refs:[["복지부 보도자료 11.27(원문)","https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492696"],["제2차관 현장앨범 11.27","https://www.mohw.go.kr/gallery.es?mid=a10607030000&bid=0003&act=view&list_no=380702"]]},
+  {id:"manual", title:"도수치료 관리급여 기준·상대가치점수 개정 (2027.1)", st:"done", d:"2027-01-01", cats:["council"], asOf:"2026-12-03",
+   what:"【11.27 제21차 건정심 의결】 관리급여(’26.7.1. 전환) 도수치료 기준 보완: 새 수술·골절로 추가 치료가 필요하면 연간 인정 횟수(연 15회, 구축·강직 시 9회 추가) 재산정, 6세 미만 사경 환자는 연 최대 48회, 이동·보행이 어려운 마비 환자 등은 재활기능치료와 중복 산정 허용. 가격은 2027 환산지수 변동과 관계없이 43,850원 동일 적용. 연내 고시, 2027.1 시행.",
+   clinic:"도수치료를 하는 의원·병원은 인정 횟수와 중복 산정 기준이 바뀜. 의료계는 핵심 제한이 그대로라며 반발(일부 보도).",
+   service:"직접 영향 없음.",
+   actions:[["고시 원문 확인(참고용)","기획"]],
+   open:"미확정: 고시 원문",
+   impact:{clinic:"m", hosp:"m", lab:0, pharm:0, svc:0},
+   refs:[["복지부 보도자료 11.27(원문)","https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492696"]]},
+  {id:"ppay", title:"공공정책급여 도입·지역 가산분 본인부담 면제 (건강보험법 하위법령 입법예고)", st:"plan", d:"2027-01-01", cats:["mohw","fee"], asOf:"2026-12-03",
+   what:"【11.27 입법예고, 의견 12.21까지】 성과 평가에 따른 진료비 차등 지급 원칙, 필수진료체계 유지를 보상하는 ‘공공정책급여’(공단이 기관과 5년 이내 계약, 심평원이 성과 심사) 도입. 지역 가산분은 환자 본인부담 면제(기본 진료비 본인부담은 그대로). 당원병 환자 혈당검사 소모성 재료 요양비 지원(2027.5.1.). 연내 공포, 2027.1.1 시행 목표.",
+   clinic:"지역 가산을 받는 의료기관은 환자 본인부담이 늘지 않아 안내 부담이 줄어듦. 공공정책급여 대상 기관은 계약·성과평가 대응 필요.",
+   service:"직접 영향 낮음. 본인부담 안내 콘텐츠가 있다면 2027.1 기준 반영 검토.",
+   actions:[["입법예고 원문·의견 마감(12.21) 확인","기획"]],
+   open:"미확정: 공공정책급여 지급 대상 기관, 본인부담 면제 대상 항목 고시",
+   impact:{clinic:1, hosp:1, lab:0, pharm:0, svc:0},
+   refs:[["복지부 보도자료 11.27(원문)","https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492688"]]},
+  // ※ 만성질환 관련 세 과제는 서로 다른 제도 (주관 기관·재원·대상이 다름) — 내용을 섞지 않는다
+  {id:"chronic_pc", title:"[제도①] 일차의료 만성질환관리 (만관제·고혈압·당뇨 통합관리)", st:"done", d:"", cats:["chronic_pc"],
+   what:"보건복지부·건강보험 수가 제도. 2024년 9월 시범사업에서 본사업으로 전환되어 전국 의원에서 시행 중. 참여 의원이 등록 환자에게 포괄평가·계획수립(케어플랜), 점검·평가, 교육·상담, 환자관리를 1년 주기로 제공하고 ‘통합관리료’를 받음. 환자 본인부담 20%, 건강생활실천지원금(연 최대 8만원 상당) 사용 가능. COPD·천식은 본사업 대상에서 빠짐.",
+   clinic:"참여 의원은 케어플랜·교육상담·주기적 관리에 대한 보상을 받지만 행정 부담이 있고, 환자 본인부담·포인트 사용이 어렵다는 지적이 있음.",
+   service:"핵심 연계 제도. 환자의 혈압·혈당 자가측정 기록이 의원의 점검·평가와 환자관리 서비스에 쓰일 수 있어 참여 의원 대상 B2B 기회가 가장 직접적임.",
+   actions:[["참여 의원의 점검·평가·환자관리 업무에 웰체크 기록을 쓰는 화면·리포트 검토","기획"],["건강생활실천지원금과 연계 가능성 검토","사업"],["참여 의원 대상 영업 메시지 정리","사업"]],
+   open:"2027년 이후 개편 계획은 공식 자료 없음. 검체 위·수탁 ‘임상결과 분석·관리료’와 대상 환자가 겹칠 수 있어 두 제도의 관계 확인 필요.",
    impact:{clinic:2, hosp:0, lab:0, pharm:0, svc:3},
-   refs:[["데일리메디 11.17","https://news.google.com/search?q=COPD%20%EC%B2%9C%EC%8B%9D%20%EB%A7%8C%EC%84%B1%EC%A7%88%ED%99%98%EA%B4%80%EB%A6%AC%EB%A3%8C&hl=ko&gl=KR&ceid=KR:ko"],["연합뉴스 10.1","https://news.google.com/search?q=%EA%B3%A0%ED%98%88%EC%95%95%C2%B7%EB%8B%B9%EB%87%A8%20%EB%93%B1%EB%A1%9D%EC%82%AC%EC%97%85%20%EA%B0%9C%ED%8E%B8%20%EC%A7%88%EB%B3%91%EC%B2%AD&hl=ko&gl=KR&ceid=KR:ko"]]},
+   refs:[["청년의사(본사업 차이)","http://www.docdocdoc.co.kr/news/articleView.html?idxno=3020473"],["의협신문(통합관리료 신설)","https://www.doctorsnews.co.kr/news/articleView.html?idxno=154894"],["복지부 사업 지침","https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1483265&act=view"]]},
+  {id:"chronic_reg", title:"[제도②] 고혈압·당뇨병 등록관리사업 → 만성질환 통합관리센터 (질병관리청)", st:"plan", d:"2027-07-01", cats:["chronic_reg"],
+   what:"질병관리청·지자체 사업(건강보험 수가 아님). 현재 19개 지역 등록교육센터 운영. 2027년은 전환 준비 기간(명칭·교육·상담·알림 서비스 유지), 신규 지역은 2027년 상반기 공모 후 7월부터 ‘만성질환 통합관리센터’ 운영, 2028년부터 기존 센터도 통합관리센터로 개편. 대상은 30세 이상 → 전 연령, 이상지질혈증 등 질환 단계적 확대. 기존 등록환자 의료비 지원은 건강생활실천지원금 방식으로 전환(질병청: 의료비 지원 중단 아님).",
+   clinic:"사업 지역 의원은 환자 등록·리콜·교육 연계 방식이 바뀜. 노인 등록환자에게 의료비 지원 방식 변경을 안내해야 함.",
+   service:"지자체·보건소(B2G) 사업 기회. 통합관리센터의 알림·교육·상담 서비스와 연계 가능. 신규 지역 공모(2027 상반기)가 진입 시점.",
+   actions:[["2027 상반기 신규 지역 공모 일정 모니터링","사업"],["기존 19개 지역 센터·지자체 협력 가능성 검토","사업"],["등록환자 의료비 지원 방식 변경 안내 콘텐츠 검토","운영"]],
+   open:"쟁점: 2027년 ‘고혈압·당뇨병 등록관리 예산 52억 전액 삭감’ 보도(11월, 복수 매체) — 질병청은 등록환자 의료비 지원이 중단되는 것은 아니라고 설명. 미확정: 신규 지역 수, 예산 규모, 지원금 전환 세부",
+   impact:{clinic:"m", hosp:0, lab:0, pharm:0, svc:2},
+   refs:[["이투데이(통합센터 2028 전환)","https://www.etoday.co.kr/news/view/2644777"],["메디컬월드뉴스","https://medicalworldnews.co.kr/m/view.php?idx=1510978297&mcode=m292ksm"]]},
+  {id:"chronic", title:"[제도③] 만성질환관리료 대상 확대 (COPD·천식 추진)", st:"plan", d:"", cats:["chronic"],
+   what:"의원급 건강보험 수가 항목인 ‘만성질환관리료’ 대상에 호흡기질환(COPD·천식)을 넣는 방안을 복지부가 추진 중. 적용 시기는 보도마다 다름(‘11월부터’ vs ‘내년부터’). 중증 COPD 산정특례, 호흡기질환 교육·상담 수가 시범사업은 별개로 검토 중. 일차의료 만성질환관리(만관제)의 통합관리료와는 다른 수가임.",
+   clinic:"COPD·천식 환자를 보는 의원은 관리료를 새로 산정할 수 있게 됨(확정 시).",
+   service:"현재 웰체크 주 대상(고혈압·당뇨) 밖의 질환. 확정되면 호흡기질환 관리 기능을 검토할지 판단 필요.",
+   actions:[["만성질환관리료 대상 확대 고시·시행일 확인","기획"],["호흡기질환 지원 여부 사업 판단","사업"]],
+   open:"미확정: 고시·시행일(11월 vs 2027년 보도 상충), 산정 기준",
+   impact:{clinic:1, hosp:0, lab:0, pharm:0, svc:1},
+   refs:[["메디팜스투데이(호흡기 교육·상담 수가 추진)","https://www.apsk.co.kr/news/articleView.html?idxno=540737"],["데일리메디 11.17","https://news.google.com/search?q=COPD%20%EC%B2%9C%EC%8B%9D%20%EB%A7%8C%EC%84%B1%EC%A7%88%ED%99%98%EA%B4%80%EB%A6%AC%EB%A3%8C&hl=ko&gl=KR&ceid=KR:ko"]]},
   {id:"fee", title:"2027 수가 개편: 진찰·입원 보상 강화, 검사 보상 축소", st:"done", d:"2027-01-01", cats:["fee","council"],
    what:"환산지수 평균 1.65%(의원 96.5원). 지역·필수의료 2.7조 선투입: 의원 초진 상대가치 6%·재진 4%, 입원료 7~10%, 중증수술 20%, 인구감소지역 5% 가산. 재원은 검체·CT·MRI 2.6조 인하.",
    clinic:"의원 초진 18,840→21,210원, 성인 본인부담 5,650→6,330원. 진찰 위주 의원은 유리, 검사 비중이 큰 의원은 상쇄 여부 점검 필요.",
@@ -805,6 +1054,7 @@ function renderIssues(){
     const n=ddayOf(x.d);
     const w = WATCHES.find(w=>w.id===({lab:"consign-cond", tele:"telemed-fee"})[x.id]);
     const rel = w ? watchRelated(w).concat(watchHits(w)).slice(0,3) : [];
+    const fresh = issueNews(x);
     return `<article class="iss" id="issue-${x.id}">
       <div class="top"><span class="dday ${x.st==="plan"?"plan":""}">${x.d?ddayLabel(n):"일정 미정"}</span>
         <span class="badge ${x.st==="plan"?"b-single":"b-gov"}">${x.st==="plan"?"예정·미확정":"확정"}</span>
@@ -823,10 +1073,24 @@ function renderIssues(){
         }).join("")}</ul></div>
       ${canPlan ? (()=>{ const own=plans.filter(p=>p.issue===x.id); return own.length?`<div class="plinks">웰체크 기획 항목 ${own.length}건 · ${PLAN_STATUS.map(([k,n])=>{const c=own.filter(p=>p.status===k).length; return c?`${n} ${c}`:""}).filter(Boolean).join(" · ")} <a href="#planning" data-goissue="${x.id}">보기 →</a></div>`:""; })() : ""}
       ${x.open?`<div class="open">${esc(x.open)}</div>`:""}
+      ${fresh.list.length?`<div class="fresh"><b>📰 카드 정리(${esc(fresh.since)}) 이후 새 소식 ${fresh.total}건</b> — 정부 결정이 있으면 카드 내용 갱신이 필요합니다
+        <ul>${fresh.list.map(it=>`<li><span>${esc(it.d)} · ${esc(it.s)}${it.tier==="gov"?" · <b>정부 원문</b>":""}</span> <a href="${esc(safeUrl(it.l))}" target="_blank" rel="noopener">${esc(it.title)} ↗</a></li>`).join("")}</ul></div>`:""}
       ${rel.length?`<div class="refs">${rel.map(it=>`<a href="${esc(safeUrl(it.l))}" target="_blank" rel="noopener">[기관 공지] ${esc(it.title)} ↗</a>`).join("")}</div>`:""}
       <div class="refs">${x.refs.map(([nm,u])=>`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${esc(nm)} ↗</a>`).join("")}</div>
+      <div class="mvline">${mvHtml(claimMohw(x.title, x.refs, null), true)}</div>
     </article>`;
   }).join("");
+}
+// 카드를 마지막으로 정리한 날(asOf) 이후 들어온 관련 소식 — 정부 원문을 맨 위로
+const ISSUE_ASOF_DEFAULT = "2026-11-26";
+function issueNews(x){
+  const kws = (typeof ISSUE_KW!=="undefined" && ISSUE_KW[x.id]) || [];
+  const since = x.asOf || ISSUE_ASOF_DEFAULT;
+  if (!kws.length) return {since, total:0, list:[]};
+  const rank = {gov:0, assoc:1, major:2, trade:3, other:4};
+  const hit = items.filter(it=>it.d > since && kws.some(k=>it.title.includes(k)));
+  hit.sort((a,b)=>(rank[a.tier]-rank[b.tier]) || b.d.localeCompare(a.d));
+  return {since, total:hit.length, list:hit.slice(0,3)};
 }
 function renderMatrix(){
   const t=$("matrix"); if(!t) return;
@@ -1023,6 +1287,13 @@ function postCard(o){
       <span class="when">게시 ${esc(o.postedAt||"-")} · 교육 ${o.eduDate?`${esc(o.eduDate)} <b>${dd>0?ddayLabel(dd):dd===0?"오늘":"완료"}</b>`:"미정"}</span></div>
     ${p?`<div class="meta"><span class="cat">${esc(statusName(p.status))}</span> ${esc(p.title)}</div>`:""}
     ${o.summary?`<p>${esc(o.summary)}</p>`:""}
+    ${o.material && ((o.material.slides||[]).length||o.material.html||o.material.title) ? `<div class="mat"><div class="mh">📘 <b>${esc(o.material.title||"교육자료")}</b>
+        <span class="badge ${o.material.status==="done"?"b-gov":"b-single"}">${o.material.status==="done"?"편집완료":"편집중"}</span>
+        ${(o.material.slides||[]).length?`<span class="muted">슬라이드 ${o.material.slides.length}장</span>`:""}
+        ${(o.material.slides||[]).length ? `<button type="button" class="linkbtn" data-matdl="${o.id}">PPTX 내려받기</button>` : ""}
+        <button type="button" class="linkbtn" data-postedit="${o.id}">자료 편집</button></div>
+      <details><summary>자료 보기</summary>${matPreview(o)}
+        ${(o.material.refs||[]).length?`<div class="mat-refs" style="margin-top:6px"><b>참고문헌 · 출처</b><ul>${o.material.refs.map(r=>`<li>${r.l?`<a href="${esc(safeUrl(r.l))}" target="_blank" rel="noopener">${esc(r.t||r.l)}</a>`:esc(r.t)}</li>`).join("")}</ul></div>`:""}</details></div>` : ""}
     ${files.length||links.length?`<ul class="files">${files.map((f,i)=>`<li><a href="${esc("/_blob/"+f.id)}" target="_blank" rel="noopener">📎 ${esc(f.name)}</a> <span>${(f.size/1048576).toFixed(1)}MB</span>${assetsApi?` <button type="button" class="x" data-unfile="${o.id}" data-i="${i}" aria-label="파일 삭제">×</button>`:""}</li>`).join("")}${links.map(l=>`<li><a href="${esc(safeUrl(l))}" target="_blank" rel="noopener">🔗 ${esc(l)}</a></li>`).join("")}</ul>`:""}
     <div class="row">${confirmPostDel===o.id?`<span style="color:var(--bad);font-size:12.5px">게시물과 첨부 파일을 삭제합니다. 되돌릴 수 없습니다.</span><button type="button" class="btn danger" data-postdel-yes="${o.id}">삭제</button><button type="button" class="btn ghost2" data-postdel-no="1">유지</button>`
       :`<button type="button" class="linkbtn" data-postedit="${o.id}">편집</button><button type="button" class="linkbtn" style="color:var(--bad)" data-postdel="${o.id}">삭제</button>`}</div>
@@ -1046,8 +1317,332 @@ async function uploadFiles(fileList){
 function resetPostForm(){
   editingPost=null; $("postForm").reset(); $("postDate").value=todayStr(); $("postFormTitle").textContent="새 교육 게시물"; $("postSubmit").textContent="게시";
   $("postFormSec").hidden = true; $("postNewBtn").hidden = false;
+  setMaterial(null);
 }
 function showPostForm(){ $("postFormSec").hidden = false; $("postNewBtn").hidden = true; $("postFormSec").scrollIntoView({block:"start"}); $("postTitle").focus(); }
+
+// ---------- 교육자료 만들기·편집 (슬라이드) ----------
+// 참고 파일 올리기 → 내용 읽기 → Claude 슬라이드 초안 → 자유 편집(글·위치·크기·서식) → 편집완료 → PPTX
+let mat = {status:"draft", refs:[]};          // draft(초안) → editing(편집중) → done(편집완료)
+let deck = [], curSlide = 0, selId = null, editingText = false;
+let matSrc = [];                               // [{name, kind, file, text, chars, state, err}]
+let downloadsApi = null;
+const LIB = {
+  pdf: ["https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js","https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"],
+  mammoth: ["https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"],
+  jszip: ["https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"],
+  pptx: ["https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js"]
+};
+const loaded = {};
+function loadScript(src){ return loaded[src] ||= new Promise((ok, no)=>{ const s=document.createElement("script"); s.src=src; s.onload=ok; s.onerror=()=>no(new Error("라이브러리를 불러오지 못했습니다")); document.head.appendChild(s); }); }
+async function loadLib(k){ for (const s of LIB[k]) await loadScript(s); }
+
+// 허용한 태그만 남기는 정리기 (예전 문서형 자료 표시용)
+const MAT_TAGS = new Set(["H2","H3","H4","P","BR","UL","OL","LI","B","STRONG","I","EM","U","BLOCKQUOTE","A","TABLE","THEAD","TBODY","TR","TH","TD","SPAN","DIV"]);
+function sanitizeHtml(html){
+  const doc = new DOMParser().parseFromString(`<div>${html||""}</div>`, "text/html");
+  const walk = node => { [...node.childNodes].forEach(n=>{
+    if (n.nodeType===3) return;
+    if (n.nodeType!==1 || !MAT_TAGS.has(n.tagName)){ if (n.nodeType===1 && !["SCRIPT","STYLE","IFRAME","OBJECT","EMBED"].includes(n.tagName)){ walk(n); n.replaceWith(...n.childNodes); } else n.remove(); return; }
+    [...n.attributes].forEach(a=>{ if (!(n.tagName==="A" && a.name==="href" && /^https?:\/\//i.test(a.value))) n.removeAttribute(a.name); });
+    if (n.tagName==="A"){ n.setAttribute("target","_blank"); n.setAttribute("rel","noopener"); }
+    walk(n); }); };
+  const root = doc.body.firstChild; walk(root); return root.innerHTML.trim();
+}
+
+// ----- 슬라이드 모델 (좌표·크기는 슬라이드 대비 %, 글자 크기는 960px 폭 기준 px) -----
+const SCOL = {ink:"#1B2440", navy:"#113694", blue:"#3E71F0", teal:"#20C4A0", red:"#C93A3A", white:"#FFFFFF", gray:"#5A6580", soft:"#EEF1F8", bluesoft:"#E3EBFE"};
+const uid2 = () => "e" + Math.random().toString(36).slice(2,9);
+const tbox = (x,y,w,h,text,o={}) => ({id:uid2(), x, y, w, h, text:String(text||""), size:o.size||20, bold:!!o.bold, color:o.color||"ink", align:o.align||"left", fill:o.fill||""});
+const bullets = a => (a||[]).filter(Boolean).map(b=>"• "+String(b)).join("\n");
+function slideFrom(s){
+  const els = [];
+  if (s.layout==="title"){
+    els.push(tbox(0,0,100,4,"",{fill:"navy"}));
+    els.push(tbox(7,30,86,20,s.title,{size:40,bold:true,color:"navy"}));
+    els.push(tbox(7,52,12,1.2,"",{fill:"teal"}));
+    if (s.subtitle) els.push(tbox(7,56,86,12,s.subtitle,{size:20,color:"gray"}));
+  } else {
+    els.push(tbox(5,6,90,11,s.title,{size:28,bold:true,color:"navy"}));
+    els.push(tbox(5,17.5,8,1,"",{fill:"teal"}));
+    if (s.layout==="two"){
+      els.push(tbox(5,23,43,68,bullets(s.left),{size:17}));
+      els.push(tbox(52,23,43,68,bullets(s.right),{size:17,fill:"soft"}));
+    } else els.push(tbox(5,23,90,68,bullets(s.bullets),{size:19}));
+  }
+  return {id:uid2(), els, note:String(s.note||"")};
+}
+const blankSlide = () => ({id:uid2(), els:[tbox(5,6,90,11,"제목",{size:28,bold:true,color:"navy"}), tbox(5,17.5,8,1,"",{fill:"teal"}), tbox(5,23,90,68,"• 내용",{size:19})], note:""});
+function elHtml(e, edit){
+  const st = `left:${e.x}%;top:${e.y}%;width:${e.w}%;height:${e.h}%;font-size:${(e.size/9.6).toFixed(3)}cqw;color:${SCOL[e.color]||SCOL.ink};text-align:${e.align};font-weight:${e.bold?700:400};${e.fill?`background:${SCOL[e.fill]||e.fill};`:""}`;
+  const txt = esc(e.text||"").replace(/\n/g,"<br>");
+  return `<div class="sel-el${edit&&e.id===selId?" on":""}" ${edit?`data-el="${e.id}"`:""} style="${st}"><div class="sel-tx">${txt}</div>${edit?`<i class="sel-rs" data-rs="${e.id}"></i>`:""}</div>`;
+}
+const slideHtml = (s, edit) => (s && s.els || []).map(e=>elHtml(e, edit)).join("");
+const curEl = () => { const s = deck[curSlide]; return s ? s.els.find(e=>e.id===selId) : null; };
+const locked = () => mat.status==="done";
+function touch(){ if (mat.status==="draft"){ mat.status="editing"; renderMatFlow(); } }
+
+function renderDeck(){
+  if (!$("sedStage")) return;
+  if (curSlide >= deck.length) curSlide = Math.max(0, deck.length-1);
+  $("sedThumbs").innerHTML = deck.length ? deck.map((s,i)=>`<button type="button" class="sed-th${i===curSlide?" on":""}" data-slide="${i}" aria-label="${i+1}번 슬라이드"><span class="no">${i+1}</span><div class="pslide mini">${slideHtml(s,false)}</div></button>`).join("")
+    : `<div class="hint" style="padding:8px">슬라이드가 없습니다. 초안을 만들거나 ‘+ 슬라이드’를 누르세요.</div>`;
+  const s = deck[curSlide];
+  $("sedStage").innerHTML = s ? slideHtml(s, !locked()) : `<div class="sed-empty">Claude로 초안을 만들거나 ‘+ 슬라이드’로 시작하세요</div>`;
+  $("sedStage").classList.toggle("locked", locked());
+  $("sedNote").value = s ? s.note||"" : ""; $("sedNote").readOnly = locked() || !s;
+  const e = curEl(); $("sedFill").value = e ? e.fill||"" : "";
+  document.querySelectorAll(".sed-tb button,.sed-tb select,.sed-sbtn button").forEach(b=>{ b.disabled = locked(); });
+}
+function renderMatFlow(){
+  const st = mat.status;
+  $("matFlow").innerHTML = [["draft","초안"],["editing","편집중"],["done","편집완료"]].map(([k,n])=>`<span class="${k} ${st===k?"on":""}">${n}</span>`).join("›");
+  $("matTitle").readOnly = locked();
+  $("matDone").hidden = locked(); $("matReopen").hidden = !locked();
+  $("matGen").disabled = locked() || !sample;
+  if (!sample) $("matGenMsg").textContent = STATIC_MODE ? "공개 페이지에서는 Claude 초안 만들기를 쓸 수 없습니다. 슬라이드를 직접 만들어 편집하세요." : "Claude 사용이 연결되면 초안을 만들 수 있습니다.";
+  $("matRefs").innerHTML = mat.refs.length ? mat.refs.map((r,i)=>`<li>${r.l?`<a href="${esc(safeUrl(r.l))}" target="_blank" rel="noopener">${esc(r.t||r.l)}</a>`:esc(r.t)}${r.s?` <span class="muted">· ${esc(r.s)}</span>`:""} ${locked()?"":`<button type="button" class="x" data-mref="${i}" aria-label="빼기">×</button>`}</li>`).join("")
+    : `<li class="muted" style="list-style:none;margin-left:-20px">아직 없습니다. 관련 기획 항목을 고르면 담긴 근거 자료가 자동으로 들어옵니다.</li>`;
+  renderSrc(); renderDeck();
+}
+function renderSrc(){
+  $("matSrcList").innerHTML = matSrc.map((f,i)=>`<li><span class="nm">${esc(f.name)}</span><span class="st">${f.state==="read"?(f.kind==="image"?"이미지 · 초안에 함께 보냄":`${f.chars.toLocaleString()}자 읽음`):f.state==="fail"?`<span style="color:var(--bad)">읽지 못함: ${esc(f.err)}</span>`:"읽는 중…"}</span><button type="button" class="x" data-src="${i}" aria-label="빼기">×</button></li>`).join("");
+}
+function setMaterial(m){
+  mat = {status: m && m.status || "draft", refs: Array.isArray(m && m.refs) ? m.refs.slice() : []};
+  deck = m && Array.isArray(m.slides) ? JSON.parse(JSON.stringify(m.slides)) : [];
+  if (!deck.length && m && m.html){ // 예전 문서형 자료 → 본문을 한 장에 옮겨 편집할 수 있게
+    const t = new DOMParser().parseFromString(sanitizeHtml(m.html), "text/html").body.innerText;
+    deck = [{id:uid2(), els:[tbox(5,6,90,11,m.title||"교육자료",{size:28,bold:true,color:"navy"}), tbox(5,20,90,72,t.slice(0,1500),{size:14})], note:""}];
+  }
+  curSlide = 0; selId = null; matSrc = [];
+  $("matTitle").value = m && m.title || ""; $("matNeed").value = "";
+  renderMatFlow();
+}
+function readMaterial(){
+  const title = ($("matTitle").value||"").trim();
+  if (!deck.length && !title) return null;
+  return {title, slides:deck, refs:mat.refs, status: mat.status==="draft" && deck.length ? "editing" : mat.status, sources:matSrc.filter(f=>f.state==="read").map(f=>f.name), updatedAt:new Date().toISOString()};
+}
+function pullPlanRefs(){
+  const p = plans.find(x=>x.id===$("postPlan").value); if (!p) return;
+  const have = new Set(mat.refs.map(r=>r.l||r.t));
+  (p.refs||[]).forEach(r=>{ if (!have.has(r.l||r.t)){ mat.refs.push({t:r.t, l:r.l, s:r.s||""}); have.add(r.l||r.t); } });
+  const x = issueById(p.issue); if (x) x.refs.forEach(([t,l])=>{ if (!have.has(l)){ mat.refs.push({t, l, s:"대응 과제 근거"}); have.add(l); } });
+  renderMatFlow();
+}
+
+// ----- 참고 파일 읽기 -----
+const IMG_EXT = /\.(png|jpe?g|webp|gif)$/i;
+async function extractText(f){
+  const n = f.name.toLowerCase();
+  if (n.endsWith(".pdf")){
+    await loadLib("pdf");
+    const pdf = await window.pdfjsLib.getDocument({data:new Uint8Array(await f.arrayBuffer())}).promise;
+    const out = [];
+    for (let i=1; i<=Math.min(pdf.numPages, 60); i++){ const c = await (await pdf.getPage(i)).getTextContent(); out.push(c.items.map(t=>t.str).join(" ")); }
+    return out.join("\n\n");
+  }
+  if (n.endsWith(".docx")){ await loadLib("mammoth"); return (await window.mammoth.extractRawText({arrayBuffer: await f.arrayBuffer()})).value; }
+  if (n.endsWith(".pptx")){
+    await loadLib("jszip");
+    const zip = await window.JSZip.loadAsync(await f.arrayBuffer());
+    const names = Object.keys(zip.files).filter(k=>/^ppt\/slides\/slide\d+\.xml$/.test(k)).sort((a,b)=>+a.match(/\d+/)[0] - +b.match(/\d+/)[0]);
+    const out = [];
+    for (const k of names){ const xml = await zip.file(k).async("string"); const parts = [...xml.matchAll(/<a:t>([\s\S]*?)<\/a:t>/g)].map(m=>m[1]); out.push(`[${k.match(/\d+/)[0]}장] ` + decodeXml(parts.join(" "))); }
+    return out.join("\n");
+  }
+  if (/\.(txt|md|csv)$/.test(n)) return await f.text();
+  throw new Error("지원하지 않는 형식");
+}
+const decodeXml = s => s.replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&apos;/g,"'").replace(/&amp;/g,"&");
+async function addSourceFiles(files){
+  for (const f of files){
+    if (f.size > 30*1024*1024){ matSrc.push({name:f.name, kind:"file", file:f, state:"fail", err:"30MB를 넘습니다"}); continue; }
+    const item = {name:f.name, kind: IMG_EXT.test(f.name) ? "image" : "file", file:f, state:"reading", chars:0, text:""};
+    matSrc.push(item); renderSrc();
+    if (item.kind==="image"){ item.state = "read"; renderSrc(); continue; }
+    try{ item.text = (await extractText(f)).replace(/\s+\n/g,"\n").trim(); item.chars = item.text.length; item.state = item.chars ? "read" : "fail"; if (!item.chars) item.err = "글자를 찾지 못했습니다(스캔 이미지 PDF일 수 있음)"; }
+    catch(e){ item.state = "fail"; item.err = e.message || "읽기 실패"; }
+    renderSrc();
+  }
+}
+
+// ----- Claude 슬라이드 초안 -----
+async function genMaterial(){
+  if (!sample) return;
+  const p = plans.find(x=>x.id===$("postPlan").value), x = p ? issueById(p.issue) : null;
+  const srcs = matSrc.filter(f=>f.state==="read" && f.kind!=="image");
+  let budget = 60000;
+  const srcText = srcs.map(f=>{ const t = f.text.slice(0, Math.max(0, Math.min(20000, budget))); budget -= t.length; return `### 파일: ${f.name}\n${t}`; }).join("\n\n");
+  const imgs = matSrc.filter(f=>f.state==="read" && f.kind==="image").map(f=>f.file);
+  const ctx = {
+    교육_제목: ($("postTitle").value||"").trim(), 교육일: $("postEduDate").value, 요청사항: ($("matNeed").value||"").trim(), 간략내용: ($("postSummary").value||"").trim(),
+    관련_기획: p ? {제목:p.title, 메모:p.note||"", 체크리스트:(p.checklist||[]).map(c=>c.t), 근거자료:(p.refs||[]).map(r=>({제목:r.t, 출처:r.s, 날짜:r.d}))} : null,
+    관련_정책: x ? {제목:x.title, 내용:x.what, 의료기관_영향:x.clinic, 웰체크_영향:x.service, 대응방향:x.actions.map(a=>a[0]), 미확정:x.open} : null
+  };
+  if (!ctx.교육_제목 && !p && !srcs.length && !imgs.length){ notice("교육 제목을 쓰거나, 관련 기획 항목을 고르거나, 참고 파일을 먼저 올려 주세요."); return; }
+  const prompt = `당신은 웰체크(고혈압·당뇨 등 만성질환 관리 앱, (주)엠서클)의 사내 교육 담당자입니다.
+아래 [정보]와 [참고 파일 내용]${imgs.length?", 첨부 이미지":""}만 근거로 사내 교육용 슬라이드(PPT) 초안을 한국어로 만드세요. 대상은 기획·개발·운영·사업 담당자입니다.
+규칙:
+- 자료에 없는 수치·날짜·제도 내용은 만들지 마세요. 확정되지 않은 내용은 "(확인 필요)"라고 표시하세요.
+- 일차의료 만성질환관리, 고혈압·당뇨병 등록관리사업, 만성질환관리료는 서로 다른 제도이니 섞지 마세요.
+- 8~14장. 첫 장은 layout "title". 흐름: 교육 목적 → 무엇이 바뀌나 → 현장 의료기관 영향 → 웰체크 영향 → 우리가 할 일(담당 포함) → 자주 묻는 질문 → 정리.
+- 한 장의 글머리는 3~6개, 한 줄은 40자 이내로 짧게. 비교가 필요한 장은 layout "two"(left/right)로.
+- note에는 발표자가 말할 내용을 2~3문장으로.
+출력은 JSON 객체 하나만: {"title":"자료 제목","slides":[{"layout":"title|bullets|two","title":"슬라이드 제목","subtitle":"(title 장만)","bullets":["..."],"left":["..."],"right":["..."],"note":"발표자 메모"}],"refs":[{"t":"출처 제목","l":"링크(있으면)"}]}
+
+[정보]
+${JSON.stringify(ctx)}
+
+[참고 파일 내용]
+${srcText || "(없음)"}`;
+  const btn = $("matGen"); btn.disabled = true; $("matGenMsg").textContent = "슬라이드 초안 만드는 중… (30초~2분)";
+  try{
+    const opt = {cache:false};
+    if (imgs.length){ const lim = await sample.limits().catch(()=>null); if (lim && lim.images) opt.images = imgs.slice(0, lim.images.maxCount||5); }
+    const out = await sample.json(prompt, opt);
+    const slides = (out.slides||[]).map(slideFrom).filter(s=>s.els.length);
+    if (!slides.length) throw {code:"empty", message:"슬라이드가 비어 있음"};
+    if (deck.length){ deck = deck.concat(slides); curSlide = deck.length - slides.length; $("matGenMsg").textContent = `기존 슬라이드 뒤에 ${slides.length}장을 붙였습니다. 필요 없는 장은 지우세요.`; }
+    else { deck = slides; curSlide = 0; $("matGenMsg").textContent = `${slides.length}장 초안을 만들었습니다. 글·위치·크기를 고친 뒤 ‘편집완료’를 누르세요.`; }
+    if (!($("matTitle").value||"").trim()) $("matTitle").value = out.title || ctx.교육_제목 || "";
+    const have = new Set(mat.refs.map(r=>r.l||r.t));
+    (out.refs||[]).forEach(r=>{ const k = r.l||r.t; if (k && !have.has(k)){ mat.refs.push({t:String(r.t||r.l), l:/^https?:\/\//.test(r.l||"")?r.l:"", s:"초안 출처"}); have.add(k); } });
+    matSrc.filter(f=>f.state==="read").forEach(f=>{ if (!have.has(f.name)){ mat.refs.push({t:f.name, s:"참고 파일"}); have.add(f.name); } });
+    pullPlanRefs(); selId = null; mat.status = "editing"; renderMatFlow();
+  }catch(e){
+    $("matGenMsg").textContent = e && e.code==="not_granted" ? "Claude 사용이 허용되지 않았습니다." : e && e.code==="rate_limited" ? "요청이 많습니다. 잠시 후 다시 눌러 주세요." : e && e.code==="prompt_too_large" ? "참고 파일 내용이 너무 많습니다. 파일 수를 줄여 주세요." : `초안을 만들지 못했습니다 (${errText(e)}).`;
+  }finally{ btn.disabled = locked(); }
+}
+
+// ----- 슬라이드 편집: 선택·이동·크기·글 수정 -----
+let drag = null;
+document.addEventListener("pointerdown", e=>{
+  const stage = $("sedStage"); if (!stage || !stage.contains(e.target) || locked() || editingText) return;
+  const rs = e.target.closest("[data-rs]"), el = e.target.closest("[data-el]");
+  if (!el){ selId = null; renderDeck(); return; }
+  const it = deck[curSlide].els.find(x=>x.id===el.dataset.el); if (!it) return;
+  if (selId !== it.id){ selId = it.id; renderDeck(); }
+  const r = stage.getBoundingClientRect();
+  drag = {id:it.id, mode: rs ? "rs" : "mv", sx:e.clientX, sy:e.clientY, x:it.x, y:it.y, w:it.w, h:it.h, W:r.width, H:r.height, moved:false};
+  e.preventDefault();
+});
+document.addEventListener("pointermove", e=>{
+  if (!drag) return;
+  const it = curEl(); if (!it) return;
+  const dx = (e.clientX-drag.sx)/drag.W*100, dy = (e.clientY-drag.sy)/drag.H*100;
+  if (Math.abs(dx)+Math.abs(dy) > .3) drag.moved = true;
+  const cl = (v,a,b)=>Math.min(b,Math.max(a,v));
+  if (drag.mode==="mv"){ it.x = cl(drag.x+dx, -5, 100-2); it.y = cl(drag.y+dy, -5, 100-2); }
+  else { it.w = cl(drag.w+dx, 2, 105-it.x); it.h = cl(drag.h+dy, .6, 105-it.y); }
+  const node = $("sedStage").querySelector(`[data-el="${it.id}"]`);
+  if (node){ node.style.left=it.x+"%"; node.style.top=it.y+"%"; node.style.width=it.w+"%"; node.style.height=it.h+"%"; }
+});
+document.addEventListener("pointerup", ()=>{ if (drag){ const m = drag.moved; drag = null; if (m){ touch(); renderDeck(); } } });
+document.addEventListener("dblclick", e=>{
+  const el = e.target.closest && e.target.closest("#sedStage [data-el]"); if (!el || locked()) return;
+  const it = curEl(); if (!it) return;
+  const tx = el.querySelector(".sel-tx"); editingText = true; el.classList.add("editing");
+  tx.setAttribute("contenteditable","true"); tx.focus();
+  const range = document.createRange(); range.selectNodeContents(tx); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(range);
+  tx.addEventListener("blur", ()=>{ it.text = tx.innerText.replace(/\n$/,""); editingText = false; touch(); renderDeck(); }, {once:true});
+});
+document.addEventListener("keydown", e=>{
+  if (editingText || locked() || !selId) return;
+  const a = document.activeElement; if (a && (a.tagName==="INPUT"||a.tagName==="TEXTAREA"||a.isContentEditable)) return;
+  if (!$("postFormSec") || $("postFormSec").hidden) return;
+  const it = curEl(); if (!it) return;
+  if (e.key==="Delete"||e.key==="Backspace"){ e.preventDefault(); deck[curSlide].els = deck[curSlide].els.filter(x=>x.id!==selId); selId=null; touch(); renderDeck(); }
+  const step = e.shiftKey ? 2 : .5;
+  if (e.key.startsWith("Arrow")){ e.preventDefault(); if (e.key==="ArrowLeft") it.x-=step; if (e.key==="ArrowRight") it.x+=step; if (e.key==="ArrowUp") it.y-=step; if (e.key==="ArrowDown") it.y+=step; touch(); renderDeck(); }
+});
+function sedAction(k){
+  const s = deck[curSlide], it = curEl();
+  if (k==="addText"){ if (!s) deck.push(blankSlide()); const n = tbox(10,40,50,14,"텍스트를 입력하세요",{size:20}); deck[curSlide].els.push(n); selId = n.id; }
+  else if (k==="addBox"){ if (!s) deck.push(blankSlide()); const n = tbox(10,40,30,20,"",{fill:"bluesoft"}); deck[curSlide].els.push(n); selId = n.id; }
+  else if (!it){ notice("먼저 슬라이드에서 상자를 눌러 고르세요."); return; }
+  else if (k==="smaller") it.size = Math.max(8, it.size-2);
+  else if (k==="bigger") it.size = Math.min(96, it.size+2);
+  else if (k==="bold") it.bold = !it.bold;
+  else if (["left","center","right"].includes(k)) it.align = k;
+  else if (k==="front"){ s.els = s.els.filter(x=>x!==it).concat([it]); }
+  else if (k==="back"){ s.els = [it].concat(s.els.filter(x=>x!==it)); }
+  else if (k==="delEl"){ s.els = s.els.filter(x=>x!==it); selId = null; }
+  notice(""); touch(); renderDeck();
+}
+document.addEventListener("mousedown", e=>{ const b = e.target.closest && e.target.closest(".sed-tb button"); if (b && !editingText) e.preventDefault(); });
+document.addEventListener("click", async e=>{
+  const t = e.target; if (!t || !t.closest) return;
+  const sb = t.closest("[data-sed]"); if (sb) return sedAction(sb.dataset.sed);
+  const cb = t.closest("[data-color]"); if (cb){ const it = curEl(); if (!it){ notice("먼저 상자를 고르세요."); return; } it.color = cb.dataset.color; touch(); return renderDeck(); }
+  const th = t.closest("[data-slide]"); if (th){ curSlide = +th.dataset.slide; selId = null; return renderDeck(); }
+  if (t.closest("#sedAddSlide")){ deck.splice(curSlide+1, 0, blankSlide()); curSlide = deck.length===1 ? 0 : curSlide+1; selId=null; touch(); return renderDeck(); }
+  if (t.closest("#sedDupSlide") && deck[curSlide]){ const c = JSON.parse(JSON.stringify(deck[curSlide])); c.id = uid2(); c.els.forEach(x=>x.id=uid2()); deck.splice(curSlide+1, 0, c); curSlide++; touch(); return renderDeck(); }
+  if (t.closest("#sedDelSlide") && deck[curSlide]){ deck.splice(curSlide, 1); selId=null; touch(); return renderDeck(); }
+  if (t.closest("#sedUp") && curSlide>0){ [deck[curSlide-1], deck[curSlide]] = [deck[curSlide], deck[curSlide-1]]; curSlide--; touch(); return renderDeck(); }
+  if (t.closest("#sedDown") && curSlide<deck.length-1){ [deck[curSlide+1], deck[curSlide]] = [deck[curSlide], deck[curSlide+1]]; curSlide++; touch(); return renderDeck(); }
+  if (t.closest("#matGen")) return genMaterial();
+  if (t.closest("#matDone")){
+    if (!deck.length){ notice("슬라이드가 없습니다. 초안을 만들거나 슬라이드를 추가하세요."); return; }
+    mat.status = "done"; selId = null; notice(""); return renderMatFlow();
+  }
+  if (t.closest("#matReopen")){ mat.status = "editing"; return renderMatFlow(); }
+  if (t.closest("#matPptx")){ if (!deck.length){ notice("내려받을 슬라이드가 없습니다."); return; } return exportPptx({title:($("matTitle").value||"").trim()||($("postTitle").value||"").trim()||"교육자료", slides:deck}); }
+  const sr = t.closest("[data-src]"); if (sr){ matSrc.splice(+sr.dataset.src, 1); return renderSrc(); }
+  const mr = t.closest("[data-mref]"); if (mr){ mat.refs.splice(+mr.dataset.mref, 1); return renderMatFlow(); }
+  if (t.closest("#matRefAdd")){
+    const v = ($("matRefIn").value||"").trim(); if (!v) return;
+    mat.refs.push(/^https?:\/\//i.test(v) ? {t:v, l:v, s:"직접 추가"} : {t:v, s:"직접 추가"}); $("matRefIn").value = ""; return renderMatFlow();
+  }
+  const md = t.closest("[data-matdl]"); if (md){ const o = posts.find(x=>x.id===md.dataset.matdl); if (o && o.material && o.material.slides) exportPptx({title:o.material.title||o.title, slides:o.material.slides}); return; }
+});
+document.addEventListener("change", e=>{
+  if (e.target.id==="postPlan") pullPlanRefs();
+  if (e.target.id==="matSrcIn"){ addSourceFiles([...e.target.files]); e.target.value = ""; }
+  if (e.target.id==="sedFill"){ const it = curEl(); if (it){ it.fill = e.target.value; touch(); renderDeck(); } }
+  if (e.target.id==="sedNote" && deck[curSlide]){ deck[curSlide].note = e.target.value; touch(); }
+});
+document.addEventListener("input", e=>{ if (e.target.id==="matTitle" && mat.status==="draft"){ mat.status="editing"; renderMatFlow(); } });
+document.addEventListener("dragover", e=>{ if (e.target.closest && e.target.closest(".mat-gen")) e.preventDefault(); });
+document.addEventListener("drop", e=>{ const z = e.target.closest && e.target.closest(".mat-gen"); if (!z) return; e.preventDefault(); if (e.dataTransfer && e.dataTransfer.files.length) addSourceFiles([...e.dataTransfer.files]); });
+
+// ----- PPTX 내려받기 -----
+async function exportPptx(m){
+  try{
+    status("PPTX 만드는 중…");
+    await loadLib("pptx");
+    const pptx = new window.PptxGenJS(); pptx.layout = "LAYOUT_16x9";     // 10 x 5.625 in
+    const W = 10, H = 5.625, hex = c => (SCOL[c]||c||"#1B2440").replace("#","");
+    for (const s of m.slides||[]){
+      const sl = pptx.addSlide(); sl.background = {color:"FFFFFF"};
+      for (const e of s.els||[]){
+        const box = {x:e.x/100*W, y:e.y/100*H, w:Math.max(.05,e.w/100*W), h:Math.max(.02,e.h/100*H)};
+        if (!e.text && e.fill){ sl.addShape(pptx.ShapeType.rect, {...box, fill:{color:hex(e.fill)}, line:{color:hex(e.fill), width:0}}); continue; }
+        sl.addText(e.text||"", {...box, fontSize:Math.max(6, Math.round(e.size*.75)), bold:!!e.bold, color:hex(e.color), align:e.align||"left", valign:"top", fontFace:"Malgun Gothic", margin:4, fit:"shrink", ...(e.fill?{fill:{color:hex(e.fill)}}:{})});
+      }
+      if (s.note) sl.addNotes(s.note);
+    }
+    const name = (m.title||"교육자료").replace(/[\\/:*?"<>|]/g,"").slice(0,80) + ".pptx";
+    const blob = await pptx.write({outputType:"blob"});
+    if (downloadsApi) await downloadsApi.save({filename:name, data:blob});
+    else { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); }, 2000); }
+    status("PPTX를 내려받았습니다");
+  }catch(err){
+    if (err && (err.code==="cancelled"||err.code==="declined")) { status("내려받기를 취소했습니다"); return; }
+    notice(`PPTX를 만들지 못했습니다 (${errText(err)}).`);
+  }
+}
+// 게시물 카드용 슬라이드 미리보기
+function matPreview(o){
+  const m = o.material; if (!m) return "";
+  if (Array.isArray(m.slides) && m.slides.length){
+    return `<div class="mat-strip">${m.slides.map((s,i)=>`<div class="mat-sl"><div class="pslide">${slideHtml(s,false)}</div><span>${i+1}</span></div>`).join("")}</div>`;
+  }
+  return m.html ? `<div class="doc-body">${sanitizeHtml(m.html)}</div>` : "";
+}
+const assetOk = f => /\.(pdf|png|jpe?g|webp|gif|txt|md|csv)$/i.test(f.name);
 
 // ---------- 공통 달력 격자 ----------
 const p2 = n=>String(n).padStart(2,"0");
@@ -1086,7 +1681,7 @@ function renderRelDel(){
 }
 
 // ---------- 5. 피드백: 기획별 관련 기사 검토 ----------
-const ISSUE_KW = { lab:["위·수탁","위수탁","검체","분석·관리료","분석관리료","위탁검사"], tele:["비대면"], chronic:["만성질환","고혈압","당뇨","COPD","천식","일차의료"], fee:["수가","진찰료","환산지수","상대가치","입원료"], spb:["특사경","특별사법경찰"] };
+const ISSUE_KW = { lab:["위·수탁","위수탁","검체","분석·관리료","분석관리료","위탁검사"], tele:["비대면"], drg:["포괄수가","질병군"], manual:["도수치료"], ppay:["공공정책급여","본인부담 면제","지역 가산"], chronic_pc:["일차의료 만성질환","만관제","통합관리료","케어플랜"], chronic_reg:["등록관리사업","등록교육센터","통합관리센터"], chronic:["만성질환관리료","COPD","천식"], fee:["수가","진찰료","환산지수","상대가치","입원료"], spb:["특사경","특별사법경찰"] };
 const KW_STOP = new Set(["기능","개선","검토","관련","대응","기획","준비","작성","정리","확인","안내","서비스","웰체크","의원","항목","시행","제도","정책","사전","대상","방식","자료","교육","개발","배포","피드백"]);
 function planKeywords(p){
   const own = String(p.keywords||"").split(/[,\s]+/).map(s=>s.trim()).filter(s=>s.length>=2);
@@ -1237,6 +1832,7 @@ document.addEventListener("click", async e=>{
     editingPost = o.id; $("postTitle").value=o.title||""; fillSelect("postPlan", planOptions("", "선택 안 함")); $("postPlan").value=o.planId||"";
     $("postEduDate").value=o.eduDate||""; $("postDate").value=o.postedAt||""; $("postSummary").value=o.summary||""; $("postLinks").value=(o.links||[]).join("\n");
     $("postFormTitle").textContent="교육 게시물 편집 (새 파일을 고르면 추가로 첨부됩니다)"; $("postSubmit").textContent="수정 저장";
+    setMaterial(o.material || null);
     showPostForm(); return;
   }
   if (t.closest("#postNewBtn")){ resetPostForm(); fillSelect("postPlan", planOptions("", "선택 안 함")); return showPostForm(); }
@@ -1340,11 +1936,13 @@ document.addEventListener("submit", async e=>{
     const btn=$("postSubmit"); btn.disabled=true;
     try{
       const fl = $("postFiles").files;
-      const newFiles = fl && fl.length && assetsApi ? await uploadFiles([...fl]) : [];
+      // 교육자료 참고 파일 중 저장 가능한 형식(PDF·이미지·텍스트)도 게시물 첨부로 함께 올림
+      const toUp = [...(fl||[])].concat(matSrc.filter(f=>f.file && assetOk(f.file)).map(f=>f.file));
+      const newFiles = toUp.length && assetsApi ? await uploadFiles(toUp) : [];
       const prev = editingPost ? posts.find(x=>x.id===editingPost) || {} : {};
       const body = {title, planId:$("postPlan").value, eduDate:$("postEduDate").value, summary:$("postSummary").value,
         links:($("postLinks").value||"").split("\n").map(s=>s.trim()).filter(s=>/^https?:\/\//i.test(s)),
-        files:(prev.files||[]).concat(newFiles), postedAt: prev.postedAt || todayStr(), ...stamp()};
+        files:(prev.files||[]).concat(newFiles), postedAt: prev.postedAt || todayStr(), material: readMaterial(), ...stamp()};
       const {id:_pid, ...prevRest} = prev;
       if (editingPost) await planDb.collection("posts").doc(editingPost).set({...prevRest, ...body});
       else await planDb.collection("posts").add({...body, createdAt:new Date().toISOString(), createdBy:planUid||""});
@@ -1399,9 +1997,9 @@ const FACTS = [
   {c:"2027 건강보험료율 7.19% 동결", r:"제15차 건정심(2026.9.8) 의결. 재산보험료 부과점수당 금액 211.5원도 유지. 희귀·중증난치 본인부담 10%→5% 인하 함께 의결.", s:"gov", sl:"공식확인", refs:[["약사공론(복지부 보도자료)","https://www.kpanews.co.kr/news/articleView.html?idxno=543145"],["세계일보","https://www.segye.com/newsView/20260908515367"]]},
   {c:"장기요양보험료율 인상", r:"2027년 인상 확정, 세대당 월평균 약 1,100원 증가(장기요양위원회 10.30). 칼럼이 제시한 0.9994%(건보료 합산 8.19%)는 고시 원문으로 재확인 필요.", s:"cross", sl:"교차확인", refs:[["연합뉴스","https://news.google.com/search?q=%EC%9E%A5%EA%B8%B0%EC%9A%94%EC%96%91%EB%B3%B4%ED%97%98%EB%A3%8C%EC%9C%A8%20%EC%9D%B8%EC%83%81%201%EC%B2%9C100%EC%9B%90&hl=ko&gl=KR&ceid=KR:ko"],["보험저널 칼럼","https://www.insjournal.co.kr/news/articleView.html?idxno=33858"]]},
   {c:"지역·필수의료 2.7조 선투입", r:"제19차 건정심(10.28) 의결. 연 3.6조 중 2.7조 시행시기 확정, 0.9조는 연내 추가 논의. 의원 초진 상대가치 6%·재진 4%, 병원급 2%, 일반병실 입원료 7%·중환자실 10%, 중증수술 1,670개 20%, 비수도권 분만·신생아 10% 가산(1월), 수술·처치 2,740개 10% 가산(3월). 재원은 검체 702개·CT/MRI 480개 수가 인하 등 약 2.6조 절감. 관련 고시는 11월 중 개정 예정.", s:"gov", sl:"공식확인", refs:[["경향신문","https://www.khan.co.kr/article/202610281648001/"],["라포르시안","https://www.rapportian.com/news/articleView.html?idxno=241753"],["서울경제","https://www.sedaily.com/article/20107257"]]},
-  {c:"위탁기관(의원) 조건부 보상 ‘임상결과 분석·관리료’", r:"10.28 건정심 의결. 의원급 위탁기관이 검사결과 공유체계를 갖추고 만성질환자 등에 분석·관리를 제공하면 회당 1,400원, 환자당 연 4회(연 최대 5,600원). 2년 한시. 대상 상병·공유 요건·청구 방식은 공개 자료에 없음. 배분율 35:65(25/45+10/20)는 6.25 확정 구조이며 10.28 자료엔 수치 없음. 청구는 ‘위탁기관 일괄청구 후 분리지급’(의협 TF, 6월)과 ‘공단 직접 구분지급’(10월 보도) 표현이 엇갈림.", s:"cross", sl:"교차확인 · 고시 대기", refs:[["의학신문 10.28","https://www.bosa.co.kr/news/articleView.html?idxno=3015044"],["메디칼업저버 10.28","https://www.monews.co.kr/news/articleView.html?idxno=414909"],["청년의사 6.25","https://www.docdocdoc.co.kr/news/articleView.html?idxno=3040365"],["메디파나 11.5(내과의사회)","https://www.medipana.com/news/articleView.html?idxno=421018"]]},
+  {c:"위탁기관(의원) 조건부 보상 ‘임상결과 분석·관리료’", r:"10.28 제19차 건정심 의결 — 복지부 보도자료 원문(첨부 본문)으로 확인: 위·수탁기관 중 질 향상 요건을 갖춘 기관에 2년간 조건부 차등 보상. 의원급 위탁기관이 수탁기관 등과 검사결과를 신속·정확하게 공유하는 체계를 갖추고 만성질환자 등에 분석·관리를 제공하면 환자당 연 4회까지 ‘임상결과 분석·관리료’(회당 1,400원). 환자당 평균 검사 처방량 적정성 등 성과에 따른 기관 단위 보상도 함께. 12.4 상대가치점수 고시(제2026-252호)에는 이 관리료가 없어 별도 고시 대기. 대상 상병·공유 요건·청구 방식은 공개 자료에 없음. 배분율 35:65(25/45+10/20)는 6.25 확정 구조이며 10.28 자료엔 수치 없음. 청구는 ‘위탁기관 일괄청구 후 분리지급’(의협 TF, 6월)과 ‘공단 직접 구분지급’(10월 보도) 표현이 엇갈림.", s:"gov", sl:"공식확인 · 고시 대기", refs:[["복지부 보도자료 10.28 (원문)","https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492342"],["의학신문 10.28","https://www.bosa.co.kr/news/articleView.html?idxno=3015044"],["메디칼업저버 10.28","https://www.monews.co.kr/news/articleView.html?idxno=414909"],["청년의사 6.25","https://www.docdocdoc.co.kr/news/articleView.html?idxno=3040365"],["메디파나 11.5(내과의사회)","https://www.medipana.com/news/articleView.html?idxno=421018"]]},
   {c:"검체 위·수탁 청구·지급 방식 (11.23 확인)", r:"위탁기관 일괄청구 유지 + 공단이 수탁검사료를 수탁기관에 직접 지급(구분지급). 위탁의뢰관리료(A)·수탁검사료(B) PAIR 코드, JS005에 수탁기관 기호·의뢰일·PAIR번호·재위탁 여부 기재. 기본 배분 진단검사 25/45, 병리 10/80. 계약현황 신고 11.23~12.18, 1월 청구는 12.31까지. 6월 의협 TF 설명(일괄청구·분리지급)과 일치. 임상결과 분석·관리료 세부는 아직 공개 자료 없음.", s:"cross", sl:"교차확인 · 일부 미확정", refs:[["의학신문 11.23","https://www.bosa.co.kr/news/articleView.html?idxno=3017018"],["심평원 계약현황 신고 안내","https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12353"]]},
-  {c:"비대면진료 제도화 후 수가·청구코드", r:"12.24 시행 확정(의료법·시행령). 수가는 시범사업 관리료 30% 가산(진찰료·조제료) 폐지 후 100% 환원 방침만 보도됨. ‘11월 건정심 의결 예정’ 단계이며 의결 보도는 아직 없음. 신설 수가·새 청구코드·본인부담 변화는 어떤 자료에도 없음. 비대면 건수 한도는 현행 지침 ‘월 30%’, 시행규칙안 ‘반기 30%’로 단위가 다름.", s:"single", sl:"예정 · 고시 대기", refs:[["데일리팜 11.12","https://dailypharm.com/user/news/344461"],["데일리팜 11.13","https://dailypharm.com/user/news/344512"],["정책브리핑 10.19","https://www.korea.kr/news/policyNewsView.do?newsId=148973762"],["의학신문 9.28","https://www.bosa.co.kr/news/articleView.html?idxno=3012809"]]},
+  {c:"비대면진료 본 수가 (11.27 건정심 의결)", r:"복지부 보도자료 원문으로 확인: 일률 30% 가산 삭제, 야간·공휴·토요·소아 등 가산 적용(중복 가능), 의원 ‘초·재진 비대면 진찰료’·약국 ‘비대면 약제비’, 환자당 같은 기관 월 최대 2회 급여, 연내 고시 후 2027.1 시행. 고시 원문·청구코드는 아직 없음. 비대면 건수 한도는 현행 지침 ‘월 30%’, 시행규칙안 ‘반기 30%’로 단위가 다름.", s:"gov", sl:"공식확인 · 고시 대기", refs:[["복지부 보도자료 11.27","https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492696"],["데일리팜 11.12","https://dailypharm.com/user/news/344461"],["데일리팜 11.13","https://dailypharm.com/user/news/344512"],["정책브리핑 10.19","https://www.korea.kr/news/policyNewsView.do?newsId=148973762"],["의학신문 9.28","https://www.bosa.co.kr/news/articleView.html?idxno=3012809"]]},
   {c:"건보공단 특사경법 ‘국회 통과’", r:"11.11 법사위 법안심사1소위 통과까지 확인. 법사위 전체회의·본회의 통과는 확인되지 않음. ‘국회 통과’ 제목은 소위 단계를 가리키는 경우가 많음. 의협·병협 반대, 건보노조 찬성.", s:"single", sl:"진행중", refs:[["데일리메디","https://dailymedi.com/news/news_view.php?wr_id=942500"],["데일리팜","https://dailypharm.com/user/news/344471"]]},
   {c:"자동차보험 청구체계 건강보험 기준 정비", r:"국토부 ‘자동차보험진료수가 심사업무처리에 관한 규정’ 개정(행정예고 9.21~10.11). 건보와 같은 항목은 건보 청구기준 적용. 2027년 시행 여부는 고시 원문으로 확인 필요.", s:"single", sl:"확인 필요", refs:[["한의신문","https://akomnews.com/68888"],["국토부 입법예고","https://www.molit.go.kr/USR/I0204/m_45/dtl.jsp?idx=18600"]]},
 ];
@@ -1442,6 +2040,18 @@ function crossCheck(list){
   });
 }
 
+// 만성질환 관련 세 제도를 제목으로 구분 (검색어가 겹쳐도 섞이지 않게)
+// 고혈압·당뇨병 등록관리사업(질병청) / 일차의료 만성질환관리(만관제, 통합관리료) / 만성질환관리료(의원 수가)
+const CHRONIC_FAMILY = new Set(["chronic","chronic_pc","chronic_reg","chronic_etc"]);
+function chronicCat(cat, title){
+  if (!CHRONIC_FAMILY.has(cat)) return cat;
+  const t = title||"";
+  const reg = /등록관리|등록사업|등록교육센터|등록환자|통합관리센터|고혈압당뇨병센터|고당사업|고당센터|고혈압·당뇨병 의료비|고혈당·당뇨사업|질병청|질병관리청|19개 (지역|시군구)|노인 고혈압/.test(t);
+  const pc  = /일차의료 만성질환|일차의료만성질환|일만사업|일만제|만관제|통합관리료|케어플랜|교육상담료/.test(t);
+  const fee = /만성질환관리료/.test(t);
+  const hits = [reg&&"chronic_reg", pc&&"chronic_pc", fee&&"chronic"].filter(Boolean);
+  return hits.length===1 ? hits[0] : "chronic_etc";   // 둘 이상 섞인 제목·판단 불가는 '미분류'로 (억지로 붙이지 않음)
+}
 function normalize(raw){
   const seen = new Map();
   for (const r of raw||[]){
@@ -1449,7 +2059,7 @@ function normalize(raw){
     const title = cleanTitle(r.t, s);
     const key = title.replace(/\s+/g,"");
     if (!title || seen.has(key)) continue;
-    seen.set(key, {id:key.slice(0,60), cat:LEGACY[r.q]||r.q, title, s, su:r.su||"", d:r.d||"", l:r.l||"", tier:tierOf(s, r.su)});
+    seen.set(key, {id:key.slice(0,60), cat:chronicCat(LEGACY[r.q]||r.q, title), title, s, su:r.su||"", d:r.d||"", l:r.l||"", tier:tierOf(s, r.su)});
   }
   const list = [...seen.values()].sort((a,b)=>b.d.localeCompare(a.d));
   crossCheck(list);
@@ -1460,10 +2070,229 @@ function normalize(raw){
 function renderKpis(){
   $("kpis").innerHTML = KPIS.map(k=>`<div class="kpi"><div class="k">${esc(k.k)}</div><div class="v">${esc(k.v)}</div><div class="n">${esc(k.n)}</div></div>`).join("");
 }
+// ---------- 비대면진료 중개매체 신고·인증 (Claude 세션에서 복지부 원문으로 정리, 2026-12-07) ----------
+// st: done(법률·공식 확정) | plan(입법·행정예고안 — 확정본에서 바뀔 수 있음) | wait(미정)
+const BROKER = {
+  asOf: "2026-12-07",
+  start: "2026-12-24",
+  status: "법률 확정 · 하위법령(시행령·시행규칙)·고시는 예고안 단계 · 신고 서식 ‘준비 중’",
+  def: "비대면진료 중개매체 = 비대면진료 요청의 확인·진료 실시 등을 위해 이용하는 인터넷 매체(모바일 앱 포함). 이를 제공·운영하는 자가 ‘중개업자’.",
+  facts: [
+    {st:"done", k:"법적 근거", v:"개정 의료법(법률 제21238호, 2025.12.23 공포, 2026.12.24 시행): 중개매체 신고제·인증제 도입, 의료광고 사전심의 대상에 중개매체 추가, 의료적 판단에 영향을 주는 행위 금지, 개인정보 보호조치 규정.", src:0},
+    {st:"plan", k:"신고 대상·사항", v:"중개매체를 제공·운영하려는 자는 명칭, 운영방식, 이용료, 정보의 안전성 확보 조치 등을 신고 (시행규칙안 제31조의18~20).", src:1},
+    {st:"plan", k:"인증 의무", v:"누적 가입자 수 10만 명 이상이면 인증 의무 신청(보건의료정보원 안내: 매월 말일 기준). 평가: 중개 기능의 적정성, 본인확인 절차, 정보 보호, 운영의 적정성.", src:1},
+    {st:"plan", k:"접수·평가 기관", v:"신고 접수, 인증 평가·조사 업무를 한국보건의료정보원에 위탁 (시행령안). 보건의료정보원은 ‘중개매체 신고·인증 안내’ 페이지를 열었으나 신고 서식·인증 안내자료·제도 안내서는 ‘준비 중’.", src:3},
+    {st:"plan", k:"신고·운영 세부기준 (고시안 제14~32조)", v:"신고·변경신고·폐업·운영중단 신고 절차와 서식, 의료기관 정보의 정렬·표시, 의료광고 구분, 개인정보 보호, 중개매체 제공·운영 기준.", src:2},
+    {st:"plan", k:"인증·사후관리 (고시안 제33~45조)", v:"인증대상 규모 산정, 인증 신청·평가·평가위원회, 인증기준·세부 평가지표(별표2·3), 인증서·인증마크, 갱신·사후관리(자체점검·정기조사).", src:2},
+    {st:"plan", k:"통계 보고 (고시안 제46~50조)", v:"중개 건수(진료 개시 기준)·가입자 수 등 통계를 정해진 항목·산정방법으로 보고하고 관련 자료를 관리.", src:2},
+    {st:"plan", k:"제재", v:"의료관계 행정처분 규칙안: 중개업자를 처분 대상에 포함. 신고·인증 의무 위반, 개인정보 부당 처리 시 시정명령·영업정지·신고수리 취소. 과태료 부과기준은 시행령안에 포함(금액 미확인).", src:1},
+  ],
+  open: [
+    "시행규칙·시행령·고시 확정 공포본 (예고안에서 바뀔 수 있음)",
+    "신고 서식·첨부서류 목록, 접수 방법(온라인 여부)과 처리 기간",
+    "이미 운영 중인 플랫폼의 신고 기한·경과조치 (12.24 전 신고 필요 여부)",
+    "인증 신청 시기와 10만 명 산정 시점, 과태료 금액",
+  ],
+  log: [
+    {d:"2025-12-02", t:"의료법 개정안 국회 본회의 통과 — 중개매체 신고제·인증제 근거 마련", src:0},
+    {d:"2026-09-23", t:"의료법 시행령 개정안 입법예고(~11.2) — 신고 접수·인증 평가 한국보건의료정보원 위탁, 과태료 기준", src:1},
+    {d:"2026-10-19", t:"의료법 시행규칙·행정처분 규칙 개정안 입법예고(~11.9) — 신고 사항, 10만 명 이상 인증 의무, 행정처분", src:1},
+    {d:"2026-11-10", t:"「비대면진료 실시 및 관리에 관한 고시」 제정안 행정예고(~11.20) — 신고·운영기준, 인증, 통계보고", src:2},
+    {d:"2026-12-04", t:"보도: 굿닥 9만여 명 정보 유출 — 시행 전 플랫폼 보안기준 마련 요구 (인증기준 ‘정보 보호’와 직결)", src:5},
+    {d:"2026-12-07", t:"한국보건의료정보원 ‘중개매체 신고·인증 안내’ 확인 — 신고 서식·안내자료 아직 ‘준비 중’ (Claude 확인)", src:3},
+  ],
+  clinic: "의원은 환자가 쓰는 플랫폼이 신고된 중개매체인지 확인 필요. 플랫폼의 의료기관 정렬·광고 구분 기준이 바뀌어 노출 방식이 달라질 수 있음.",
+  service: "웰체크 앱이 비대면진료 요청 확인·진료 연결 기능을 제공하거나 제공할 계획이면 중개매체 신고 대상이 될 수 있음. 해당 여부 판단 필요(기능 범위 기준). 가입자 10만 명 이상이면 인증 대상.",
+  actions: [
+    "웰체크 기능이 ‘중개매체’에 해당하는지 법무 검토 (비대면진료 요청·연결·진료 실시 기능 유무)",
+    "해당 시 신고 준비: 매체 명칭·운영방식·이용료·정보 안전성 확보 조치 문서화",
+    "인증 대비: 본인확인 절차, 개인정보 보호·보안, 의료기관 정보 정렬·광고 구분 기준 점검",
+    "통계 보고 체계: 중개 건수(진료 개시 기준)·가입자 수 집계 기능 설계",
+    "보건의료정보원 서식 공개·고시 확정 공포 시 즉시 반영 (이 섹션 자동 표시)",
+  ],
+  refs: [
+    ["복지부 보도자료 2025.12.2 (의료법 개정안 국회 통과)", "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488108"],
+    ["복지부 보도자료 2026.10.18 (시행규칙·시행령 입법예고)", "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492252"],
+    ["복지부 공고 제2026-857호 (고시 제정안 행정예고 11.10)", "https://www.mohw.go.kr/board.es?mid=a10501010100&bid=0003&act=view&list_no=1492497"],
+    ["한국보건의료정보원 중개매체 신고·인증 안내", "https://www.khis.kr/menu.es?mid=a10220020000"],
+    ["국민참여입법센터 복지부 입법예고", "https://opinion.lawmaking.go.kr/gcom/ogLmPp?cptOfiOrgCd=1352000&isOgYn=Y"],
+    ["보도: 굿닥 정보 유출(뉴스더보이스, 12.4)", "https://news.google.com/search?q=%EA%B5%BF%EB%8B%A5%20%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%EB%B9%84%EB%8C%80%EB%A9%B4%EC%A7%84%EB%A3%8C&hl=ko&gl=KR&ceid=KR:ko"],
+  ],
+  kw: ["중개매체","중개업자","중개 플랫폼","중개플랫폼","플랫폼 인증","플랫폼 신고","비대면진료 플랫폼","비대면 플랫폼","실시 및 관리에 관한 고시"],
+};
+function brokerNews(){
+  const since = BROKER.asOf;
+  const rank = {gov:0, assoc:1, major:2, trade:3, other:4};
+  const hit = items.filter(it=>it.d > since && BROKER.kw.some(k=>it.title.includes(k)));
+  const seen = new Set(hit.map(it=>it.l));
+  // 복지부 게시판 전수 점검본에서도 찾기 (피드에 안 들어간 글 포함)
+  const mo = (mohw && mohw.items || []).filter(r=>r.d > since && /중개|비대면진료 실시 및 관리|의료법 시행규칙|의료법 시행령/.test(r.t) && !seen.has(r.l))
+    .map(r=>({d:r.d, title:r.t, l:r.l, s:"보건복지부", tier:"gov"}));
+  return hit.concat(mo).sort((a,b)=>(rank[a.tier]-rank[b.tier]) || b.d.localeCompare(a.d));
+}
+function renderBroker(){
+  const box = $("broker"); if (!box) return;
+  const B = BROKER, n = ddayOf(B.start), news = brokerNews();
+  const khis = mohw && mohw.pages && mohw.pages.khis_broker;
+  const stLabel = {done:["b-gov","법률 확정"], plan:["b-single","예고안"], wait:["b-conflict","미정"]};
+  const srcLink = i => { const r = B.refs[i]; return r ? ` <a href="${esc(safeUrl(r[1]))}" target="_blank" rel="noopener" class="bsrc">원문 ↗</a>` : ""; };
+  box.innerHTML = `<article class="iss broker">
+    <div class="top"><span class="dday">${ddayLabel(n)}</span><span class="badge b-single">하위법령·고시 확정 대기</span><span class="cat">${esc(B.start)} 시행</span><span class="cat">정리 ${esc(B.asOf)}</span></div>
+    <p class="what"><b>현재 상태:</b> ${esc(B.status)}<br>${esc(B.def)}</p>
+    ${news.length ? `<div class="fresh"><b>🆕 정리(${esc(B.asOf)}) 이후 새 소식 ${news.length}건</b> — 복지부·보건의료정보원 원문이면 아래 내용을 갱신해야 합니다
+      <ul>${news.slice(0,6).map(it=>`<li><span>${esc(it.d)} · ${esc(it.s)}${it.tier==="gov"?" · <b>정부 원문</b>":""}</span> <a href="${esc(safeUrl(it.l))}" target="_blank" rel="noopener">${esc(it.title)} ↗</a></li>`).join("")}</ul></div>` : ""}
+    ${khis ? `<div class="mvline">${khis.ready ? `<span class="mv ok">보건의료정보원 신고 서식 공개됨</span>` : `<span class="mv no">보건의료정보원 신고 서식 준비 중</span>`}<span>안내 페이지 점검 ${esc(fmtTime(khis.checkedAt))}${khis.changedAt?` · 마지막 변경 ${esc(fmtTime(khis.changedAt))}`:""}</span> <a href="https://www.khis.kr/menu.es?mid=a10220020000" target="_blank" rel="noopener">안내 페이지 ↗</a></div>` : ""}
+    <div class="tbl"><table class="bfacts"><thead><tr><th style="width:20%">항목</th><th>내용</th><th style="width:11%">단계</th></tr></thead><tbody>
+      ${B.facts.map(f=>{ const [c,l]=stLabel[f.st]; return `<tr><td><b>${esc(f.k)}</b></td><td>${esc(f.v)}${srcLink(f.src)}</td><td><span class="badge ${c}">${l}</span></td></tr>`; }).join("")}
+    </tbody></table></div>
+    <div class="cols">
+      <div class="col"><h4>현장 의료기관 영향</h4><p>${esc(B.clinic)}</p></div>
+      <div class="col svc"><h4>웰체크 서비스 영향</h4><p>${esc(B.service)}</p></div>
+    </div>
+    <div><h4 style="margin:0 0 6px;font-size:12px;color:var(--muted);letter-spacing:.04em">대응 방향</h4><ul class="act">${B.actions.map(a=>`<li><span>${esc(a)}</span></li>`).join("")}</ul></div>
+    <div class="open"><b>아직 정해지지 않은 것</b><ul>${B.open.map(o=>`<li>${esc(o)}</li>`).join("")}</ul></div>
+    <div><h4 style="margin:0 0 6px;font-size:12px;color:var(--muted);letter-spacing:.04em">업데이트 기록</h4>
+      <ul class="blog">${B.log.slice().sort((a,b)=>b.d.localeCompare(a.d)).map(x=>`<li><span>${esc(x.d)}</span><span>${esc(x.t)}${srcLink(x.src)}</span></li>`).join("")}</ul></div>
+    <div class="refs">${B.refs.map(([nm,u])=>`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${esc(nm)} ↗</a>`).join("")}</div>
+    <div class="mvline">${mvHtml(claimMohw("비대면진료 중개매체 신고", B.refs, null), true)}</div>
+  </article>`;
+}
+
+// ---------- 보건복지부 원문: 게시판 점검 현황 + 원문 대조 (최종 검증 기준) ----------
+// mohw = data/mohw.json {updatedAt, boards:{k:{name,url,checkedAt,ok,pages,scanned,added,newest,gap,err}}, items:[{b,id,t,d,l,h}]}
+let mohw = null, mohwIdx = [], mAllMode = "health";
+const MOHW_BOARD_NAME = {press:"보도자료",explain:"보도설명·해명",notice:"공지사항",gosi:"훈령·예규·고시·지침",law:"법령 공포",ipbup:"입법예고",survey:"현지조사 사전예고",photo:"포토뉴스",album:"현장앨범"};
+const MOHW_HOSTS = /(^|\.)mohw\.go\.kr|opinion\.lawmaking\.go\.kr\/gcom\/ogLmPp\/\d+[^ ]*1352000|law\.go\.kr/;
+function bigrams(s){
+  s = String(s||"").replace(/\[[^\]]*\]|보건복지부|복지부|보도설명자료|보도자료|설명자료|\.\.+|…/g,"").replace(/[^가-힣a-zA-Z0-9]/g,"");
+  const g = new Set(); for (let i=0;i<s.length-1;i++) g.add(s.slice(i,i+2)); return g;
+}
+const dayDiff = (a,b) => Math.abs((new Date(a+"T00:00:00") - new Date(b+"T00:00:00"))/864e5);
+let mohwDf = new Map(), mohwN = 0;
+const bgW = x => Math.log((mohwN+1)/((mohwDf.get(x)||0)+1)) + 0.05;   // 흔한 글자 묶음(고시·개정·시행 등)은 가볍게
+function setMohw(data){
+  mohw = data && Array.isArray(data.items) ? data : null;
+  mohwIdx = (mohw ? mohw.items : []).map(r=>({...r, g:bigrams(r.t)}));
+  mohwN = mohwIdx.length; mohwDf = new Map();
+  mohwIdx.forEach(r=>r.g.forEach(x=>mohwDf.set(x,(mohwDf.get(x)||0)+1)));
+  mohwIdx.forEach(r=>{ let s=0; r.g.forEach(x=>s+=bgW(x)); r.w=s; });
+  items.forEach(it=>{ delete it.mohw; });
+}
+// 제목 유사도(2글자 묶음 겹침, 흔한 묶음은 낮은 가중치)로 복지부 원문 후보를 찾는다. 날짜를 주면 ±14일 안에서만.
+function mohwMatch(text, d, min){
+  if (!mohwIdx.length) return null;
+  const g = bigrams(text); if (g.size < 4) return null;
+  let gw = 0; g.forEach(x=>gw+=bgW(x));
+  let best = null;
+  for (const r of mohwIdx){
+    if (d && r.d && dayDiff(r.d, d) > 14) continue;
+    if (r.g.size < 4) continue;
+    let inter = 0, iw = 0; g.forEach(x=>{ if (r.g.has(x)){ inter++; iw += bgW(x); } });
+    if (inter < 5) continue;
+    const sc = iw / Math.min(gw, r.w);
+    if (sc >= (min||0.5) && (!best || sc > best.sc)) best = {...r, sc};
+  }
+  return best;
+}
+// 피드 기사 하나의 복지부 원문 (복지부 글 자신이면 그 자체가 원문)
+function itemMohw(it){
+  if (it.mohw !== undefined) return it.mohw;
+  if (it.s && it.s.startsWith("보건복지부")) return it.mohw = {self:true, t:it.title, l:it.l, d:it.d};
+  return it.mohw = mohwMatch(it.title, it.d, 0.5);
+}
+// 정리된 항목(팩트체크·대응 과제·요약)의 복지부 원문 상태: ok(근거에 복지부 원문 링크) / cand(자동 대조 후보) / no(미확인)
+function claimMohw(text, refs, d){
+  const direct = (refs||[]).find(([n,u])=>MOHW_HOSTS.test(String(u||"")));
+  if (direct) return {st:"ok", t:direct[0], l:direct[1]};
+  const m = mohwMatch(text, d, 0.45);
+  if (m) return {st:"cand", t:m.t, l:m.l, d:m.d};
+  return {st:"no"};
+}
+const MV_LABEL = {ok:"✓ 복지부 원문", cand:"복지부 원문 후보", no:"⚠ 복지부 원문 미확인", self:"복지부 원문"};
+function mvHtml(v, withLink){
+  const cls = {ok:"ok", cand:"cand", no:"no"}[v.st];
+  const link = withLink && v.l ? ` <a href="${esc(safeUrl(v.l))}" target="_blank" rel="noopener" title="${esc(v.t||"")}">${esc((v.t||"원문").slice(0,40))}${(v.t||"").length>40?"…":""} ↗</a>` : "";
+  return `<span class="mv ${cls}">${MV_LABEL[v.st]}</span>${link}`;
+}
+function mohwHealth(){
+  if (!mohw || !mohw.boards) return {state:"none"};
+  const bs = Object.entries(mohw.boards);
+  const bad = bs.filter(([k,b])=>!b.ok || b.gap);
+  const age = (Date.now() - new Date(mohw.updatedAt)) / 36e5;
+  return {state: bad.length ? "bad" : age > 30 ? "stale" : "ok", bad, n:bs.length, age};
+}
+function renderMohwStrip(){
+  const el = $("mohwStrip"); if (!el) return;
+  const h = mohwHealth();
+  const nf = $("nFact");
+  if (h.state==="none"){
+    el.className = "mstrip warn";
+    el.innerHTML = `<b>보건복지부 사이트 점검 기록 없음</b><span>다음 자동 수집(09:00) 때부터 복지부 게시판 9곳을 매일 점검합니다.</span><a href="#factcheck">점검 현황 →</a>`;
+    if (nf){ nf.textContent = "!"; nf.title = "복지부 점검 기록 없음"; }
+    return;
+  }
+  const since = new Date(Date.now()-3*864e5).toISOString().slice(0,10);
+  const fresh = mohw.items.filter(r=>r.d>=since && r.h).length;
+  el.className = "mstrip" + (h.state==="ok" ? "" : " warn");
+  el.innerHTML = h.state==="ok"
+    ? `<b>보건복지부 사이트 점검 정상</b><span>게시판 ${h.n}곳 · 마지막 점검 ${esc(fmtTime(mohw.updatedAt))} · 최근 3일 보건의료 관련 새 글 ${fresh}건</span><a href="#notices">복지부 전체 목록 →</a><a href="#factcheck">원문 대조 →</a>`
+    : h.state==="stale"
+      ? `<b>보건복지부 사이트 점검이 ${Math.round(h.age)}시간 동안 없었습니다</b><span>자동 수집이 멈췄을 수 있습니다. GitHub Actions 실행 기록을 확인하세요.</span><a href="#factcheck">점검 현황 →</a>`
+      : `<b>보건복지부 게시판 ${h.bad.length}곳 점검 이상</b><span>${h.bad.map(([k,b])=>esc(b.name)+(b.gap?" (누락 의심)":" (읽기 실패)")).join(", ")} · 해당 게시판을 직접 확인하세요.</span><a href="#factcheck">점검 현황 →</a>`;
+  if (nf){ nf.textContent = h.state==="ok" ? "" : "!"; nf.title = h.state==="ok" ? "" : "복지부 점검 이상"; }
+}
+function renderMohwCoverage(){
+  const tb = $("mcov"); if (!tb) return;
+  if (!mohw || !mohw.boards){ tb.innerHTML = `<tr><td colspan="5">아직 점검 기록이 없습니다. GitHub 자동 수집(매일 09:00)이 처음 실행되면 채워집니다.</td></tr>`; $("mcovMeta").textContent = "점검 기록 없음"; return; }
+  $("mcovMeta").textContent = `마지막 점검 ${fmtTime(mohw.updatedAt)} · 보관 ${mohw.items.length}건 · 게시판마다 지난번 읽은 글이 나올 때까지 다음 쪽을 이어 읽음`;
+  tb.innerHTML = Object.entries(mohw.boards).map(([k,b])=>{
+    const st = !b.ok ? `<span class="mv bad">읽기 실패</span> ${esc(b.err||"")}` : b.gap ? `<span class="mv bad">누락 의심</span> 읽은 범위(${b.pages}쪽) 밖에 글이 더 있을 수 있음 · 게시판 직접 확인` : `<span class="mv ok">정상</span> 새 글 ${b.added}건`;
+    return `<tr><td><a href="${esc(safeUrl(b.url))}" target="_blank" rel="noopener">${esc(b.name)} ↗</a></td><td>${esc(fmtTime(b.checkedAt))}</td><td>${b.pages}쪽 · ${b.scanned}건</td><td>${esc(b.newest||"-")}</td><td>${st}</td></tr>`;
+  }).join("");
+}
+function renderMohwVerify(){
+  const box = $("mver"); if (!box) return;
+  const rows = [];
+  ISSUES.forEach(x=>{ rows.push({k:"대응 과제", t:x.title, v:claimMohw(x.title, (x.refs||[]).map(r=>Array.isArray(r)?r:[r.label||r.t||"", r.url||r.l||""]), null)}); });
+  FACTS.forEach(f=>{ rows.push({k:"팩트체크", t:f.c, v:claimMohw(f.c, f.refs, null)}); });
+  (brief && brief.points || []).forEach(p=>{
+    const byId = new Map(items.map(i=>[i.id,i]));
+    const refs = (p.refs||[]).map(r=>{ const it = typeof r==="string" ? byId.get(r) : null; return it ? [it.s, it.l] : (Array.isArray(r)?r:null); }).filter(Boolean);
+    rows.push({k:"뉴스 요약", t:p.title, v:claimMohw(p.title+" "+(p.body||""), refs, null)});
+  });
+  const order = {no:0, cand:1, ok:2};
+  rows.sort((a,b)=>order[a.v.st]-order[b.v.st]);
+  const cnt = s => rows.filter(r=>r.v.st===s).length;
+  box.innerHTML = `<p class="purpose" style="margin-top:0">복지부 원문 ✓ ${cnt("ok")} · 후보 ${cnt("cand")} · 미확인 ${cnt("no")} — ‘미확인’은 복지부 사이트에 아직 원문이 없거나 다른 기관(심평원·공단·국회 등) 소관인 항목입니다. 확정 표현은 복지부 원문 ✓ 항목에만 씁니다.</p>
+    <div class="mvlist">${rows.map(r=>`<div class="mvrow"><div><div class="k">${esc(r.k)}</div>${esc(r.t)}</div><div>${mvHtml(r.v,false)}</div>
+      ${r.v.l?`<div class="src">${r.v.st==="cand"?"자동 대조 후보":"근거"}: <a href="${esc(safeUrl(r.v.l))}" target="_blank" rel="noopener">${esc(r.v.t||"원문")} ↗</a>${r.v.d?` (${esc(r.v.d)})`:""}</div>`:""}</div>`).join("")}</div>`;
+}
+function renderMohwAll(){
+  const box = $("mohwAll"); if (!box) return;
+  const sel = $("mBoardSel");
+  if (sel && sel.options.length<=1) sel.insertAdjacentHTML("beforeend", Object.entries(MOHW_BOARD_NAME).map(([k,n])=>`<option value="${k}">${esc(n)}</option>`).join(""));
+  if (!mohw){ box.innerHTML = `<div class="empty">아직 복지부 게시판 점검 기록이 없습니다. 다음 자동 수집 때 채워집니다.</div>`; return; }
+  const since = new Date(Date.now()-30*864e5).toISOString().slice(0,10);
+  const b = sel ? sel.value : "";
+  const list = mohw.items.filter(r=>r.d>=since && (!b||r.b===b) && (mAllMode==="all" || r.h));
+  if (!list.length){ box.innerHTML = `<div class="empty">조건에 맞는 글이 없습니다.</div>`; return; }
+  const groups = new Map(); list.forEach(r=>{ if(!groups.has(r.d)) groups.set(r.d,[]); groups.get(r.d).push(r); });
+  box.innerHTML = [...groups.keys()].sort((x,y)=>y.localeCompare(x)).map(d=>`<div class="group"><h3>${esc(fmtDay(d))}<span>${groups.get(d).length}건</span></h3>${groups.get(d).map(r=>`<div class="row${r.h?"":" dim"}"><div class="d">${esc(r.d)}</div><div class="t"><a href="${esc(safeUrl(r.l))}" target="_blank" rel="noopener">${esc(r.t)}</a><div class="meta"><span class="b">${esc(MOHW_BOARD_NAME[r.b]||r.b)}</span></div></div><div class="side"><span class="tier gov">복지부 원문</span></div></div>`).join("")}</div>`).join("");
+}
+document.addEventListener("click", e=>{
+  const t = e.target.closest && e.target.closest("#mAllHealth,#mAllAll"); if (!t) return;
+  mAllMode = t.id==="mAllAll" ? "all" : "health";
+  $("mAllHealth").setAttribute("aria-pressed", mAllMode==="health"); $("mAllAll").setAttribute("aria-pressed", mAllMode==="all");
+  renderMohwAll();
+});
+document.addEventListener("change", e=>{ if (e.target && e.target.id==="mBoardSel") renderMohwAll(); });
+function renderMohwAllViews(){ renderMohwStrip(); renderMohwCoverage(); renderMohwVerify(); renderMohwAll(); renderFacts(); }
+
 function renderFacts(){
   $("facts").innerHTML = FACTS.map(f=>{
     const cls = {gov:"b-gov",cross:"b-cross",single:"b-single",conflict:"b-conflict"}[f.s];
-    return `<tr><td><b>${esc(f.c)}</b></td><td>${esc(f.r)}</td><td><span class="badge ${cls}">${esc(f.sl)}</span></td>
+    const mv = claimMohw(f.c, f.refs, null);
+    return `<tr><td><b>${esc(f.c)}</b></td><td>${esc(f.r)}</td><td><span class="badge ${cls}">${esc(f.sl)}</span></td><td>${mvHtml(mv, mv.st!=="no")}</td>
       <td><div class="refs">${f.refs.map(([n,u])=>`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}</div></td></tr>`;
   }).join("");
 }
@@ -1482,16 +2311,18 @@ function renderBrief(){
       return [r.label||r[0], r.url||r[1]];
     }).filter(Boolean).slice(0,5);
     return `<article class="pt">
-      <div class="top"><span class="badge ${cls}">${label}</span>${(p.cats||[]).map(c=>`<span class="cat">${esc(catName(c))}</span>`).join("")}</div>
+      <div class="top"><span class="badge ${cls}">${label}</span>${[...new Set((p.cats||[]).map(c=>chronicCat(c, p.title)))].map(c=>`<span class="cat">${esc(catName(c))}</span>`).join("")}</div>
       <h3>${esc(p.title)}</h3><p>${esc(p.body)}</p>
       ${(p.clinic||p.service||p.action)?`<dl class="imp">${p.clinic?`<dt>의료기관</dt><dd>${esc(p.clinic)}</dd>`:""}${p.service?`<dt>웰체크</dt><dd>${esc(p.service)}</dd>`:""}${p.action?`<dt>대응</dt><dd>${esc(p.action)}</dd>`:""}</dl>`:""}
       ${refs.length?`<div class="refs">${refs.map(([n,u])=>`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("")}</div>`:""}
+      <div class="mvline">${mvHtml(claimMohw(p.title+" "+(p.body||""), refs, null), true)}</div>
     </article>`;
   }).join("");
 }
 function filtered(){
   const q = $("q").value.trim().toLowerCase(), tier=$("tierSel").value, chk=$("checkSel").value;
-  return items.filter(it=>(!catSel||it.cat===catSel) && (!tier||it.tier===tier) && (!chk||it.check===chk)
+  return items.filter(it=>(!catSel||it.cat===catSel) && (!tier||it.tier===tier)
+    && (!chk || (chk==="mohw" ? !!itemMohw(it) : chk==="nomohw" ? !itemMohw(it) : it.check===chk))
     && (!q || (it.title+" "+it.s).toLowerCase().includes(q))
     && (!termSel || (termSel.startsWith("pin:") ? pinHit(it,termSel.slice(4)) : tokens(it.title).includes(termSel))));
 }
@@ -1512,9 +2343,11 @@ function renderChips(){
 function rowHtml(it){
   const [cls,label] = BADGE[it.check]||BADGE.single;
   const peers = it.peers&&it.peers.length ? ` · 함께 보도: ${it.peers.map(p=>`<a href="${esc(safeUrl(p.l))}" target="_blank" rel="noopener">${esc(p.s)}</a>`).join(", ")}` : "";
+  const mo = itemMohw(it);
+  const mlink = mo && !mo.self ? ` · <span class="mv cand" title="제목 유사도로 찾은 복지부 원문 후보">복지부 원문</span> <a href="${esc(safeUrl(mo.l))}" target="_blank" rel="noopener" title="${esc(mo.t)}">${esc(mo.t.slice(0,34))}${mo.t.length>34?"…":""} ↗</a>` : "";
   return `<div class="row"><div class="d">${esc(it.d)}</div>
     <div class="t"><a href="${esc(safeUrl(it.l))}" target="_blank" rel="noopener">${esc(it.title)}</a>
-      <div class="meta"><span>${esc(it.s)}</span><span class="cat">${esc(catName(it.cat))}</span>${peers}</div></div>
+      <div class="meta"><span>${esc(it.s)}</span><span class="cat">${esc(catName(it.cat))}</span>${peers}${mlink}</div></div>
     <div class="side"><span class="badge ${cls}" title="같은 사안 보도 출처 ${it.nsrc}곳">${label}${it.nsrc>1?" "+it.nsrc:""}</span><span class="tier ${it.tier}">${TIER_LABEL[it.tier]}</span></div></div>`;
 }
 function renderFeed(){
@@ -1541,8 +2374,11 @@ function setLastRun(t){
 }
 const NOTICE_ORGS = [
   {s:"보건복지부", board:"https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003"},
+  {s:"보건복지부(고시·지침)", board:"https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026"},
+  {s:"보건복지부(법령·입법예고)", board:"https://opinion.lawmaking.go.kr/gcom/ogLmPp?cptOfiOrgCd=1352000&isOgYn=Y"},
   {s:"건강보험심사평가원", board:"https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100"},
   {s:"국민건강보험공단", board:"https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do"},
+  {s:"한국보건의료정보원", board:"https://www.khis.kr/board.es?mid=a10301000000&bid=0001"},
 ];
 function renderNotices(){
   const box = $("notices"); if (!box) return;
@@ -1559,7 +2395,7 @@ function renderNotices(){
 document.addEventListener("click", e=>{
   if (e.target.closest && e.target.closest("#noticeAll")){ catSel="notice"; termSel=""; renderFeed(); location.hash="news"; setTimeout(()=>$("h-feed").scrollIntoView(),50); }
 });
-function renderAll(){ renderIssues(); renderWatch(); renderNotices(); renderBrief(); renderFeed(); renderPlanning(); navCounts(); }
+function renderAll(){ renderIssues(); renderBroker(); renderWatch(); renderNotices(); renderBrief(); renderFeed(); renderPlanning(); navCounts(); renderMohwAllViews(); }
 function navCounts(){
   const recent = new Date(Date.now()-7*864e5).toISOString().slice(0,10);
   const nN=$("nNotices"), nW=$("nNews");
@@ -1656,12 +2492,14 @@ function repoInfo(){
 }
 async function loadStatic(quiet){
   try{
-    const [f,b] = await Promise.all([
+    const [f,b,mo] = await Promise.all([
       fetch(`data/feed.json?ts=${Date.now()}`,{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject(r.status)),
-      fetch(`data/brief.json?ts=${Date.now()}`,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)
+      fetch(`data/brief.json?ts=${Date.now()}`,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null),
+      fetch(`data/mohw.json?ts=${Date.now()}`,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)
     ]);
     const changed = f.updatedAt !== updatedAt;
     items = normalize(f.items||[]); updatedAt = f.updatedAt||null; if (b) brief = b;
+    setMohw(mo);
     setLastRun(updatedAt);
     setCap("db","ok",`${items.length}건`);
     setCap("sample", brief&&brief.by==="refresh"?"ok":"wait", brief? `요약 ${fmtTime(brief.updatedAt)}` : "요약 없음");
@@ -1701,6 +2539,7 @@ if (STATIC){
     startPlanning(v);
     C.use("user").then(u=>{ if (u && u.id) u.id().then(id=>{ planUid=id||null; }).catch(()=>{}); }).catch(()=>{});
     C.use("assets").then(a=>{ assetsApi = a || null; renderPlanning(); }).catch(()=>{ assetsApi=null; });
+    C.use("downloads").then(d=>{ downloadsApi = d || null; renderPlanning(); }).catch(()=>{ downloadsApi=null; });
     const timer = setTimeout(()=>{ if(!dbLoaded){ setCap("db","wait","응답 지연"); status("저장소 응답이 늦습니다 · 잠시 후 자동으로 표시됩니다"); } },10000);
     db.doc("feed/latest").onSnapshot(snap=>{
       if (!snap.fromCache){ dbLoaded=true; clearTimeout(timer); }
@@ -1714,6 +2553,7 @@ if (STATIC){
       renderAll();
     }, e=>{ clearTimeout(timer); setCap("db","bad","오류 "+(e.code||"")); status("저장소 오류: "+esc(e.code||"")); });
     db.doc("feed/brief").onSnapshot(snap=>{ if(busy) return; brief = snap.exists ? snap.data() : null; renderBrief(); }, ()=>{});
+    db.doc("feed/mohw").onSnapshot(snap=>{ if(busy) return; setMohw(snap.exists ? snap.data() : null); renderAll(); }, ()=>{});
   });
   // 브라우저 검색 (Claude 데스크톱 앱에서만 제공)
   mcpReady = withTimeout(C.use("mcp"), 15000).then(v=>{
@@ -1775,7 +2615,24 @@ async function fetchPublicNotices(){
   const a = text.indexOf("{"), b = text.lastIndexOf("}");
   if (a<0 || b<a) throw {code:"bad_page", message:"공개 수집본을 읽지 못함"};
   const data = JSON.parse(text.slice(a,b+1));
-  return (data.items||[]).filter(r=>r.q==="notice");
+  // 공지·복지부 보도자료뿐 아니라 GitHub이 매일 모은 기사 전체를 합친다 (이 화면의 검색이 일부 실패해도 빠지지 않게)
+  return (data.items||[]).filter(r=>r && r.t && r.l);
+}
+// 복지부 게시판 전수 점검본 (GitHub 수집기가 매일 만든 data/mohw.json). 저장소 한 문서(256KB) 안에 들어가도록 최근 것만 남긴다.
+const PUBLIC_MOHW = PUBLIC_FEED.replace("feed.json","mohw.json");
+async function fetchPublicMohw(){
+  const opt = ()=>{ const o={cache:false}; if (typeof AbortSignal!=="undefined" && AbortSignal.timeout) o.signal=AbortSignal.timeout(45000); return o; };
+  await mcp.callTool("host:claude_browser","navigate",{url:PUBLIC_MOHW+"?ts="+Date.now()},opt());
+  const text = textOf(await mcp.callTool("host:claude_browser","get_page_text",{max_chars:2000000},opt()));
+  const a = text.indexOf("{"), b = text.lastIndexOf("}");
+  if (a<0 || b<a) throw {code:"bad_page", message:"복지부 점검본을 읽지 못함"};
+  const data = JSON.parse(text.slice(a,b+1));
+  if (!data || !Array.isArray(data.items)) throw {code:"bad_page", message:"복지부 점검본 형식이 다름"};
+  let keep = data.items.map(r=>({b:r.b, id:r.id, t:r.t, d:r.d, l:r.l, h:r.h}));
+  const fit = () => JSON.stringify({...data, items:keep}).length < 230000;
+  for (const days of [120, 90, 60, 45, 30]){ if (fit()) break; const since = new Date(Date.now()-days*864e5).toISOString().slice(0,10); keep = keep.filter(r=>r.d>=since); }
+  while (!fit()) keep = keep.slice(0, Math.floor(keep.length*0.85));
+  return {updatedAt:data.updatedAt, boards:data.boards||{}, pages:data.pages||{}, items:keep};
 }
 async function summarize(list){
   if (!sample) return null;
@@ -1789,9 +2646,11 @@ async function summarize(list){
 - 제목 목록에 근거가 있는 내용만 쓰고, 추측하지 마세요. 수치는 제목에 있는 그대로만 쓰세요.
 - 팩트 노트와 충돌하거나 기사 간 수치가 다르면 status를 "conflict"로 하고 body에 어느 부분이 다른지 적으세요.
 - status: 공식기관(tier=gov) 보도가 근거에 있으면 "gov", 서로 다른 출처 2곳 이상이면 "cross", 하나뿐이면 "single".
-- 2027년 수가·보험료·청구 변경, 건강보험정책심의위원회 의결, 제도 개편, 비대면진료, 만성질환관리료, 복지부 제도 변경, 협회(병협·의협·간협·약사회·의료기사)의 의견·성명을 우선하세요.
+- 최종 검증 기준은 보건복지부 원문입니다. src가 '보건복지부'로 시작하는 항목(보도자료·고시·법령·입법예고)이 있는 사안은 반드시 그 id를 refs 첫 번째에 넣고, '확정·의결·시행' 같은 단정 표현은 복지부 원문이 있을 때만 쓰세요. 복지부 원문이 없으면 body 끝에 "(복지부 원문 미확인)"을 붙이세요.
+- 2027년 수가·보험료·청구 변경, 건강보험정책심의위원회 의결, 제도 개편, 비대면진료, 만성질환 제도, 복지부 제도 변경, 협회(병협·의협·간협·약사회·의료기사)의 의견·성명을 우선하세요.
+- 주의: ‘일차의료 만성질환관리(만관제·통합관리료, 복지부 수가)’, ‘고혈압·당뇨병 등록관리사업(질병관리청·지자체, 통합관리센터)’, ‘만성질환관리료(의원 수가 항목)’는 서로 다른 제도입니다. 한 사안에 섞어 쓰지 말고, 기사가 어느 제도인지 제목으로 분명하지 않으면 cats를 "chronic_etc"로 두세요.
 - refs에는 근거 기사 id를 1~4개 넣으세요.
-출력은 JSON 객체 하나만: {"points":[{"title":"한 줄 제목","body":"2~3문장","clinic":"1문장","service":"1문장","action":"1문장","status":"gov|cross|single|conflict","cats":["fee|council|reform|tele|chronic|notice|watch|mohw|premium|kha|kma|kna|kpa|tech|auto|hira"],"refs":["id"]}]}
+출력은 JSON 객체 하나만: {"points":[{"title":"한 줄 제목","body":"2~3문장","clinic":"1문장","service":"1문장","action":"1문장","status":"gov|cross|single|conflict","cats":["fee|council|reform|tele|chronic_pc|chronic_reg|chronic|chronic_etc|notice|watch|mohw|premium|kha|kma|kna|kpa|tech|auto|hira"],"refs":["id"]}]}
 
 [팩트 노트]
 ${facts}
@@ -1836,11 +2695,17 @@ $("refreshBtn").addEventListener("click", async ()=>{
     done++; prog.style.width = (done/jobs.length*85)+"%";
   }
   // 3) 실무 정보(기관 공지): GitHub 자동 수집본에서 가져온다 (기관 게시판은 링크 추출이 필요해 GitHub 수집기가 담당)
-  status("실무 정보(기관 공지) 가져오는 중…");
+  status("복지부 원문·기관 공지·매일 수집본 가져오는 중…");
   try{
     const notes = await fetchPublicNotices();
     notes.forEach(r=>raw.push(r));
   }catch(e){ errs.push(`[공지] ${errText(e)}`); }
+  status("보건복지부 게시판 점검본 가져오는 중…");
+  try{
+    const mo = await fetchPublicMohw();
+    setMohw(mo); renderMohwAllViews();
+    if (db) await db.doc("feed/mohw").set(mo);
+  }catch(e){ errs.push(`[복지부 점검본] ${errText(e)}`); notice("보건복지부 게시판 점검본을 가져오지 못했습니다. 팩트체크 → 점검 현황에서 마지막 점검 시각을 확인하세요."); }
   if (!raw.length) return finish("새 기사를 가져오지 못했습니다", `검색 ${jobs.length}개가 모두 실패했습니다. 첫 오류: ${errs[0]||"결과 없음"}`);
   if (errs.length) console.warn("일부 검색 실패", errs);
   // merge with previous, keep newest 400
