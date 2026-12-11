@@ -841,9 +841,11 @@ const WATCHES = [{
     "청구: 위탁기관 일괄청구 유지, 위탁의뢰관리료(A)+수탁검사료(B) PAIR 코드, JS005에 수탁기관 기호·의뢰일·PAIR번호·재위탁 여부 (11.23 보도)",
     "지급: 공단이 수탁검사료를 수탁기관에 직접 지급, 본인부담금은 위탁기관이 수납",
     "「검체검사 위탁에 관한 기준」 개정안 행정예고(11.16, 의견 12.6까지) · 계약현황 신고 11.23~12.18 (1월 청구는 12.31까지 신고 필수)",
-    "11.30 확인: 분석·관리료 세부 고시는 아직 없음 (11.26~27 나온 청구방법 고시 제2026-241호는 고가약 특정내역 MT072 개정으로 무관)"
+    "11.30 확인: 분석·관리료 세부 고시는 아직 없음 (11.26~27 나온 청구방법 고시 제2026-241호는 고가약 특정내역 MT072 개정으로 무관)",
+    "12.4 고시 제2026-252호(상대가치점수, 2027.1.1): 검체검사 점수 인하만 있고 분석·관리료는 없음 (별지 전 시트·질의응답 확인)",
+    "🆕 12.8 심평원 수가파일('27.1.1, 의협 ‘건강보험 고시 및 지침 안내’ 게시): 임상결과 분석·관리료 코드 B0002 신설(12.7 수정: 의원급만 단가), 위탁관리료·수탁검사료 산정코드 4번째 자리 A/B 신설, 기존 Z 삭제. ‘위·수탁 개편 고시 발령 이전’ 우선 제공 파일 — 고시 후 수정·재공지 예정"
   ],
-  todo:"아직 미확정: 임상결과 분석·관리료의 대상 상병·공유체계 요건·청구코드 · 수탁기관 질관리 평가 지표 · 행정예고 최종 고시"
+  todo:"아직 미확정: 복지부 위·수탁 개편 고시(발령 전) · B0002 대상 상병·공유체계 요건·산정 횟수 기준 · 수탁기관 질관리 평가 지표"
 },{
   id:"telemed-fee",
   title:"비대면진료 본사업 수가·청구코드 (관리료 30% 가산 폐지 건정심·고시)",
@@ -856,7 +858,10 @@ const WATCHES = [{
     "✅ 11.27 제21차 건정심 의결(복지부 보도자료): 일률 30% 가산 삭제, 야간·공휴·토요·소아 가산 적용(중복 가능), 의원 ‘초·재진 비대면 진찰료’·약국 ‘비대면 약제비’, 같은 기관 월 최대 2회, 2027.1 시행 — 남은 것: 연내 고시 원문·청구코드",
     "폐지 시 연 약 120억원 절감 (의료기관 107억 · 약국 13억)",
     "신설 수가·새 청구코드는 아직 보도 없음",
-    "시행규칙안: 초진 같은 시·도, 처방 7일(1회 30일), 반기 진료의 30% 이내, 의사 월평균 500건"
+    "시행규칙안: 초진 같은 시·도, 처방 7일(1회 30일), 반기 진료의 30% 이내, 의사 월평균 500건",
+    "12.7 복지부 보도설명: 시행규칙·행정처분 규칙은 규제합리화위·법제처 심사 남음, ‘비대면진료 실시 및 관리 고시’(11.10 행정예고)도 확정 전 — 12.11 규제합리화위 심사",
+    "12.10 의협 정례브리핑: 초진 처방 7일 유지·‘이력 근거 30일 예외’ 삭제 요구, 완화 시 회원과 비대면진료 참여 여부 재검토 경고",
+    "12.11 확인: 비대면 수가 고시·심평원 수가파일·청구 안내 모두 아직 없음 (의협 고시 안내 게시판에도 없음). 현행 시범사업 지침은 10.30 개정본(11.1 시행)"
   ],
   todo:"건정심·고시가 나오면 확인할 것: 관리료 폐지 의결 여부와 시행일 · 청구코드/특정내역 기재 방법 · 본인부담 변화 · 약국 조제료 가산 · 신설 수가(협진·자문 등) 여부 · 시행규칙 확정본(처방일수·건수 한도)"
 }];
@@ -931,6 +936,8 @@ const TIMELINE = [
   {d:"2026-12-06", st:"done", t:"「검체검사 위탁에 관한 기준」 개정안 의견 마감", s:"행정예고(11.16) 의견수렴 기한. 재위탁 제한·예외 기준 논의", issue:"lab"},
   {d:"2026-12-18", st:"done", t:"검체 위·수탁 계약현황 신고 집중기간 마감", s:"위탁기관이 보건의료자원통합신고포털에서 신고 (11.23 시작)", issue:"lab"},
   {d:"2026-12-31", st:"done", t:"계약현황 신고 최종 기한 (1월 청구분)", s:"미신고·불일치 시 요양급여비용 지급 차질", issue:"lab"},
+  {d:"2026-12-08", st:"done", t:"심평원 수가파일('27.1.1) — 검체 위·수탁 코드 선공개", s:"임상결과 분석·관리료 B0002(의원급), 위탁관리료·수탁검사료 산정코드 A/B 신설, Z 삭제. 위·수탁 개편 고시 발령 전 자료", issue:"lab"},
+  {d:"2026-12-11", st:"plan", t:"규제합리화위원회 — 비대면진료 시행규칙 심사", s:"이후 법제처 심사 → 시행규칙·‘비대면진료 실시 및 관리 고시’ 확정 예정 (12.7 복지부 설명)", issue:"tele"},
   {d:"2026-12-24", st:"done", t:"비대면진료 제도화 시행", s:"개정 의료법·시행령. 초진 같은 시·도, 처방 7일, 반기 30% 한도(시행규칙안)", issue:"tele"},
   {d:"2027-01-01", st:"done", t:"2027 환산지수·지역필수의료 수가 개편", s:"의원 초진 21,210원(+12.6%), 입원료 7~10%, 중증수술 20%", issue:"fee"},
   {d:"2027-01-01", st:"done", t:"검체 수가 인하 · 위·수탁 구분지급 · 조건부 보상 시작", s:"702개 항목 인하, 위탁관리료 폐지, 분석·관리료 1,400원 (2년)", issue:"lab"},
@@ -1997,9 +2004,9 @@ const FACTS = [
   {c:"2027 건강보험료율 7.19% 동결", r:"제15차 건정심(2026.9.8) 의결. 재산보험료 부과점수당 금액 211.5원도 유지. 희귀·중증난치 본인부담 10%→5% 인하 함께 의결.", s:"gov", sl:"공식확인", refs:[["약사공론(복지부 보도자료)","https://www.kpanews.co.kr/news/articleView.html?idxno=543145"],["세계일보","https://www.segye.com/newsView/20260908515367"]]},
   {c:"장기요양보험료율 인상", r:"2027년 인상 확정, 세대당 월평균 약 1,100원 증가(장기요양위원회 10.30). 칼럼이 제시한 0.9994%(건보료 합산 8.19%)는 고시 원문으로 재확인 필요.", s:"cross", sl:"교차확인", refs:[["연합뉴스","https://news.google.com/search?q=%EC%9E%A5%EA%B8%B0%EC%9A%94%EC%96%91%EB%B3%B4%ED%97%98%EB%A3%8C%EC%9C%A8%20%EC%9D%B8%EC%83%81%201%EC%B2%9C100%EC%9B%90&hl=ko&gl=KR&ceid=KR:ko"],["보험저널 칼럼","https://www.insjournal.co.kr/news/articleView.html?idxno=33858"]]},
   {c:"지역·필수의료 2.7조 선투입", r:"제19차 건정심(10.28) 의결. 연 3.6조 중 2.7조 시행시기 확정, 0.9조는 연내 추가 논의. 의원 초진 상대가치 6%·재진 4%, 병원급 2%, 일반병실 입원료 7%·중환자실 10%, 중증수술 1,670개 20%, 비수도권 분만·신생아 10% 가산(1월), 수술·처치 2,740개 10% 가산(3월). 재원은 검체 702개·CT/MRI 480개 수가 인하 등 약 2.6조 절감. 관련 고시는 11월 중 개정 예정.", s:"gov", sl:"공식확인", refs:[["경향신문","https://www.khan.co.kr/article/202610281648001/"],["라포르시안","https://www.rapportian.com/news/articleView.html?idxno=241753"],["서울경제","https://www.sedaily.com/article/20107257"]]},
-  {c:"위탁기관(의원) 조건부 보상 ‘임상결과 분석·관리료’", r:"10.28 제19차 건정심 의결 — 복지부 보도자료 원문(첨부 본문)으로 확인: 위·수탁기관 중 질 향상 요건을 갖춘 기관에 2년간 조건부 차등 보상. 의원급 위탁기관이 수탁기관 등과 검사결과를 신속·정확하게 공유하는 체계를 갖추고 만성질환자 등에 분석·관리를 제공하면 환자당 연 4회까지 ‘임상결과 분석·관리료’(회당 1,400원). 환자당 평균 검사 처방량 적정성 등 성과에 따른 기관 단위 보상도 함께. 12.4 상대가치점수 고시(제2026-252호)에는 이 관리료가 없어 별도 고시 대기. 대상 상병·공유 요건·청구 방식은 공개 자료에 없음. 배분율 35:65(25/45+10/20)는 6.25 확정 구조이며 10.28 자료엔 수치 없음. 청구는 ‘위탁기관 일괄청구 후 분리지급’(의협 TF, 6월)과 ‘공단 직접 구분지급’(10월 보도) 표현이 엇갈림.", s:"gov", sl:"공식확인 · 고시 대기", refs:[["복지부 보도자료 10.28 (원문)","https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492342"],["의학신문 10.28","https://www.bosa.co.kr/news/articleView.html?idxno=3015044"],["메디칼업저버 10.28","https://www.monews.co.kr/news/articleView.html?idxno=414909"],["청년의사 6.25","https://www.docdocdoc.co.kr/news/articleView.html?idxno=3040365"],["메디파나 11.5(내과의사회)","https://www.medipana.com/news/articleView.html?idxno=421018"]]},
+  {c:"위탁기관(의원) 조건부 보상 ‘임상결과 분석·관리료’", r:"10.28 제19차 건정심 의결 — 복지부 보도자료 원문(첨부 본문)으로 확인: 위·수탁기관 중 질 향상 요건을 갖춘 기관에 2년간 조건부 차등 보상. 의원급 위탁기관이 수탁기관 등과 검사결과를 신속·정확하게 공유하는 체계를 갖추고 만성질환자 등에 분석·관리를 제공하면 환자당 연 4회까지 ‘임상결과 분석·관리료’(회당 1,400원). 환자당 평균 검사 처방량 적정성 등 성과에 따른 기관 단위 보상도 함께. 12.4 상대가치점수 고시(제2026-252호)에는 이 관리료가 없어 별도 고시 대기. 12.8 심평원 수가파일(의협 게시)에 청구코드 B0002(의원급만)가 먼저 실렸으나 ‘고시 발령 이전’ 자료. 대상 상병·공유 요건은 공개 자료에 없음. 배분율 35:65(25/45+10/20)는 6.25 확정 구조이며 10.28 자료엔 수치 없음. 청구는 ‘위탁기관 일괄청구 후 분리지급’(의협 TF, 6월)과 ‘공단 직접 구분지급’(10월 보도) 표현이 엇갈림.", s:"gov", sl:"공식확인 · 고시 대기", refs:[["복지부 보도자료 10.28 (원문)","https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492342"],["심평원 수가파일 12.8 (의협 게시, B0002)","https://www.kma.org/notice/sub16_view.asp?nnidx=1437"],["심평원 위·수탁 설명회 자료 11.13 (의협 게시)","https://www.kma.org/notice/sub16_view.asp?nnidx=1409"],["메디포뉴스 12.7 (B0002 분석)","https://www.medifonews.com/news/article.html?no=220095"],["의학신문 10.28","https://www.bosa.co.kr/news/articleView.html?idxno=3015044"],["메디칼업저버 10.28","https://www.monews.co.kr/news/articleView.html?idxno=414909"],["청년의사 6.25","https://www.docdocdoc.co.kr/news/articleView.html?idxno=3040365"],["메디파나 11.5(내과의사회)","https://www.medipana.com/news/articleView.html?idxno=421018"]]},
   {c:"검체 위·수탁 청구·지급 방식 (11.23 확인)", r:"위탁기관 일괄청구 유지 + 공단이 수탁검사료를 수탁기관에 직접 지급(구분지급). 위탁의뢰관리료(A)·수탁검사료(B) PAIR 코드, JS005에 수탁기관 기호·의뢰일·PAIR번호·재위탁 여부 기재. 기본 배분 진단검사 25/45, 병리 10/80. 계약현황 신고 11.23~12.18, 1월 청구는 12.31까지. 6월 의협 TF 설명(일괄청구·분리지급)과 일치. 임상결과 분석·관리료 세부는 아직 공개 자료 없음.", s:"cross", sl:"교차확인 · 일부 미확정", refs:[["의학신문 11.23","https://www.bosa.co.kr/news/articleView.html?idxno=3017018"],["심평원 계약현황 신고 안내","https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12353"]]},
-  {c:"비대면진료 본 수가 (11.27 건정심 의결)", r:"복지부 보도자료 원문으로 확인: 일률 30% 가산 삭제, 야간·공휴·토요·소아 등 가산 적용(중복 가능), 의원 ‘초·재진 비대면 진찰료’·약국 ‘비대면 약제비’, 환자당 같은 기관 월 최대 2회 급여, 연내 고시 후 2027.1 시행. 고시 원문·청구코드는 아직 없음. 비대면 건수 한도는 현행 지침 ‘월 30%’, 시행규칙안 ‘반기 30%’로 단위가 다름.", s:"gov", sl:"공식확인 · 고시 대기", refs:[["복지부 보도자료 11.27","https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492696"],["데일리팜 11.12","https://dailypharm.com/user/news/344461"],["데일리팜 11.13","https://dailypharm.com/user/news/344512"],["정책브리핑 10.19","https://www.korea.kr/news/policyNewsView.do?newsId=148973762"],["의학신문 9.28","https://www.bosa.co.kr/news/articleView.html?idxno=3012809"]]},
+  {c:"비대면진료 본 수가 (11.27 건정심 의결)", r:"복지부 보도자료 원문으로 확인: 일률 30% 가산 삭제, 야간·공휴·토요·소아 등 가산 적용(중복 가능), 의원 ‘초·재진 비대면 진찰료’·약국 ‘비대면 약제비’, 환자당 같은 기관 월 최대 2회 급여, 연내 고시 후 2027.1 시행. 12.11 기준 고시 원문·심평원 수가파일·청구코드 모두 아직 없음(시행규칙·관리 고시도 규제·법제처 심사 중, 12.7 복지부 설명). 비대면 건수 한도는 현행 지침 ‘월 30%’, 시행규칙안 ‘반기 30%’로 단위가 다름.", s:"gov", sl:"공식확인 · 고시 대기", refs:[["복지부 보도자료 11.27","https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492696"],["복지부 보도설명 12.7","https://www.mohw.go.kr/board.es?mid=a10504000000&bid=0030&act=view&list_no=1492806"],["의협신문 12.10 (의협 브리핑)","https://www.doctorsnews.co.kr/news/articleView.html?idxno=200530"],["데일리팜 11.12","https://dailypharm.com/user/news/344461"],["데일리팜 11.13","https://dailypharm.com/user/news/344512"],["정책브리핑 10.19","https://www.korea.kr/news/policyNewsView.do?newsId=148973762"],["의학신문 9.28","https://www.bosa.co.kr/news/articleView.html?idxno=3012809"]]},
   {c:"건보공단 특사경법 ‘국회 통과’", r:"11.11 법사위 법안심사1소위 통과까지 확인. 법사위 전체회의·본회의 통과는 확인되지 않음. ‘국회 통과’ 제목은 소위 단계를 가리키는 경우가 많음. 의협·병협 반대, 건보노조 찬성.", s:"single", sl:"진행중", refs:[["데일리메디","https://dailymedi.com/news/news_view.php?wr_id=942500"],["데일리팜","https://dailypharm.com/user/news/344471"]]},
   {c:"자동차보험 청구체계 건강보험 기준 정비", r:"국토부 ‘자동차보험진료수가 심사업무처리에 관한 규정’ 개정(행정예고 9.21~10.11). 건보와 같은 항목은 건보 청구기준 적용. 2027년 시행 여부는 고시 원문으로 확인 필요.", s:"single", sl:"확인 필요", refs:[["한의신문","https://akomnews.com/68888"],["국토부 입법예고","https://www.molit.go.kr/USR/I0204/m_45/dtl.jsp?idx=18600"]]},
 ];
@@ -2448,19 +2455,24 @@ function localPlanDb(){
   let store = {}; try{ store = JSON.parse(localStorage.getItem(KEY)||"{}") || {}; }catch(e){ store = {}; }
   const subs = [];
   const persist = () => { try{ localStorage.setItem(KEY, JSON.stringify(store)); }catch(e){ notice("이 브라우저에 저장할 수 없습니다(저장 공간 차단 또는 부족)."); } };
+  // shared: 저장소의 data/edu.json 으로 함께 배포되는 게시물·항목(읽기 전용 원본). 이 브라우저에서 고치면 여기 저장된 사본이 우선한다.
+  let shared = {};
+  const hidden = col => ((store.__hidden||{})[col]||[]);
+  const merged = col => { const m = {...(shared[col]||{}), ...(store[col]||{})}; hidden(col).forEach(id=>delete m[id]); return m; };
   const fire = () => subs.forEach(s=>setTimeout(()=>s.fn(snap(s.col)),0));
-  const snap = col => { const docs = Object.keys(store[col]||{}).map(id=>({id, exists:true, data:()=>store[col][id]})); return {docs, size:docs.length, empty:!docs.length}; };
+  const snap = col => { const m = merged(col); const docs = Object.keys(m).map(id=>({id, exists:true, data:()=>m[id]})); return {docs, size:docs.length, empty:!docs.length}; };
   const uid = () => "l" + Date.now().toString(36) + Math.random().toString(36).slice(2,7);
   const doc = (col, id) => ({ id,
     set: async d => { (store[col] ||= {})[id] = JSON.parse(JSON.stringify(d)); persist(); fire(); },
-    update: async d => { if (!store[col] || !store[col][id]) throw {code:"invalid_argument"}; store[col][id] = {...store[col][id], ...JSON.parse(JSON.stringify(d))}; persist(); fire(); },
-    delete: async () => { if (store[col]) delete store[col][id]; persist(); fire(); } });
-  return { collection: col => ({
+    update: async d => { const base = (store[col]||{})[id] || (hidden(col).includes(id) ? null : (shared[col]||{})[id]); if (!base) throw {code:"invalid_argument"}; (store[col] ||= {})[id] = {...base, ...JSON.parse(JSON.stringify(d))}; persist(); fire(); },
+    delete: async () => { if (store[col]) delete store[col][id]; if ((shared[col]||{})[id]){ const h=(store.__hidden ||= {}); (h[col] ||= []).includes(id) || h[col].push(id); } persist(); fire(); } });
+  return { loadShared: obj => { shared = (obj && typeof obj==="object") ? obj : {}; fire(); },
+    collection: col => ({
     doc: id => doc(col, id || uid()),
     add: async d => { const r = doc(col, uid()); await r.set(d); return r; },
     onSnapshot: fn => { const s={col, fn}; subs.push(s); setTimeout(()=>fn(snap(col)),0); return ()=>{ const i=subs.indexOf(s); if (i>=0) subs.splice(i,1); }; } }) };
 }
-if (STATIC_MODE){ const pg=document.querySelector('.page[data-page="planning"] .purpose'); if (pg) pg.insertAdjacentHTML("afterend", `<div class="notice">공개 페이지에서는 기획·준비 관리 내용이 <b>지금 쓰는 이 브라우저에만</b> 저장되고 다른 사람과 공유되지 않습니다. 팀과 함께 쓰려면 사내 Claude 아티팩트를 이용하세요. 교육자료 파일 첨부는 링크로만 가능합니다.</div>`); }
+if (STATIC_MODE){ const pg=document.querySelector('.page[data-page="planning"] .purpose'); if (pg) pg.insertAdjacentHTML("afterend", `<div class="notice">공개 페이지에서는 기획·준비 관리 내용이 <b>지금 쓰는 이 브라우저에만</b> 저장되고 다른 사람과 공유되지 않습니다(저장소에 함께 올린 교육 게시물은 모두에게 보입니다). 팀과 함께 쓰려면 사내 Claude 아티팩트를 이용하세요. 교육자료 파일 첨부는 링크로만 가능합니다.</div>`); }
 
 // ---------- data: db ----------
 // 각 기능을 따로 연결한다. 하나가 늦거나 실패해도 나머지(특히 저장된 기사 표시)는 막히지 않게.
@@ -2524,7 +2536,10 @@ function openWorkflow(){
 }
 
 if (STATIC){
-  startPlanning(localPlanDb());   // 공개 페이지: 기획·준비 관리는 이 브라우저에 저장
+  const ldb = localPlanDb();
+  startPlanning(ldb);   // 공개 페이지: 기획·준비 관리는 이 브라우저에 저장
+  // 함께 배포한 교육 게시물(data/edu.json)을 불러와 보여 준다. 파일이 없으면 조용히 넘어간다.
+  fetch(`data/edu.json?ts=${Date.now()}`,{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{ if (j) ldb.loadShared({posts:j.posts||{}, plans:j.plans||{}}); }).catch(()=>{});
   CAP_LABEL.mcp = "새로 수집"; CAP_LABEL.sample = "자동 요약";
   setCap("mcp","ok", SCHEDULE_LABEL + " · 버튼은 관리자용");
   setCap("db","wait","불러오는 중"); setCap("sample","wait","확인 중");
