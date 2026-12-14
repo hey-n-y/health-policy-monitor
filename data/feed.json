@@ -1,6 +1,110 @@
 {
  "items": [
   {
+   "q": "reform",
+   "t": "[메디파나뉴스 선정] 2026년 의료계 10대 뉴스 - 메디파나뉴스",
+   "s": "메디파나뉴스",
+   "su": "https://www.medipana.com",
+   "d": "2026-12-14",
+   "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SdlVuaGk4ejkwQVk3RU9tQkpReVJkR1REeW5jYXBXNVpxRzFmZWpBN09PZjhRU2JBdTJ3NmxocUpNX3c5M0tRNVRheXdYY2xuV29YZ2V0ZXA1TG5EcDJWVmlFOXVGWDlPajJJ?oc=5"
+  },
+  {
+   "q": "chronic_reg",
+   "t": "성동구, 고혈압·당뇨병 의료비 지원 확대…최대 8만원 - 연합뉴스",
+   "s": "연합뉴스",
+   "su": "https://www.yna.co.kr",
+   "d": "2026-12-14",
+   "l": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94TFMxVjlFVExJcU1RV2dON3JuT0lLeUhDYW1XaW14V0V6Vm11MEJhMlVGNFdTXzBvNE1KampoOThHSzBMdzA2dWtsQjJPNmFKTEtCeERRX2MwUnhhT2hkV9IBYEFVX3lxTE94TFMxVjlFVExJcU1RV2dON3JuT0lLeUhDYW1XaW14V0V6Vm11MEJhMlVGNFdTXzBvNE1KampoOThHSzBMdzA2dWtsQjJPNmFKTEtCeERRX2MwUnhhT2hkVw?oc=5"
+  },
+  {
+   "q": "mohw",
+   "t": "MRI 찍기 전 과거 촬영 이력 확인…12월 24일 시행 추진 - 뉴스더보이스헬스케어",
+   "s": "뉴스더보이스헬스케어",
+   "su": "https://www.newsthevoice.com",
+   "d": "2026-12-14",
+   "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vOWVGcE13R0tybUNaMlhwNHlUNW9FYlljMWNoZFVMZmRPX2NOMWZqVVJtX3FXRzVKZ1lpSGtsYWt4OGt0SVhuS2R2Y3MwRkJ1NjU5a2U0cGV2ZTEtSzhuM1RwY0RfUzFCcDVZWC1NSQ?oc=5"
+  },
+  {
+   "q": "kma",
+   "t": "건보노조, 의협 집단행동 예고에 범국민 맞불집회 예고 - 약사공론",
+   "s": "약사공론",
+   "su": "https://www.kpanews.co.kr",
+   "d": "2026-12-14",
+   "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02UldodUtrOUJFUXo4clI1a3ZzOVFqd1RkV28zbU5XOWpuZWdCTXFYS3JwT2RTZUVLRlNFa3RhT3VkWG5JSFNGQUhzb3U3MlNhR2EzcVZwVWI2OTI1d0RmZnZWRlctSW5LMHJyUA?oc=5"
+  },
+  {
+   "q": "watch",
+   "t": "한의원도 건강보험 요양기관이다 - 사이언스엠디뉴스",
+   "s": "사이언스엠디뉴스",
+   "su": "https://www.sciencemd.com",
+   "d": "2026-12-14",
+   "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SZE1oNzJqOTNhMUdmaVhRLUF4ZTR6SVRZTXZMT0xKS0NOLVRaeko3Nzc4V1dkY2hNa0ZlN3VzRWFTV0VEN1Etd2c2aUZQLTlEMWZxZ3U0anVFdlU?oc=5"
+  },
+  {
+   "q": "notice",
+   "t": "[긴급] 한국전자인증 인증서 로그인 오류 안내",
+   "s": "건강보험심사평가원",
+   "su": "https://www.hira.or.kr",
+   "d": "2026-12-14",
+   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12414&pageIndex=1&pageIndex2=1"
+  },
+  {
+   "q": "fee",
+   "t": "부모님 요양원 한 달 비용 얼마나 들까…2027년 장기요양보험 수가까지 총정리 - 강릉뉴스",
+   "s": "강릉뉴스",
+   "su": "https://www.gangneungnews.kr",
+   "d": "2026-12-13",
+   "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HbmI1WE1tUjVOU2tmRUN0XzBJd3BvTFpzVWtDQ1N0M1ZIMDlfNk15U2lUX3RoSmlNR2dEbF85bU4zN0dhWHgyQ0FwT0d2Y1IyMVo2bFYyLUJPZ3hiTFM2RWZNUFl6S0VZMGZHd0JuMA?oc=5"
+  },
+  {
+   "q": "chronic_pc",
+   "t": "하남시 고혈압·당뇨병 지원제도 달라진다…기존 진료비 지원 종료 - 팔당유역신문",
+   "s": "팔당유역신문",
+   "su": "http://www.hanaronews.kr",
+   "d": "2026-12-13",
+   "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBINjNWWDIxZ3RXVWJCZVJzU0JNVlhCV3NBbEswUlhEMkhkeVl6QzFTSUN5WndMSTRkSy1jbzRTSXdWNjVxRVJXcGRxVmxSc2tKeXV0SmhkZjBGaG5sT0F5ZlBJUTBfSHExNTl3?oc=5"
+  },
+  {
+   "q": "premium",
+   "t": "2027년 달라지는 생활경제 제도 10가지…최저임금 1만700원·국민연금 10% - 강릉뉴스",
+   "s": "강릉뉴스",
+   "su": "https://www.gangneungnews.kr",
+   "d": "2026-12-13",
+   "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EMHo0WFRXSk12dGJNSUpEbUVTRVlUWjZJa3B6Qmt0aUo0WFNFUXBudDFYR29KclVORVdsRDBIWVpEWjJnWmhKVGlzWkhrZ3FOVG5UaUx5N2tMdlR1eDV6QWRLWGtyQnpxN2RPeTFXcw?oc=5"
+  },
+  {
+   "q": "premium",
+   "t": "국민연금 보험료율 내년 1월 10%로 인상 - 시사 앤 뉴스",
+   "s": "시사 앤 뉴스",
+   "su": "https://catn.kr",
+   "d": "2026-12-13",
+   "l": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XX1lGUVBPVkdKMG84Tm45elJpM094X0E0aS1wdkZfd1FRQ2pZUkU2b01TbHdzTzNMTlduUWo4d1RDRk9nZ1p6MldFQWw?oc=5"
+  },
+  {
+   "q": "premium",
+   "t": "내년 국민연금 보험료율 10%로 인상…내 월급서 얼마나 더 빠질까 - 경기일보",
+   "s": "경기일보",
+   "su": "https://www.kyeonggi.com",
+   "d": "2026-12-13",
+   "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OTm5Ocmp2dmlseUp2ZFZGYkpWbk1xSFVaYkpXS2RvVEszbUdYUEtfb3NfU0xPYVItVFpUSU1GRmJEOXliaFNhRWZmSXEzQWJYUmZUdlhJTTRjMVU?oc=5"
+  },
+  {
+   "q": "premium",
+   "t": "“월급 300만원인데 국민연금 15만원 뗀다”…자영업자는 30만원, 내년부터 더 오른다 - 데일리25",
+   "s": "데일리25",
+   "su": "https://www.daily25news.com",
+   "d": "2026-12-13",
+   "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlQTlaVF9TN0VEV2hLOFR1aHZJRHMwbVdYcjBEb0NTZ2ZsN0EwbHc5OGpMOENHTzRGTGExczYtTzNTWTltXzl0RWpLd2xxQnZKTlhoR1RuMkctUWsyYWtBS0NvZTVLZUFjdVFzZ1pR?oc=5"
+  },
+  {
+   "q": "tech",
+   "t": "라온메타-동물보건사협회, AI 가상실습 콘텐츠 공동개발 - 지디넷코리아",
+   "s": "지디넷코리아",
+   "su": "https://zdnet.co.kr",
+   "d": "2026-12-13",
+   "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qVzZwRW44ZzUwRnJYMjRYZ0p5SmlRSmE3ejNINGtSZ05aV0hLQTgxUzAxUTNNbmt3Q2pGSkZ6Sk1PQ2lKTkZCS25xYkRSZ3FQU0FPTHV3?oc=5"
+  },
+  {
    "q": "auto",
    "t": "건보 진료비 124兆 돌파…65세 이상 고령층이 46% 차지 - Chosunbiz",
    "s": "Chosunbiz",
@@ -49,28 +153,12 @@
    "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lSmFRV0x2b2x1VnpnNlBsMXRocXJaSnloWmlBWW55SGZYSjdJX1poNkFhS0wyWHhaUHRpbU53Znh6QW40Mzl6TVlWT1hQeVU2YkVlUVpmekxxYUVJUU5lZVp3NGpFZTTSAWtBVV95cUxOdkZOdVNUeERSb1duUV9JeExaS1pKYVVZdmppYjNtYVJFUFlBSmYzcVQ4NXgzSHpTOW9ndnBCUmNDTzdkS1RWLXF5bnZhXzFzX0dObW5xMUh1dWVMOVF4ZlhUU1NqZVR1cTZaOA?oc=5"
   },
   {
-   "q": "auto",
-   "t": "책임보험 의무화 추진 김윤…'위험도 수가' 인상 가능성 언급 - MEDI:GATE NEWS",
-   "s": "MEDI:GATE NEWS",
-   "su": "https://www.medigatenews.com",
-   "d": "2026-12-12",
-   "l": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQV1ZWUVNtWUkxZ1J0ZUxPR21VMWRKU3ptSENZOF9OTW9aLUJaSTBaUEt1UUFfRjI0czhhbTZ6dVAxbnBzbVlRaU1nYTJ6UU9SWno5RnlmOA?oc=5"
-  },
-  {
    "q": "fee",
    "t": "2027년 척추·관절병원 매출 전망 및 수익 극대화전략 - 브런치",
    "s": "브런치",
    "su": "https://brunch.co.kr",
    "d": "2026-12-11",
    "l": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BVXpYT1JMUmxzWkduV3FCRGoxZEZNQ1JwTFI5MU5CYVpjX2wwS1dXV0QwMldiaTd4M3VjZlpFQmFFLVdHSTlFTA?oc=5"
-  },
-  {
-   "q": "fee",
-   "t": "한국노총, 2027년 임단투 방향 설정 위한 현장 설문조사 실시 - 잉크뉴스",
-   "s": "잉크뉴스",
-   "su": "https://www.inknews.kr",
-   "d": "2026-12-11",
-   "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxS0RlLVBFZFd3VmxBVVBfckg3b0ptcWFRblFVMDBDandVMkJoOTlFT2s5UUhTVnVQbTBFZUNOOGdqUTNCc2xjaDJuM2tXYkpITFFBb3NiTFZscGZsSFBsSmxGYWNfdw?oc=5"
   },
   {
    "q": "tele",
@@ -82,11 +170,11 @@
   },
   {
    "q": "chronic_pc",
-   "t": "하남시, ‘고혈압·당뇨병 등록관리사업’ 관리체계 개편…2027년부터 새롭게 전환 - 타임뉴스",
-   "s": "타임뉴스",
-   "su": "https://www.timenews.co.kr",
+   "t": "하남시, ‘고혈압·당뇨병 등록관리사업’ 관리체계 개편…2027년부터 새롭게 전환 - 하나뉴스",
+   "s": "하나뉴스",
+   "su": "https://www.hananews.co.kr",
    "d": "2026-12-11",
-   "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNVkp2MGpqUFFpc3k2cFExd2k5U0VMV3N2QUlYY3djMnhJNWZXWV9LVGFRRlNTbXBXSzdhWEo4RGZsMGZaWEI1RmZXdko0M19tenlmcQ?oc=5"
+   "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZM1ZacmJEV3VnbE9pOFdSdFIwLVNkSDBXQThOa3p2SjdWSVVtYmpJZlloTmdQN0d1S1RHQkxpQnJOel9XcE1iem1QNTd1ZHNUWkpGVjR4UW5kaGRwZ0NmMzFLdGpiMmlNTE84X1hn?oc=5"
   },
   {
    "q": "chronic_pc",
@@ -121,14 +209,6 @@
    "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fT3I1NTAtZVZpdjBDXzF2T3pINGNjaFN2dWFjWVpMdnVsZWZ4TjdVTGNEZGk1clZxbzhJZ1pjSVBsczVGRk9zb2VCRTRxbkRmckE?oc=5"
   },
   {
-   "q": "mohw",
-   "t": "“한의사 43.73% 진료에 혈액검사 활용… 위탁 기준 마련해야” - 팍스메디컬뉴스",
-   "s": "팍스메디컬뉴스",
-   "su": "https://www.paxmedicalnews.com",
-   "d": "2026-12-11",
-   "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iczVuUElKVXNQQzc1ZTFqb0d5X0xDZ1VVdGctbWY2eXdCSDJjMklOMXFad19nSkFPMER5bkt0SUhhT3g4WUloRGUtNUVoSDhvUFVHYXFQM2VfQU1CN29BTXNOVllYS05xaGF5bmt2YjE?oc=5"
-  },
-  {
    "q": "kma",
    "t": "'더블링' 겪은 의대 교육 현실은?\" 실험을 영상으로 대체하기도 - 의협신문",
    "s": "의협신문",
@@ -153,12 +233,20 @@
    "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16dVRPQ1lFb2x6bHRtdm9BV25ENzd3TG83eHhJLWFwcl9lYldobFpMZFh6dE1seFZvY1JuV0JBN21fYUI3U19ueTJwQ1pIajhYRG1JaDdxZFVMcGVa0gFgQVVfeXFMTTk5UXFNWjRodnRDOTA0UDdKWktUWld3aVJhTGZYQUtIWS1XMzczTTdRTXVMb0RITEg4YlJYNXdyeW1QeGtwS0twbHdWS2RWdk1IUkZxNVpJVVZic25RM0FS?oc=5"
   },
   {
-   "q": "watch",
-   "t": "\"한의원도 검체검사 위탁 허용해야\"…건보 적용기준 마련 촉구 - 약업신문",
-   "s": "약업신문",
-   "su": "http://m.yakup.com",
+   "q": "auto",
+   "t": "책임보험 의무화 추진 김윤…'위험도 수가' 인상 가능성 언급 - MEDI:GATE NEWS",
+   "s": "MEDI:GATE NEWS",
+   "su": "https://www.medigatenews.com",
    "d": "2026-12-11",
-   "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Qa3I1MGNIOGtfcWJvU3dXUF9HTFZQT1FZWHhickVIWnp4Y0ZnU2NfQVh3eGtlQWgwSlRuS0hkT1F0UVZaUHBMLVE4cktCS193RURlUXhldUxwcmVGZllvTGVSZFdWVTJqUHJKWkkzWTRpZzQ?oc=5"
+   "l": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQV1ZWUVNtWUkxZ1J0ZUxPR21VMWRKU3ptSENZOF9OTW9aLUJaSTBaUEt1UUFfRjI0czhhbTZ6dVAxbnBzbVlRaU1nYTJ6UU9SWno5RnlmOA?oc=5"
+  },
+  {
+   "q": "watch",
+   "t": "“한의사 43.73% 진료에 혈액검사 활용… 위탁 기준 마련해야” - 팍스메디컬뉴스",
+   "s": "팍스메디컬뉴스",
+   "su": "https://www.paxmedicalnews.com",
+   "d": "2026-12-11",
+   "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iczVuUElKVXNQQzc1ZTFqb0d5X0xDZ1VVdGctbWY2eXdCSDJjMklOMXFad19nSkFPMER5bkt0SUhhT3g4WUloRGUtNUVoSDhvUFVHYXFQM2VfQU1CN29BTXNOVllYS05xaGF5bmt2YjE?oc=5"
   },
   {
    "q": "watch",
@@ -167,6 +255,14 @@
    "su": "https://www.medipana.com",
    "d": "2026-12-11",
    "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBreDIwbEgyY1BJRDFTS0lLOXRuRDROVHd3SHpZak1FNjRpbk1WbUxXNHd5YzRYcThseDlqZWg0NlFTRmdEcVlPSUJ1SDFpVXZQSmxZS3NUM1RNazdHZzJGelFZV1JXRUZHUU9n?oc=5"
+  },
+  {
+   "q": "watch",
+   "t": "\"한의원도 검체검사 위탁 허용해야\"…건보 적용기준 마련 촉구 - 약업신문",
+   "s": "약업신문",
+   "su": "http://m.yakup.com",
+   "d": "2026-12-11",
+   "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Qa3I1MGNIOGtfcWJvU3dXUF9HTFZQT1FZWHhickVIWnp4Y0ZnU2NfQVh3eGtlQWgwSlRuS0hkT1F0UVZaUHBMLVE4cktCS193RURlUXhldUxwcmVGZllvTGVSZFdWVTJqUHJKWkkzWTRpZzQ?oc=5"
   },
   {
    "q": "notice",
@@ -346,6 +442,14 @@
   },
   {
    "q": "fee",
+   "t": "한국노총, 2027년 임단투 방향 설정 위한 현장 설문조사 실시 - 잉크뉴스",
+   "s": "잉크뉴스",
+   "su": "https://www.inknews.kr",
+   "d": "2026-12-11",
+   "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxS0RlLVBFZFd3VmxBVVBfckg3b0ptcWFRblFVMDBDandVMkJoOTlFT2s5UUhTVnVQbTBFZUNOOGdqUTNCc2xjaDJuM2tXYkpITFFBb3NiTFZscGZsSFBsSmxGYWNfdw?oc=5"
+  },
+  {
+   "q": "fee",
    "t": "2027년 치과 매출 전망 및 수익 극대화전략 - 브런치",
    "s": "브런치",
    "su": "https://brunch.co.kr",
@@ -410,27 +514,11 @@
   },
   {
    "q": "tele",
-   "t": "“비대면진료, 이대로면 규제 과도” - 치과신문",
-   "s": "치과신문",
-   "su": "https://www.dentalnews.or.kr",
-   "d": "2026-12-10",
-   "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHR1pHN0drbEgtUDdicUlkT3dacEtZSlQxSzdEekVkWEZMZkJnY2VsNUsxQjd4ZGF2enVnc1hEWEt3alRmaXhDMG9NZi11ZV9FYXprZm9uc1FVMGFVYXd0amtSdHpkQQ?oc=5"
-  },
-  {
-   "q": "tele",
    "t": "약사회 \"환자 치료 공백 해소와 비대면진료 규제 완화는 별개\" - 메디파나뉴스",
    "s": "메디파나뉴스",
    "su": "https://www.medipana.com",
    "d": "2026-12-10",
    "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VY0IyNjUyT29YbW1zRTc2d1RQTmxXQWtLc2NUdW5QUjdZLWZNUWRuTlpuY3JxeDhVb2NuWEV5T3haN2IyamZQRGdPRFIzbkZRZkxCTG0xZlFsUFJaM2RZS1JBeHJqWUpRUDJr?oc=5"
-  },
-  {
-   "q": "chronic",
-   "t": "전공의 빈자리 216명…내과가 마주한 '퍼펙트 스톰' - 메디파나뉴스",
-   "s": "메디파나뉴스",
-   "su": "https://www.medipana.com",
-   "d": "2026-12-10",
-   "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oZDRkUk8tbTZYenlIVC05OHA4TE5GSXNESy1iem00UFJpRVpVQ1NEQVV6S0RHMXNRazFnU1ZiMmNpMXFJbGItM2d6ajhlTGt2TjN1WFUxQjhsOTVTa0VMSE5PSkctUzNwd2hv?oc=5"
   },
   {
    "q": "chronic",
@@ -442,19 +530,19 @@
   },
   {
    "q": "chronic",
-   "t": "전공의 지원율 추락에 잇단 수가 인하...내과 ‘퍼펙트 스톰’ - 의학신문",
-   "s": "의학신문",
-   "su": "https://www.bosa.co.kr",
-   "d": "2026-12-10",
-   "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52emNQZkNCckQzMGowQjQ4eGxhRVItQUlsUlZyMlVDMFBrYTdHMDRURGo3T3B4Q0JNR2c2cGRoZkZCdTNmdUN0Q3l5b0NrRWJ0d0pIMHZQUzFCSDNRRHZoc01CaUxxQ0JfZ0E?oc=5"
-  },
-  {
-   "q": "chronic",
    "t": "“내과 공부 잘해야 내과 안 한다”…지원율 66.5%에 내과醫, 정책 대응 요구 - 청년의사",
    "s": "청년의사",
    "su": "https://www.docdocdoc.co.kr",
    "d": "2026-12-10",
    "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhY1dpaDA4TWVGUS1weWRhdkpTMmJVeHZqb1Z3dDVXR2JxVElZLWVuVDJ0QkJPT3hyUVVRNjdTcklTMFEydzJGMlhVanNyQzV4RWpPRUxmcHlMRW9XUzFwckJPY3ZKalM4Z09mQ3YtbjLSAXRBVV95cUxNb1FzeVVaa1FtSFgzVmlUNFlWRWVmSjR5VDVRRERKc2twVVBtODdVV2dxVmNlZ29PT1pDT0FHZjJvTUFnU3lrbTJFd0VTM05uLXRxQTUxVWFsdFdIaWhfc2hhdlRGSlVuOWNDQXVwVUNuc3ZRTA?oc=5"
+  },
+  {
+   "q": "chronic",
+   "t": "서울시간호사회, 조직문화개선 활동 공모전 시상식ㆍ발표회 개최 外 - 의약뉴스",
+   "s": "의약뉴스",
+   "su": "https://www.newsmp.com",
+   "d": "2026-12-10",
+   "l": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94dkRUcGgyYTEtbnhsRGMyTTVsWmIzNmNjVDRZTzdycjR2RmIwT05NU1JTeWd3VFEtZXM1dC1EY3NoemlDalJoV09RMjJCV3dKM1lkLUI1LXlESHFXcHB0RW9zdFZYbnNW?oc=5"
   },
   {
    "q": "chronic",
@@ -471,6 +559,14 @@
    "su": "https://www.nursenews.co.kr",
    "d": "2026-12-10",
    "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40c1NXNzBCNXFrTzV3NWx1aDVMeXVVOURzaVpPU1VGa1YtcmU5aFptTkVSZXUtUUthRFNtZkxseXE3c1V2a0dROUw0ZVNKREdLQ0RraU90cllkX1czUTFRQjk4Q3A5eVpEWURRdVZn?oc=5"
+  },
+  {
+   "q": "premium",
+   "t": "희귀질환 의료비 지원 대상 76개 추가…2027년 1489개로 확대 - 매일일보",
+   "s": "매일일보",
+   "su": "https://www.m-i.kr",
+   "d": "2026-12-10",
+   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qSjc0QkJ4c3pGQTNPT1hxODFfRnU2T1FGaThKMWxEQlpFWDQ4UlpmMW5Rb0FKbjVBNWpEX3ROdFZXWXBERUlHbk1keGZfbEFhZGFoSUFxdGZRZ2dKQXBfWjE0UnY?oc=5"
   },
   {
    "q": "kma",
@@ -498,19 +594,19 @@
   },
   {
    "q": "kpa",
-   "t": "대한약사회 “제1형 당뇨병 치료 공백 대책, 초진 처방 연장과 분리해야” - 메디포뉴스",
-   "s": "메디포뉴스",
-   "su": "https://www.medifonews.com",
-   "d": "2026-12-10",
-   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXRVRnUGEyS2xaY01VOGFrUXd3ZmZqYS1QMF90blh3cjZNWWVub1BfQV9Tb2FXRmh3Ti01NjB4cWttQkZaMFBTQllJYkFmZFlNQlVobEdWZUJWZFBmMWtnNEE4Vkw?oc=5"
-  },
-  {
-   "q": "kpa",
    "t": "대한약사회 \"환자 치료 공백 해소와 비대면 진료 안전장치 완화 구분해야\" - 팜뉴스",
    "s": "팜뉴스",
    "su": "https://www.pharmnews.com",
    "d": "2026-12-10",
    "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qcUtaczNKcXlIYWpuNi1wYmxHd3ItQjRvc0hFbXU2Y3dLT0pUTmxaR2syZENhMkdyZ3QwYWhsQ0hSSF9DYkZnRDhVemVvNTMzeE42M2tCYWJObnE5SkV5eXR5ejJVTG52cmJQUQ?oc=5"
+  },
+  {
+   "q": "kpa",
+   "t": "대한약사회 “제1형 당뇨병 치료 공백 대책, 초진 처방 연장과 분리해야” - 메디포뉴스",
+   "s": "메디포뉴스",
+   "su": "https://www.medifonews.com",
+   "d": "2026-12-10",
+   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXRVRnUGEyS2xaY01VOGFrUXd3ZmZqYS1QMF90blh3cjZNWWVub1BfQV9Tb2FXRmh3Ti01NjB4cWttQkZaMFBTQllJYkFmZFlNQlVobEdWZUJWZFBmMWtnNEE4Vkw?oc=5"
   },
   {
    "q": "tech",
@@ -521,6 +617,14 @@
    "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhWk5kS3UtbnFJT1c1X3RNb056X280VXIwS2F1NXdJc21BRlkya3c0S21OTy1PWlduSTNYOE5kUklpRFk3VVozdlpPbVdBUGp5djlUemtnZjZDdzBNRlFCcVZpV0Rqb1VKa1E?oc=5"
   },
   {
+   "q": "tech",
+   "t": "‘창립 50주년’ 앞둔 치위협 역점 사업은? - 덴탈투데이",
+   "s": "덴탈투데이",
+   "su": "https://www.dttoday.com",
+   "d": "2026-12-10",
+   "l": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFZXBlN1lTcU11czVsYlJkd0J4SFJmcTBiMVk5ZVdZT0xPQXJDLXdBa2JIblRneFN4VUo4N25pRWVoMmlvNUp2LVpNQWpVcS1aSnd5aGJRUFh0S0llS2Foa3lhdkNyRC1r?oc=5"
+  },
+  {
    "q": "auto",
    "t": "전화 문진 후 첩약 택배…대면진료로 속여 보험금 타낸 한의사 - 청년의사",
    "s": "청년의사",
@@ -529,7 +633,7 @@
    "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52Tk8yNTUyQ19jLVFDS2NMak0yMlRxWmJpOG0wVUFjNjBIQ1R1WGJPZ2MzU0tGaVZ5c293UC0xMXpMeDYyS0o3eW5UOVU1V1p2SUt2VVNsTVFLVjVsRzEwT3o4UjY2S3V1cE1rakhXZFXSAXRBVV95cUxQaVhVa0Q5WjBNenBtd0hCaWZRSFkxU202UHJydVJKZW82dkt6X0s5elFtUlFaT1N1RUdMRm8tMkpIRWgtMzVvM3dLV2FPVjV2ZzA2ZlNnSlhHUVhTQkUtMElLamlwMzlBRURDS0Rld2UwdWNxdA?oc=5"
   },
   {
-   "q": "auto",
+   "q": "hira",
    "t": "2027년 의원급 진료비와 검사비 변화 - 브런치",
    "s": "브런치",
    "su": "https://brunch.co.kr",
@@ -609,28 +713,36 @@
    "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015825"
   },
   {
+   "q": "tele",
+   "t": "“비대면진료, 이대로면 규제 과도” - 치과신문",
+   "s": "치과신문",
+   "su": "https://www.dentalnews.or.kr",
+   "d": "2026-12-10",
+   "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHR1pHN0drbEgtUDdicUlkT3dacEtZSlQxSzdEekVkWEZMZkJnY2VsNUsxQjd4ZGF2enVnc1hEWEt3alRmaXhDMG9NZi11ZV9FYXprZm9uc1FVMGFVYXd0amtSdHpkQQ?oc=5"
+  },
+  {
+   "q": "chronic",
+   "t": "전공의 빈자리 216명…내과가 마주한 '퍼펙트 스톰' - 메디파나뉴스",
+   "s": "메디파나뉴스",
+   "su": "https://www.medipana.com",
+   "d": "2026-12-10",
+   "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oZDRkUk8tbTZYenlIVC05OHA4TE5GSXNESy1iem00UFJpRVpVQ1NEQVV6S0RHMXNRazFnU1ZiMmNpMXFJbGItM2d6ajhlTGt2TjN1WFUxQjhsOTVTa0VMSE5PSkctUzNwd2hv?oc=5"
+  },
+  {
+   "q": "chronic",
+   "t": "전공의 지원율 추락에 잇단 수가 인하...내과 ‘퍼펙트 스톰’ - 의학신문",
+   "s": "의학신문",
+   "su": "https://www.bosa.co.kr",
+   "d": "2026-12-10",
+   "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52emNQZkNCckQzMGowQjQ4eGxhRVItQUlsUlZyMlVDMFBrYTdHMDRURGo3T3B4Q0JNR2c2cGRoZkZCdTNmdUN0Q3l5b0NrRWJ0d0pIMHZQUzFCSDNRRHZoc01CaUxxQ0JfZ0E?oc=5"
+  },
+  {
    "q": "tech",
    "t": "의료기사법 국회 상임위 통과 이틀 뒤, 물리치료사협회 감사단이 협의 경위 감사 예고 - 서울일보",
    "s": "서울일보",
    "su": "http://www.seoulilbo.com",
    "d": "2026-12-10",
    "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zbXphTllMcGNIa09qMXFZN1BIMktNbzl3cnpKQXVBYUJhOFphWkhHbWhPNHhIaURlQnh4SG1BTGtQblpkZ192RkpNMTV0R1pIcVdvYUVNc0Yta2ItbjBoMWU0OTlOaElQZHhn0gFvQVVfeXFMTVhRTEl4ZXF4ZW52SlY2WkZyM2g0V28wLVRmN3VBZXB0aVU0clN5ZjJFZXJXbF9sc0RJT1d5V2d5TXFwODZHV0U4VzZkQ252aHFIamNpR29IM0VqSW9GR1k3bmpBX0dSZFZyMjRUdk53?oc=5"
-  },
-  {
-   "q": "tech",
-   "t": "‘창립 50주년’ 앞둔 치위협 역점 사업은? - 덴탈투데이",
-   "s": "덴탈투데이",
-   "su": "https://dttoday.com",
-   "d": "2026-12-10",
-   "l": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2S3k2cG1qUDJ1djVlNG1oYWtuNkRDaHJ2Vk5FWXZ5U3YwcFNSR0l2VkF0WUNpRklka0xuQXNHR2xxX3Z4dFFxX1VPa1NIb2RGY2lwX1Y4TFdIbndLRFV6WFlmcw?oc=5"
-  },
-  {
-   "q": "chronic",
-   "t": "서울시간호사회, 조직문화개선 활동 공모전 시상식ㆍ발표회 개최 外 - 의약뉴스",
-   "s": "의약뉴스",
-   "su": "http://www.newsmp.com",
-   "d": "2026-12-10",
-   "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96VmpWRElLSDBndTFKS2h0dkgxNThDSkE0bGpJbnhOc0UxbjEySDJHWEgxZkZTeTJtMXdjLVF2anhHWVBtMWdOVjdpQURQZ3UyLWJpQUR1MkJCRHVfT3pTV2Y4UjBuVk0?oc=5"
   },
   {
    "q": "premium",
@@ -698,11 +810,19 @@
   },
   {
    "q": "kma",
-   "t": "책임보험 시행도 전에 제재 입법…의협 \"제도 안착부터\" - 메디파나뉴스",
-   "s": "메디파나뉴스",
-   "su": "https://www.medipana.com",
+   "t": "본회의 앞둔 특사경법… 의사들 \"법안 통과시 필수의료 무너질 것\" - 머니투데이",
+   "s": "머니투데이",
+   "su": "https://www.mt.co.kr",
    "d": "2026-12-09",
-   "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43YndrYVhEcUtMTjFwQlBwZ0dQb2gtaThVVHhtcFZxSWtUMjl1T01KNFFVYzhqNWx4Sm1pVE02dlAzLXVseEtVbUhpcTVxeHB1aFdXOVdGVmhicW1VdzlfUGJVbmlVeVMxS2s0?oc=5"
+   "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TYVppdWIzQllZUWd0TEZCenZiRTZWS0tiaXRKNldxYnFfQkthNC1RRFd3VXlrYXJQTlplbzNiRzR0WFpLTnVYZ2ZVUm4wZ00wcE1ua3FzT1hMNXFJZExMT2kwR0dwaXhmY2fSAW9BVV95cUxOTnBXY25kQjdTZUJPLW9SR3FyNWJUVlkyUTdnbW1mUEJwX1otaUhYMUVzUVdWeFlEYmNGZXpESF9UTEVxLVJxTndmR0JlQUxYdVd3N3NJMDRFN0VZRFVOZ2d1R2NhbkhDYkRPSk50ZXc?oc=5"
+  },
+  {
+   "q": "kma",
+   "t": "의협 대의원회, 특사경 강행 규탄 \"모든 대응 강구 총력 저지\" - 의협신문",
+   "s": "의협신문",
+   "su": "https://www.doctorsnews.co.kr",
+   "d": "2026-12-09",
+   "l": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxVVdxaU40TkFVUlRXU0R2WmNyY0FXcXpYS0ZTSml1dF9yRnA1cEhEVDF5a1ZTVDVHWVl2ZzZLWkZyRExXN05hVmJ1ZE9tdzNvbmdFcE8zQ0lXbWhmS1V2NU9ydFhkWE13dUxSZF91Yk00UQ?oc=5"
   },
   {
    "q": "kma",
@@ -711,14 +831,6 @@
    "su": "https://dailymedi.com",
    "d": "2026-12-09",
    "l": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5X05WT0hPRkI5YUg2eW1tSGVIRThpMlpxT0sxMWhjdk94TGZtN3liLW0zaHFqeEU0cG5qYk1POFhCb0luOUdVbWNjUktPLXVZMEVlNXJ2VU1MeE9BY1FCeTZJdw?oc=5"
-  },
-  {
-   "q": "kma",
-   "t": "본회의 앞둔 특사경법… 의사들 \"법안 통과시 필수의료 무너질 것\" - 머니투데이",
-   "s": "머니투데이",
-   "su": "https://www.mt.co.kr",
-   "d": "2026-12-09",
-   "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TYVppdWIzQllZUWd0TEZCenZiRTZWS0tiaXRKNldxYnFfQkthNC1RRFd3VXlrYXJQTlplbzNiRzR0WFpLTnVYZ2ZVUm4wZ00wcE1ua3FzT1hMNXFJZExMT2kwR0dwaXhmY2fSAW9BVV95cUxOTnBXY25kQjdTZUJPLW9SR3FyNWJUVlkyUTdnbW1mUEJwX1otaUhYMUVzUVdWeFlEYmNGZXpESF9UTEVxLVJxTndmR0JlQUxYdVd3N3NJMDRFN0VZRFVOZ2d1R2NhbkhDYkRPSk50ZXc?oc=5"
   },
   {
    "q": "tech",
@@ -873,6 +985,14 @@
    "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015837"
   },
   {
+   "q": "kma",
+   "t": "책임보험 시행도 전에 제재 입법…의협 \"제도 안착부터\" - 메디파나뉴스",
+   "s": "메디파나뉴스",
+   "su": "https://www.medipana.com",
+   "d": "2026-12-09",
+   "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43YndrYVhEcUtMTjFwQlBwZ0dQb2gtaThVVHhtcFZxSWtUMjl1T01KNFFVYzhqNWx4Sm1pVE02dlAzLXVseEtVbUhpcTVxeHB1aFdXOVdGVmhicW1VdzlfUGJVbmlVeVMxS2s0?oc=5"
+  },
+  {
    "q": "reform",
    "t": "경남도, `300억 원대 투자 설계 기반` 필수의료 체계 재정비 - 국제신문",
    "s": "국제신문",
@@ -1002,27 +1122,19 @@
   },
   {
    "q": "tele",
+   "t": "비대면진료 제도화 앞두고 환자·벤처업계, 규제합리화위에 의견 전달 - 아시아경제",
+   "s": "아시아경제",
+   "su": "https://www.asiae.co.kr",
+   "d": "2026-12-08",
+   "l": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mMHhiZDVJcUhQSTJpc2c4OEc0ckY4dTFjWERlNlJQenluNjlQR294aUFzOG5SQnRQd0lpNEtMdzdOdWtZS2FIVFllZlBjcXFSUDJvbWtPYWxBbTdjLWRBQg?oc=5"
+  },
+  {
+   "q": "tele",
    "t": "병원에 가지 않고 진료받는 시대…비대면진료 어디까지 허용되나 - 용인신문",
    "s": "용인신문",
    "su": "https://www.yonginilbo.com",
    "d": "2026-12-08",
    "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6QUFyTVdKRHRJc0UwUUdjSDNkZHpVeE9jaWVxeWRJandYbk1YZkhETWhjRHNWYUNGdDZZNnNhQU02MjB2alhOX2cxSUd3UWFOQmhnRHVpWjRqV0tTQjhZUHlIUXE?oc=5"
-  },
-  {
-   "q": "tele",
-   "t": "법에 없는 규제를 시행규칙에…복지부 제동 나선 중기부 - 한국경제",
-   "s": "한국경제",
-   "su": "https://www.hankyung.com",
-   "d": "2026-12-08",
-   "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TMVN5UE5sbWxEWGxpTnF3X3hhQzJJTEpIai1LbmtIa0YxVVFNV3lFSXRFSFM5TjVjeU5yTU94c3FsR21ZcExxZ2JfSlpDT3FJelU3b1h0TnhoZw?oc=5"
-  },
-  {
-   "q": "tele",
-   "t": "비대면 진료앱이 쏘아 올린 보안 공포…\"공적 인프라 시급\" - 데일리팜",
-   "s": "데일리팜",
-   "su": "https://www.dailypharm.com",
-   "d": "2026-12-08",
-   "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMUDhrWE00ZWlIRkJTUG5DWnBhanF3ZHFzSXBnWUdQYjBwbGxJSTNLNXVPZTczOUN3ODhleVl6di1DWDdaSHpVTkpfZkpKNG12UXJoTlln?oc=5"
   },
   {
    "q": "tele",
@@ -1034,14 +1146,6 @@
   },
   {
    "q": "tele",
-   "t": "대한약사회 “민감한 보건의료 데이터 유출 시 회복 불가… 단일 플랫폼 포괄 인증 및 공공 인프라 구축 시급” - 한국의약통신",
-   "s": "한국의약통신",
-   "su": "https://www.kmpnews.co.kr",
-   "d": "2026-12-08",
-   "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qalZtNVRQVkVHZThOM0Y1QmFNUS05eTFwU3ctaWVXUVRNQTU3VnJDOGE0MnRyWG9FVWF0Q21vNVQtaUFOd1M3Q1JaZE1XOGRGeGh6Z3NEbHh0LVp3ZGZrMV96Q3c1aHJUTTRB?oc=5"
-  },
-  {
-   "q": "tele",
    "t": "\"굿닥 사태, 인증만으론 한계…공적 전자처방전 구축 서둘러야\" - 약사공론",
    "s": "약사공론",
    "su": "https://www.kpanews.co.kr",
@@ -1050,19 +1154,11 @@
   },
   {
    "q": "tele",
-   "t": "굿닥 개인정보 유출에 약사회 \"플랫폼 인증 강화·공적 인프라 구축 시급\" - 약업신문",
-   "s": "약업신문",
-   "su": "http://m.yakup.com",
+   "t": "[기자수첩] 비대면진료 제도화보다 환자정보 보호가 우선이다 - 포인트데일리",
+   "s": "포인트데일리",
+   "su": "https://www.pointdaily.co.kr",
    "d": "2026-12-08",
-   "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtNkNXZFduZkF5X0R0TGtOa0FIVi1YdnRaRDh0VVZiTEJsTG1QRXlOTVhqeGFHdU0xNkNRbGIxUTdodHhfT3VYdkhjRnhhWnZoNXRZMHBuVHlxVlRQUkJpanV3SzJsSTZZYzJGVExnNA?oc=5"
-  },
-  {
-   "q": "chronic_reg",
-   "t": "[2027년 질병관리청 예산] 총 1조 4808억 원 확정 - 대한민국 정책브리핑",
-   "s": "대한민국 정책브리핑",
-   "su": "https://www.korea.kr",
-   "d": "2026-12-08",
-   "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GeFBoTGZrb05lMmZmS24yMnBEM3RqMXdvVHdxUnlibDhYVW1OcEJYeXZiQnpGMDdKc2Y1YWtzXzY2dEZRa1VEZ1Y3Qk1HNl9XYXVlUXZkcHJjQm1KUXYyd1d3OVlINHhMZXVBRw?oc=5"
+   "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHMkdnRzE2MzhiaE9GZTJBdTJfWWJhMXc4MmI1Z3Jta2lNODB0MDVNYlR3VGRvb0RMcDYyMkdoQnZRb21ZLUNVS2RmcTVjNU5BN1pSdWlHMDk1WGVqYzVhRG9oYnd3NHN5T2VhY0Q0SV_SAXRBVV95cUxOVjZNZExWZ2s0N3kybjMzMDRJU3pfa3lqc1JPZXk1N2RDS1U0SVZYcnk2RWhrWE01YVpIWklZczZKc3p5ZDRQTzZkNTlGRmNpWHdmVlp2RFgxb2l5cXlyTm5JZGpndXBMTVBCdlBXY3BfQXRKQw?oc=5"
   },
   {
    "q": "premium",
@@ -1089,6 +1185,14 @@
    "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04VmhfVGFYLXJvU3RTM01Idlkxc2tjbFA0MmFaVUlidFBWTUFoYlZ3Mjh6bXhsZjYwSG10V1I4V1pqT1piQnpyOG5ndGlhcnN6UFNBeG1na3VaSTBRdmpVVXM5ZmhlMnBlUjVQbXdn?oc=5"
   },
   {
+   "q": "premium",
+   "t": "건보재정 2조9000억 원 환수 결정에도 환수율 8%대…건보노조, 특사경 입법 촉구 - 서울경제TV",
+   "s": "서울경제TV",
+   "su": "https://www.sentv.co.kr",
+   "d": "2026-12-08",
+   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkak9ZRTJMV0lSNmRSX1c5clFUb1Y3Tl9KeDBUSWFfOUhHbV9mZ1EyTERIQnJPdkZiOW5nM2RtYW5taFN2UGVLOFpWSU1Sa2lXdUpVSTJqWERoUGkzN3V3bXZvZFo?oc=5"
+  },
+  {
    "q": "kma",
    "t": "의협, 국회의장에 '공단 특사경법' 본회의 상정 보류 요청 - 데일리팜",
    "s": "데일리팜",
@@ -1098,19 +1202,19 @@
   },
   {
    "q": "kma",
-   "t": "건보공단 특사경법 법사위 통과…의협 “인권침해 우려” 반발 - KBS 뉴스",
-   "s": "KBS 뉴스",
-   "su": "https://news.kbs.co.kr",
-   "d": "2026-12-08",
-   "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTS2RValZ1ZnJkejJnbjRTNVFTY0hHNnJHRVhha3pXcmQ4UUdUYjZZWVQ1ZmFqMjhXWEJrTE9pYnZfb256QmJjaGFkalEyb2UzYk11MXBGTU5UV1BhOXhyeXhTRmlMQQ?oc=5"
-  },
-  {
-   "q": "kma",
    "t": "전공의 수도권·비수도권 5:5 배정 무색…지역 필수과 지원율 44% - 의협신문",
    "s": "의협신문",
    "su": "https://www.doctorsnews.co.kr",
    "d": "2026-12-08",
    "l": "https://news.google.com/rss/articles/CBMickFVX3lxTE51dlp5NU9JN0tsaF9fRDNzTTFzNUdCM2pGU0ZINVU3Z0JPTnlBZ2JEWXJkbExhbHJGWTJKaWRnRzM2cTlmak12ZlB1emJWdDJTUDJZN2c0bzJmMmVmZ2xXX0QzQlNxMk84dzNweWVzZDZNUQ?oc=5"
+  },
+  {
+   "q": "kna",
+   "t": "대한간호협회, 9~10일 신규 간호사 현장 정착 국제 심포지엄 - 메디포뉴스",
+   "s": "메디포뉴스",
+   "su": "https://www.medifonews.com",
+   "d": "2026-12-08",
+   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EcHI3YzVSSkdYeENkSi11SzdnN20wTktNVE9INEgxTGRtM0VRUk9UZzFtQXVjc3d1V2VvNC1CMVAtQ190QXYwQ3JMS3cyalVyV19qeEw0YjhpUkxoX00tWWxQVnQ?oc=5"
   },
   {
    "q": "kpa",
@@ -1135,6 +1239,14 @@
    "su": "https://www.dentalarirang.com",
    "d": "2026-12-08",
    "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kd3cxWl9NRHUxY0p5MWp5NmJ1VEZfZ2RDNFk4M1lHaVU3bnEtT1FiWjdpNXBUTTlkbm9CNGM3cnhOX1F2dUt0UWVQeWtmNUNSOTVsVVBRRzlqeTRscTNRN2FsYWtqY3padkJiRHRRYWg?oc=5"
+  },
+  {
+   "q": "auto",
+   "t": "'8주 룰' 효과 vs 원가 압박…내년 車보험료 계산기 두드리는 손보사들[MTN금융 +] - MTN 머니투데이방송",
+   "s": "MTN 머니투데이방송",
+   "su": "https://news.mtn.co.kr",
+   "d": "2026-12-08",
+   "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xUGo5Wjg0ZnBranZBMFRQRnFDS0JobWN1SHJZWGVkdUQ2M1Y2VXJERnE0YThhUTRzaVlXTXI5alFGc0xxUjNPaml5N2tfQU5ydlctQ0NFOUFQLTV4d1R3?oc=5"
   },
   {
    "q": "auto",
@@ -1242,19 +1354,67 @@
   },
   {
    "q": "notice",
-   "t": "[행위] 고시 제2026-253호 「건강보험 행위 급여·비급여 목록표 및 급여 상대가치점수」 일부개정",
-   "s": "건강보험심사평가원",
-   "su": "https://www.hira.or.kr",
-   "d": "2026-12-08",
-   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12404&pageIndex=1&pageIndex2=1"
-  },
-  {
-   "q": "notice",
    "t": "2027년도 건강·장기요양 보험료율 안내",
    "s": "국민건강보험공단",
    "su": "https://www.nhis.or.kr",
    "d": "2026-12-08",
    "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015744"
+  },
+  {
+   "q": "tele",
+   "t": "법에 없는 규제를 시행규칙에…복지부 제동 나선 중기부 - 한국경제",
+   "s": "한국경제",
+   "su": "https://www.hankyung.com",
+   "d": "2026-12-08",
+   "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TMVN5UE5sbWxEWGxpTnF3X3hhQzJJTEpIai1LbmtIa0YxVVFNV3lFSXRFSFM5TjVjeU5yTU94c3FsR21ZcExxZ2JfSlpDT3FJelU3b1h0TnhoZw?oc=5"
+  },
+  {
+   "q": "tele",
+   "t": "비대면 진료앱이 쏘아 올린 보안 공포…\"공적 인프라 시급\" - 데일리팜",
+   "s": "데일리팜",
+   "su": "https://www.dailypharm.com",
+   "d": "2026-12-08",
+   "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMUDhrWE00ZWlIRkJTUG5DWnBhanF3ZHFzSXBnWUdQYjBwbGxJSTNLNXVPZTczOUN3ODhleVl6di1DWDdaSHpVTkpfZkpKNG12UXJoTlln?oc=5"
+  },
+  {
+   "q": "tele",
+   "t": "대한약사회 “민감한 보건의료 데이터 유출 시 회복 불가… 단일 플랫폼 포괄 인증 및 공공 인프라 구축 시급” - 한국의약통신",
+   "s": "한국의약통신",
+   "su": "https://www.kmpnews.co.kr",
+   "d": "2026-12-08",
+   "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qalZtNVRQVkVHZThOM0Y1QmFNUS05eTFwU3ctaWVXUVRNQTU3VnJDOGE0MnRyWG9FVWF0Q21vNVQtaUFOd1M3Q1JaZE1XOGRGeGh6Z3NEbHh0LVp3ZGZrMV96Q3c1aHJUTTRB?oc=5"
+  },
+  {
+   "q": "tele",
+   "t": "굿닥 개인정보 유출에 약사회 \"플랫폼 인증 강화·공적 인프라 구축 시급\" - 약업신문",
+   "s": "약업신문",
+   "su": "http://m.yakup.com",
+   "d": "2026-12-08",
+   "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtNkNXZFduZkF5X0R0TGtOa0FIVi1YdnRaRDh0VVZiTEJsTG1QRXlOTVhqeGFHdU0xNkNRbGIxUTdodHhfT3VYdkhjRnhhWnZoNXRZMHBuVHlxVlRQUkJpanV3SzJsSTZZYzJGVExnNA?oc=5"
+  },
+  {
+   "q": "chronic_reg",
+   "t": "[2027년 질병관리청 예산] 총 1조 4808억 원 확정 - 대한민국 정책브리핑",
+   "s": "대한민국 정책브리핑",
+   "su": "https://www.korea.kr",
+   "d": "2026-12-08",
+   "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GeFBoTGZrb05lMmZmS24yMnBEM3RqMXdvVHdxUnlibDhYVW1OcEJYeXZiQnpGMDdKc2Y1YWtzXzY2dEZRa1VEZ1Y3Qk1HNl9XYXVlUXZkcHJjQm1KUXYyd1d3OVlINHhMZXVBRw?oc=5"
+  },
+  {
+   "q": "kma",
+   "t": "건보공단 특사경법 법사위 통과…의협 “인권침해 우려” 반발 - KBS 뉴스",
+   "s": "KBS 뉴스",
+   "su": "https://news.kbs.co.kr",
+   "d": "2026-12-08",
+   "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTS2RValZ1ZnJkejJnbjRTNVFTY0hHNnJHRVhha3pXcmQ4UUdUYjZZWVQ1ZmFqMjhXWEJrTE9pYnZfb256QmJjaGFkalEyb2UzYk11MXBGTU5UV1BhOXhyeXhTRmlMQQ?oc=5"
+  },
+  {
+   "q": "notice",
+   "t": "[행위] 고시 제2026-253호 「건강보험 행위 급여·비급여 목록표 및 급여 상대가치점수」 일부개정",
+   "s": "건강보험심사평가원",
+   "su": "https://www.hira.or.kr",
+   "d": "2026-12-08",
+   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12404&pageIndex=1&pageIndex2=1"
   },
   {
    "q": "fee",
@@ -1321,14 +1481,6 @@
    "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55OXJnR051NjluX2k2Ym5IOGYzWng1ZHRUR3R5eHUyLVZELTAwRE5qZlJGOXpDQjNOZ3VfXzlrSGJ2UlJGOGhBNGZvYVBWcE5xWkxjdUxxTXdocTFuZk04azJwaU1fWmI2TzNvVG4tNA?oc=5"
   },
   {
-   "q": "kna",
-   "t": "대한간호협회, 9~10일 신규 간호사 현장 정착 국제 심포지엄 - 메디포뉴스",
-   "s": "메디포뉴스",
-   "su": "https://www.medifonews.com",
-   "d": "2026-12-08",
-   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EcHI3YzVSSkdYeENkSi11SzdnN20wTktNVE9INEgxTGRtM0VRUk9UZzFtQXVjc3d1V2VvNC1CMVAtQ190QXYwQ3JMS3cyalVyV19qeEw0YjhpUkxoX00tWWxQVnQ?oc=5"
-  },
-  {
    "q": "notice",
    "t": "「정보통신망을 이용한 심사관련 자료제출에 대한 세부사항」 개정·공고 관련 의견 요청",
    "s": "건강보험심사평가원",
@@ -1343,14 +1495,6 @@
    "su": "https://www.hira.or.kr",
    "d": "2026-12-08",
    "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12401&pageIndex=1&pageIndex2=1"
-  },
-  {
-   "q": "tele",
-   "t": "비대면진료 제도화 앞두고 환자·벤처업계, 규제합리화위에 의견 전달 - 아시아경제",
-   "s": "아시아경제",
-   "su": "https://www.asiae.co.kr",
-   "d": "2026-12-08",
-   "l": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mMHhiZDVJcUhQSTJpc2c4OEc0ckY4dTFjWERlNlJQenluNjlQR294aUFzOG5SQnRQd0lpNEtMdzdOdWtZS2FIVFllZlBjcXFSUDJvbWtPYWxBbTdjLWRBQg?oc=5"
   },
   {
    "q": "tele",
@@ -1401,22 +1545,6 @@
    "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vT0FkZDNrVEp4T3FvS1V2ckxLeGlYRWI5VUprRjZrMGJUd1F4LWVSbnpDckd3VTRPU0ZjOExSc2trbkhJSUl4TDZ3VDEyU3kzUFNhYVE0QTRIZ1hZYVg3T2pKR2M?oc=5"
   },
   {
-   "q": "premium",
-   "t": "건보재정 2조9000억 원 환수 결정에도 환수율 8%대…건보노조, 특사경 입법 촉구 - 서울경제TV",
-   "s": "서울경제TV",
-   "su": "https://www.sentv.co.kr",
-   "d": "2026-12-08",
-   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkak9ZRTJMV0lSNmRSX1c5clFUb1Y3Tl9KeDBUSWFfOUhHbV9mZ1EyTERIQnJPdkZiOW5nM2RtYW5taFN2UGVLOFpWSU1Sa2lXdUpVSTJqWERoUGkzN3V3bXZvZFo?oc=5"
-  },
-  {
-   "q": "fee",
-   "t": "[기획]중증환자 치료할수록 부담…요양병원 정액수가제 개선은 제자리 - 매일일보",
-   "s": "매일일보",
-   "su": "https://www.m-i.kr",
-   "d": "2026-12-07",
-   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JdnczODhIM0stcXNDakMtYnRZLWE1ckcxZ2U5UnAtamxJZHAxbkFNQlV5akZqZ0s0WWJmUlYtLThVLS1XOTM1WnExbzQxZ24zNlliR09KZnp5WHRYQl91aUZILUU?oc=5"
-  },
-  {
    "q": "reform",
    "t": "[기획] 1월 중증수술 수가 바뀐다…3월 지역수가와 무엇이 다른가 - 메디포뉴스",
    "s": "메디포뉴스",
@@ -1426,19 +1554,27 @@
   },
   {
    "q": "reform",
-   "t": "정부, 공공의료체계 전면 개편…국립중앙의료원 신축·국립대병원 자율성 확대 - 메디컬투데이",
-   "s": "메디컬투데이",
-   "su": "https://www.mdtoday.co.kr",
+   "t": "내년 전신마취 최대 50% 인상…수가 개편, '저보상 필수의료'에 무게 - MEDI:GATE NEWS",
+   "s": "MEDI:GATE NEWS",
+   "su": "https://medigatenews.com",
    "d": "2026-12-07",
-   "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rMmZHeWxJRkVSbWI3ZGxaSjFuSHJwaXVueGZfVllyWXJaeUF0ZVR5Rm1DaUl2SlNIeTBPbUk4TWRjMmp3MGpMZTVrYWZNRTFSck1YY2lNNUNyNlNyVW11TkdZSTh3ejE0NWpQVQ?oc=5"
+   "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WTGVyb0hUN2lDVlJCc2MzdGEzb2xoeE5qZ1FMNkE3NUVMampsQlZaZTFCZEoxNG1YYVRjNmg2d25hc01KemVVeVRyNzNUTExQY2c?oc=5"
+  },
+  {
+   "q": "reform",
+   "t": "보건소 대신 '공공의원'·민간병원에 '공공지원'…政, 지역의료 공급체계 재편 - MEDI:GATE NEWS",
+   "s": "MEDI:GATE NEWS",
+   "su": "https://www.medigatenews.com",
+   "d": "2026-12-07",
+   "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qbUY5dk9sM3dXZWFsRHJUNllyZDljTk1qMnpfckVRV2YwOGxqcGJTTUVYV3owQmJoR1g2ajBFU3VoeVIyWmt5UG9EcVZhUUpVd2RTQg?oc=5"
   },
   {
    "q": "tele",
    "t": "세부기준 진통 비대면진료…政 “다양한 의견 검토” - 데일리메디",
    "s": "데일리메디",
-   "su": "https://www.dailymedi.com",
+   "su": "https://dailymedi.com",
    "d": "2026-12-07",
-   "l": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02SUdfNVJRM05HWWZld2VTd1puNHROT25XN2VOeXRMQ1o3bGNIZXZkR3JWTE1DYUhTdkJjNjVfRzZrX0xGamdYcWNlbHFFay1fNHZORGlzR2xab3R4OGRTbW8yVXJadnFY?oc=5"
+   "l": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85OUxjajkwUl9wWkx6dUVVbGV4dWc4ZHdhZlUxcHkteVdTbEtJTFFHMzFBekxTVHNIeFBKUjFCcGRhNHhJeDFYMXRoeFR4U1hzOW91S1hXdy1HUlhYRC01b3RVQQ?oc=5"
   },
   {
    "q": "tele",
@@ -1457,12 +1593,12 @@
    "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03anYyZTZ1ZEFLcXZnc1FTSkY0RlUtVUdBaDdIWkRtQTlOUnJMa0pLTDZicUxUbWxKQllFTE83QTd5UXdhZm1JdEdESFRsZ25DZjYxM295TGp5d1l3Tl9wZUVoTmo?oc=5"
   },
   {
-   "q": "chronic",
-   "t": "지역·필수의료에 닿아야 수가 개편이 완성된다 - 고령자주택신문",
-   "s": "고령자주택신문",
-   "su": "https://www.elderlypress.co.kr",
+   "q": "mohw",
+   "t": "건강보험 청구 못하는 병원선…“공동 대응” - 데일리메디",
+   "s": "데일리메디",
+   "su": "https://dailymedi.com",
    "d": "2026-12-07",
-   "l": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1Z1B3MUZTMFUxNGNQRl9PbmJqejlnbkxlaW1MNmlvNkxEUzZybE9WNkxRaHdIY1lWYWNIRWFKSEdzOTdCNXBabmFQV0FTYlBSamZqempaQ2VHNEhyNU5yYWQ3Y1plbFpIUVZCdXM3a3kwZw?oc=5"
+   "l": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FQlVDX0syamRwR0JvQ1JTMlBZMDlHaEZkalhtNTFtTUkxcUc1YXV6ZWpyZzhKSmdLM2UzN3U1T0VDVTBEVjRBUi01T29NOXdCVjNQUTYwblVEOWVwRXR5TWNIOA?oc=5"
   },
   {
    "q": "mohw",
@@ -1498,6 +1634,14 @@
   },
   {
    "q": "kha",
+   "t": "대한병원협회, 진료지원 전담간호사 자격시험 도입 법안 반대 - 한국의약통신",
+   "s": "한국의약통신",
+   "su": "https://www.kmpnews.co.kr",
+   "d": "2026-12-07",
+   "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56R0dycEd6Z0lxVEo2eHE5STJ5N2hEQUdEcHNUaVFHME1GbzhucFUwLTdCVGsyMmlHVmR3NUp0T1lqODJxZjdab1JINE1aUlRzMThScEc0S0ZPcU1pZC1FTUJnS09oUlN3amxr?oc=5"
+  },
+  {
+   "q": "kha",
    "t": "의료계, 진료지원 전담간호사 자격시험 도입에 반대 - 병원신문",
    "s": "병원신문",
    "su": "https://www.khanews.com",
@@ -1506,11 +1650,27 @@
   },
   {
    "q": "kha",
+   "t": "전담간호사 자격 신설안 놓고 병협·의협과 간호계 이견 - 메디포뉴스",
+   "s": "메디포뉴스",
+   "su": "https://www.medifonews.com",
+   "d": "2026-12-07",
+   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01QXEzTmU4cUpsbGtxNzI0S25ERTZicEs1dS01TWpjSHM5QlBsTEpKZ3pYWHo0NU5TY2VCZTVRTEFIOVIyLUdIMHM5LVd4a0prYmlYWXplSVRCN0ZQQXNicDV6VVQ?oc=5"
+  },
+  {
+   "q": "kha",
    "t": "병원계, 전담간호사 자격시험 도입에 우려 표명 - 지디넷코리아",
    "s": "지디넷코리아",
    "su": "https://zdnet.co.kr",
    "d": "2026-12-07",
    "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ySnk0eG13NzJUUWJVU25xQ0ZhVDE3enY3WFVrdmJBY1ZqbWxSUWtOU1pKUVJsSWVKYUlTYUp5ejJkN21zdmpJdGFnZFdwS19TandpYjZB?oc=5"
+  },
+  {
+   "q": "kma",
+   "t": "“PA 간호사 자격제도 시기상조”…병원계 반발 - 데일리메디",
+   "s": "데일리메디",
+   "su": "https://dailymedi.com",
+   "d": "2026-12-07",
+   "l": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HbEtLU1BDQTJMYnAxOVJRbjFqR0FST2ZEdmtkemlVY0RzQ3Qza2xVNVRSQ3cyTTlxSnFTbEV0V1ROT3N6S2NCc3JmbHduanlGZU1JOVdyTXFJMlB4YVFzOUhpOA?oc=5"
   },
   {
    "q": "kma",
@@ -1535,14 +1695,6 @@
    "su": "https://www.dentalnews.or.kr",
    "d": "2026-12-07",
    "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50bW9aR1lubDZNS2M4b1U2YnJKU2VWOHptd2Rxb1B0cE9iLTRBSTU4VnlTNTVHc01nbWhLSGVMM19zN0xjSUI4UjNHU3kxc1JHY2tVS2xCSl9yZTQxcndfY2l1ZGJMQQ?oc=5"
-  },
-  {
-   "q": "hira",
-   "t": "심평원, '심사효율화' 추진…AI 활용·자문절차 개편 모색 - 메디소비자뉴스",
-   "s": "메디소비자뉴스",
-   "su": "http://www.medisobizanews.com",
-   "d": "2026-12-07",
-   "l": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mZ2E3ZUpaYjVvN1piaXlWRGJQT3ZvMXRhZk1GdFk1M29kY1VsSV9iRjRUVXdCaDY3NUl2ZnNfU2N0TmZNR291UUFRQklOTkVKQm81N0VYeFB0Uzc4X280UHZ5OERzWlNGRFY5aC1SQ3lUZ9IBdkFVX3lxTE1iVm42ekhkUmhXbVJZdXN0bUJyLWdkNzRwelFoQXRYR0U3NDJ1VElIRW9qZUk1WS1EcVZZZkNFUXRuVHk5VVVEc2FaN2taZXhxVUp1U0hxSzdzZU9pNnFJeVdWbjdvdjUwRlRBUE82S3JXU3NuOUE?oc=5"
   },
   {
    "q": "watch",
@@ -1601,12 +1753,36 @@
    "l": "https://www.mohw.go.kr/board.es?mid=a10504000000&bid=0030&act=view&list_no=1492806&tag=&nPage=1"
   },
   {
-   "q": "reform",
-   "t": "내년 전신마취 최대 50% 인상…수가 개편, '저보상 필수의료'에 무게 - MEDI:GATE NEWS",
-   "s": "MEDI:GATE NEWS",
-   "su": "https://medigatenews.com",
+   "q": "fee",
+   "t": "[기획]중증환자 치료할수록 부담…요양병원 정액수가제 개선은 제자리 - 매일일보",
+   "s": "매일일보",
+   "su": "https://www.m-i.kr",
    "d": "2026-12-07",
-   "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WTGVyb0hUN2lDVlJCc2MzdGEzb2xoeE5qZ1FMNkE3NUVMampsQlZaZTFCZEoxNG1YYVRjNmg2d25hc01KemVVeVRyNzNUTExQY2c?oc=5"
+   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JdnczODhIM0stcXNDakMtYnRZLWE1ckcxZ2U5UnAtamxJZHAxbkFNQlV5akZqZ0s0WWJmUlYtLThVLS1XOTM1WnExbzQxZ24zNlliR09KZnp5WHRYQl91aUZILUU?oc=5"
+  },
+  {
+   "q": "reform",
+   "t": "정부, 공공의료체계 전면 개편…국립중앙의료원 신축·국립대병원 자율성 확대 - 메디컬투데이",
+   "s": "메디컬투데이",
+   "su": "https://www.mdtoday.co.kr",
+   "d": "2026-12-07",
+   "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rMmZHeWxJRkVSbWI3ZGxaSjFuSHJwaXVueGZfVllyWXJaeUF0ZVR5Rm1DaUl2SlNIeTBPbUk4TWRjMmp3MGpMZTVrYWZNRTFSck1YY2lNNUNyNlNyVW11TkdZSTh3ejE0NWpQVQ?oc=5"
+  },
+  {
+   "q": "chronic",
+   "t": "지역·필수의료에 닿아야 수가 개편이 완성된다 - 고령자주택신문",
+   "s": "고령자주택신문",
+   "su": "https://www.elderlypress.co.kr",
+   "d": "2026-12-07",
+   "l": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1Z1B3MUZTMFUxNGNQRl9PbmJqejlnbkxlaW1MNmlvNkxEUzZybE9WNkxRaHdIY1lWYWNIRWFKSEdzOTdCNXBabmFQV0FTYlBSamZqempaQ2VHNEhyNU5yYWQ3Y1plbFpIUVZCdXM3a3kwZw?oc=5"
+  },
+  {
+   "q": "hira",
+   "t": "심평원, '심사효율화' 추진…AI 활용·자문절차 개편 모색 - 메디소비자뉴스",
+   "s": "메디소비자뉴스",
+   "su": "http://www.medisobizanews.com",
+   "d": "2026-12-07",
+   "l": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mZ2E3ZUpaYjVvN1piaXlWRGJQT3ZvMXRhZk1GdFk1M29kY1VsSV9iRjRUVXdCaDY3NUl2ZnNfU2N0TmZNR291UUFRQklOTkVKQm81N0VYeFB0Uzc4X280UHZ5OERzWlNGRFY5aC1SQ3lUZ9IBdkFVX3lxTE1iVm42ekhkUmhXbVJZdXN0bUJyLWdkNzRwelFoQXRYR0U3NDJ1VElIRW9qZUk1WS1EcVZZZkNFUXRuVHk5VVVEc2FaN2taZXhxVUp1U0hxSzdzZU9pNnFJeVdWbjdvdjUwRlRBUE82S3JXU3NuOUE?oc=5"
   },
   {
    "q": "tele",
@@ -1615,14 +1791,6 @@
    "su": "https://dailypharm.com",
    "d": "2026-12-07",
    "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVbVFucXNFODdNX2g1dW0xZWVoakhOQ0haX2NROU85QzlVaF9tMkxwVERiZE51Y0JYYURDR1dnejc3cHNDVlltNTEwcU9nLWh5?oc=5"
-  },
-  {
-   "q": "kha",
-   "t": "대한병원협회, 진료지원 전담간호사 자격시험 도입 법안 반대 - 한국의약통신",
-   "s": "한국의약통신",
-   "su": "https://www.kmpnews.co.kr",
-   "d": "2026-12-07",
-   "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56R0dycEd6Z0lxVEo2eHE5STJ5N2hEQUdEcHNUaVFHME1GbzhucFUwLTdCVGsyMmlHVmR3NUp0T1lqODJxZjdab1JINE1aUlRzMThScEc0S0ZPcU1pZC1FTUJnS09oUlN3amxr?oc=5"
   },
   {
    "q": "kma",
@@ -1650,14 +1818,6 @@
   },
   {
    "q": "mohw",
-   "t": "건강보험 청구 못하는 병원선…“공동 대응” - 데일리메디",
-   "s": "데일리메디",
-   "su": "https://dailymedi.com",
-   "d": "2026-12-07",
-   "l": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FQlVDX0syamRwR0JvQ1JTMlBZMDlHaEZkalhtNTFtTUkxcUc1YXV6ZWpyZzhKSmdLM2UzN3U1T0VDVTBEVjRBUi01T29NOXdCVjNQUTYwblVEOWVwRXR5TWNIOA?oc=5"
-  },
-  {
-   "q": "mohw",
    "t": "전국 병원선 5척, 법적 지위 없어 운영난…3개 지자체 공동 대응 - 해사신문",
    "s": "해사신문",
    "su": "http://www.haesanews.com",
@@ -1682,14 +1842,6 @@
   },
   {
    "q": "kma",
-   "t": "전담간호사 자격 신설안 놓고 병협·의협과 간호계 이견 - 메디포뉴스",
-   "s": "메디포뉴스",
-   "su": "https://www.medifonews.com",
-   "d": "2026-12-07",
-   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01QXEzTmU4cUpsbGtxNzI0S25ERTZicEs1dS01TWpjSHM5QlBsTEpKZ3pYWHo0NU5TY2VCZTVRTEFIOVIyLUdIMHM5LVd4a0prYmlYWXplSVRCN0ZQQXNicDV6VVQ?oc=5"
-  },
-  {
-   "q": "kma",
    "t": "병원계ᆞ의료계, 진료지원간호사 자격시험 도입 법안 재검토 촉구 - 헬스포커스뉴스",
    "s": "헬스포커스뉴스",
    "su": "https://www.healthfocus.co.kr",
@@ -1711,14 +1863,6 @@
    "su": "https://www.hira.or.kr",
    "d": "2026-12-07",
    "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12400&pageIndex=1&pageIndex2=1"
-  },
-  {
-   "q": "reform",
-   "t": "보건소 대신 '공공의원'·민간병원에 '공공지원'…政, 지역의료 공급체계 재편 - MEDI:GATE NEWS",
-   "s": "MEDI:GATE NEWS",
-   "su": "https://www.medigatenews.com",
-   "d": "2026-12-07",
-   "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qbUY5dk9sM3dXZWFsRHJUNllyZDljTk1qMnpfckVRV2YwOGxqcGJTTUVYV3owQmJoR1g2ajBFU3VoeVIyWmt5UG9EcVZhUUpVd2RTQg?oc=5"
   },
   {
    "q": "kha",
@@ -1793,20 +1937,20 @@
    "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6VUlZOFBEeGpkTnFJZGVzTHF1NV93ZmVlbmItWTNESzVsQUI5Wkl1cjRiNDRSZmVxZHktb3FCeC1PMGRuZHlYT2Y4a3d4LXQ2SEFtdXFuMjZ3NzZ5UWpwX1R3QVZFb2I2UFA3QXFB?oc=5"
   },
   {
-   "q": "kha",
-   "t": "대한병원협회, 2027년 '국민 눈높이' 진료 환경 조성에 홍보 역량 집중 : 병원·제약 - 의약일보",
-   "s": "의약일보",
-   "su": "https://www.medicaldaily.co.kr",
-   "d": "2026-12-06",
-   "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LeEwyeW91QXhOOVVQNXpkWl9zdFhGRlVsVjc5QmxSV2FnV3VMY3VPZmgtYU9fXy1vazlvcGdQc3hiMld5eWJkUF9qTzRDWTEtaUhZMw?oc=5"
-  },
-  {
    "q": "premium",
    "t": "2027년 달라지는 생활경제…최저임금 1만700원·국민연금 보험료율 10% - 영종뉴스",
    "s": "영종뉴스",
    "su": "https://www.yeongjong.co.kr",
    "d": "2026-12-06",
    "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90bU9sXzBNNnpIWUl0a1dDY09zYURYc0lxdVA5MGZzenhrMlVZcUQwZmZoLWVDUmNfWkVFOV9lNDZBdU41WjM1NzZJdkRSRmN4bUdaTmFNdlZYUHM2MXA4T0JNSnZ5MzdOdHRiekl3?oc=5"
+  },
+  {
+   "q": "kha",
+   "t": "대한병원협회, 2027년 '국민 눈높이' 진료 환경 조성에 홍보 역량 집중 : 병원·제약 - 의약일보",
+   "s": "의약일보",
+   "su": "https://www.medicaldaily.co.kr",
+   "d": "2026-12-06",
+   "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LeEwyeW91QXhOOVVQNXpkWl9zdFhGRlVsVjc5QmxSV2FnV3VMY3VPZmgtYU9fXy1vazlvcGdQc3hiMld5eWJkUF9qTzRDWTEtaUhZMw?oc=5"
   },
   {
    "q": "premium",
@@ -1882,11 +2026,11 @@
   },
   {
    "q": "reform",
-   "t": "보건지소 178곳서 기초진료·약 처방…공공의료체계 개편 추진 - 약사공론",
-   "s": "약사공론",
-   "su": "https://www.kpanews.co.kr",
+   "t": "의료질평가, 2028년부터 상급종합병원·종합병원 분리 - 메드월드뉴스",
+   "s": "메드월드뉴스",
+   "su": "https://www.medworld.co.kr",
    "d": "2026-12-04",
-   "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45TWhFZWhudzhJQ3JZcWpQY2NQdmRIamg4bjh0VzFGNzJtUlo3X1d0ajZnbTlqcTI3N05CWVVtcDRFQUF3ejY5Z2JfZTloeUc1MVpyN2N0RjJxb2NmQjhCVDlPaEpaTlhnSFRUSg?oc=5"
+   "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15RVBmVWdpaE1kNDdCUG95OU95NnNleFpDZlAxU0RxSWlWZUZkY1hGME1aZmIxZ2xiV0hxdjFScUt6LXVPQjZEN2wyenJZNzVaWk9BYUsyVnJuYWRNTV9XT3hfclFHckk2OGlHa2Zn?oc=5"
   },
   {
    "q": "tele",
@@ -1898,14 +2042,6 @@
   },
   {
    "q": "tele",
-   "t": "\"처방 일수·지역 제한\"…비대면진료 제도화 D-20, 플랫폼업계 '한숨' - 뉴스1",
-   "s": "뉴스1",
-   "su": "https://www.news1.kr",
-   "d": "2026-12-04",
-   "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VRWw1M1VTY0NOcjZ6bE5ROW1sc2EtX2ozNVExRnlfcTFfQlNGSHlEMmNYczVlVllxalpPRWtNT2dxM0ZCWDVRdHBXWHlmZEdZcGNRd2xzY1ZuRE1E?oc=5"
-  },
-  {
-   "q": "tele",
    "t": "비대면진료 코앞인데…해킹 공격 손놓은 정부 - 한국경제",
    "s": "한국경제",
    "su": "https://www.hankyung.com",
@@ -1913,20 +2049,12 @@
    "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QV3NOU1pUdG9xYmxyVDMxcnV6T25IbHZoTjVkei00NFVBQjh1MW5FSkNTRVMwTFVKT082bFB6Sk1PendyaHlRVEdGc2Q1NE9yc25DcENPcFA4dw?oc=5"
   },
   {
-   "q": "chronic_pc",
+   "q": "chronic_reg",
    "t": "우리 동네 고혈압·당뇨병 관리센터 언제 생기나 - 여성경제신문",
    "s": "여성경제신문",
    "su": "https://www.womaneconomy.co.kr",
    "d": "2026-12-04",
    "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGUmotZzFtVjJIdnlJY0xuWWdfYW9xWmM3cm9FUmJvaWRVa2JBbG1Kb0lxQ19oY2NtNlVNZ2ZOVkE5Y042ZnRacHNYd3dGczRMdnJlX2dIdldvY0JvRlBmZ09BYUZaT2wzcDBxSm1oczl0alXSAXdBVV95cUxQYldNSlhyUE80elhVT1B5QVdzY3E3RDJ0SUgzMjNnVnlSTHk4MTNacnFDSXI5YW1QRVBGTHNBS3BEMFF6SGdlRTBDa0FUUTQ1X1IyRjNDYjVySlROWE1BTVAwOFJ2WU1CcFh1ZDJoa0d1eGU0eDh2UQ?oc=5"
-  },
-  {
-   "q": "chronic_reg",
-   "t": "2027년 HPV 9가 백신 지원, 12~26세 여성 전체로 확대 - 메디포뉴스",
-   "s": "메디포뉴스",
-   "su": "https://www.medifonews.com",
-   "d": "2026-12-04",
-   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tc3BHWWh5bmtBMV84elpTTE80N0ZkREk5QVFHZFRrdmFZS0QwajMyYUVXQ1hKQnRpX1hxNXBaMVFpTEoyQXFWVnU5N0gta0hsazVpT0VaOWVXVHg5dGtlekVUMVc?oc=5"
   },
   {
    "q": "kha",
@@ -2007,6 +2135,30 @@
    "su": "https://www.nhis.or.kr",
    "d": "2026-12-04",
    "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015696"
+  },
+  {
+   "q": "reform",
+   "t": "보건지소 178곳서 기초진료·약 처방…공공의료체계 개편 추진 - 약사공론",
+   "s": "약사공론",
+   "su": "https://www.kpanews.co.kr",
+   "d": "2026-12-04",
+   "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45TWhFZWhudzhJQ3JZcWpQY2NQdmRIamg4bjh0VzFGNzJtUlo3X1d0ajZnbTlqcTI3N05CWVVtcDRFQUF3ejY5Z2JfZTloeUc1MVpyN2N0RjJxb2NmQjhCVDlPaEpaTlhnSFRUSg?oc=5"
+  },
+  {
+   "q": "tele",
+   "t": "\"처방 일수·지역 제한\"…비대면진료 제도화 D-20, 플랫폼업계 '한숨' - 뉴스1",
+   "s": "뉴스1",
+   "su": "https://www.news1.kr",
+   "d": "2026-12-04",
+   "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VRWw1M1VTY0NOcjZ6bE5ROW1sc2EtX2ozNVExRnlfcTFfQlNGSHlEMmNYczVlVllxalpPRWtNT2dxM0ZCWDVRdHBXWHlmZEdZcGNRd2xzY1ZuRE1E?oc=5"
+  },
+  {
+   "q": "chronic_reg",
+   "t": "2027년 HPV 9가 백신 지원, 12~26세 여성 전체로 확대 - 메디포뉴스",
+   "s": "메디포뉴스",
+   "su": "https://www.medifonews.com",
+   "d": "2026-12-04",
+   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tc3BHWWh5bmtBMV84elpTTE80N0ZkREk5QVFHZFRrdmFZS0QwajMyYUVXQ1hKQnRpX1hxNXBaMVFpTEoyQXFWVnU5N0gta0hsazVpT0VaOWVXVHg5dGtlekVUMVc?oc=5"
   },
   {
    "q": "reform",
@@ -2273,14 +2425,6 @@
    "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkOHU5RGRKQVZnWS1DenpCQ0pZb3Bvd3dVei1qd3dmM1RCRW1USnRUamZXY3M4RWxoZy1Wemd2SlE5eGt5dWdlLTR1M05fSFBTdUNPbHZqM3hfWUYzRXdvd1hHOGtZcHlXV1lqbFlqVjU?oc=5"
   },
   {
-   "q": "reform",
-   "t": "의료질평가, 2028년부터 상급종합병원·종합병원 분리 - 메드월드뉴스",
-   "s": "메드월드뉴스",
-   "su": "https://www.medworld.co.kr",
-   "d": "2026-12-04",
-   "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15RVBmVWdpaE1kNDdCUG95OU95NnNleFpDZlAxU0RxSWlWZUZkY1hGME1aZmIxZ2xiV0hxdjFScUt6LXVPQjZEN2wyenJZNzVaWk9BYUsyVnJuYWRNTV9XT3hfclFHckk2OGlHa2Zn?oc=5"
-  },
-  {
    "q": "tele",
    "t": "굿닥서 9만3332명 정보 유출…“비대면진료 시행 전 보안 기준 마련해야” - 뉴스더보이스헬스케어",
    "s": "뉴스더보이스헬스케어",
@@ -2369,22 +2513,6 @@
    "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CbUJPLXBwY1QyVnJqSEs2akMycVBneDhRTFpwc3hyQXM0NlJmVmFEbnh6QnU3ZGhmcHpwaF9taFZzOVlpSjNkanlyMnVBcWFBQVZoa2ZSMlNtalVHYU1OXzZtWmFrcFFTb3lzVjcwbTg?oc=5"
   },
   {
-   "q": "fee",
-   "t": "[김현우의 돌보다] 같은 요양보호사, 누구는 108만원 누구는 219만원 - 여성경제신문",
-   "s": "여성경제신문",
-   "su": "https://www.womaneconomy.co.kr",
-   "d": "2026-12-03",
-   "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jUUNDblpReG5EWHFIOHdZd2JKNVJ2ZGNHVFVvbUVzeVRWUUNWc3ZQZ0pKaG1BdzhMdDRuMEZzQ3ZPT0tFWHI4S1FpanFtYW1XVDQxa0NwWm56RjdieUFFZkwwSHU5NkFkRVFMel9FUWlvUmvSAXdBVV95cUxPUXk3X2NWcERwMDdVYlo4c1QzaWx2ZU5VT08zbnJlSEw0ZUcwUTc2MGVmOGQ1cWEzMWtxblVrU2ZSbFRtOU9wZGl0cUtqZHp1cE44cFMzak1zY0NJZzdkbTh5VE5VcXhHQ2Yzd24xVzUyNnF3aG10RQ?oc=5"
-  },
-  {
-   "q": "reform",
-   "t": "중증 환자 많이 맡을수록 더 지원받는다… 병원 평가 13년 만에 개편 - 한국일보",
-   "s": "한국일보",
-   "su": "https://www.hankookilbo.com",
-   "d": "2026-12-03",
-   "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwa1lRbGphNHl1YTBIMzk5MTZodkw3MGFJck1pUFl4ZjF4YV9oWThwOGlDOExFNk11bUFlZ0ZsMjJialhhWng4c0twSy1yN2NmeFRfN09lcTBJUVZjNlBtTzNIQXN2TlRhRzBMbEhB0gFzQVVfeXFMTkY3QVA1ZFJmNUlIZGE1Z3dLQjJST1Z3QzAzdklGU2xaRnN1RDkzRkotbS01OWFzR2Q1LXJnVkE2WXhzWVc0RU95c3g5eEdFeDhyWTgycEV5MlcwT0hLR1R4aGl1Y25IQUcxLUFFQXdqVlgySQ?oc=5"
-  },
-  {
    "q": "tele",
    "t": "‘비대면 진료’ 제도화 코앞인데… 굿닥, 9만3000여명 개인정보 유출 - 조선일보",
    "s": "조선일보",
@@ -2423,14 +2551,6 @@
    "su": "https://www.docdocdoc.co.kr",
    "d": "2026-12-03",
    "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGRXhvcFR0cE1RRk5BY2pKNXYtYjJRVlQ2NDFWVVctNFdpSkhEWThkV1A2dXZkemVieW9FOUJjdy1sV0llV3dsSUVKNFRkS1dBY0lZaExCcmFJWVJUVWhhVEs3U1NfLUpmaGdOckFqMEXSAXRBVV95cUxNNWxoYnhkWlp6SWlGWVJPSGp0NEN3azhyMFlXcEQ0aERMQ2JFOTdYbUc1aVFraHhlM25vd3VaSnVwSEpHNjVHY2lJeVFIZE44cDA2aXdlb193WkpSX3hQU3Q1cTZFTmFYVGVkalpCZFNJYmdHeQ?oc=5"
-  },
-  {
-   "q": "chronic_reg",
-   "t": "내년 12∼26세 여성 HPV 무료접종…질병청 예산 1조5천억원 - 연합뉴스",
-   "s": "연합뉴스",
-   "su": "https://www.yna.co.kr",
-   "d": "2026-12-03",
-   "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0cnhaR3YzanBYcmVjcENZbGNDWFF1MmFrOUEwNzZYOF84NTJOOWQyUUdBQ0VPNEVIVUg5LUhoeXVDMFl5amVjR0FYN015MDFPMWVoNzZxSDlDZ03SAWBBVV95cUxPUndLZnN5NGFfZ0pOcGZlVEJYY0RtS1VINEU1eE0wLXphSWplSnhGRUJiN0FBVXJXUmRKQl9vRlJHcWtQRG1neF9nTzJiZ1h2V25FU2RaZklhZHAtMWVmRnI?oc=5"
   },
   {
    "q": "mohw",
@@ -2495,6 +2615,30 @@
    "su": "https://www.nhis.or.kr",
    "d": "2026-12-03",
    "l": "https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do?mode=view&articleNo=11015551"
+  },
+  {
+   "q": "fee",
+   "t": "[김현우의 돌보다] 같은 요양보호사, 누구는 108만원 누구는 219만원 - 여성경제신문",
+   "s": "여성경제신문",
+   "su": "https://www.womaneconomy.co.kr",
+   "d": "2026-12-03",
+   "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jUUNDblpReG5EWHFIOHdZd2JKNVJ2ZGNHVFVvbUVzeVRWUUNWc3ZQZ0pKaG1BdzhMdDRuMEZzQ3ZPT0tFWHI4S1FpanFtYW1XVDQxa0NwWm56RjdieUFFZkwwSHU5NkFkRVFMel9FUWlvUmvSAXdBVV95cUxPUXk3X2NWcERwMDdVYlo4c1QzaWx2ZU5VT08zbnJlSEw0ZUcwUTc2MGVmOGQ1cWEzMWtxblVrU2ZSbFRtOU9wZGl0cUtqZHp1cE44cFMzak1zY0NJZzdkbTh5VE5VcXhHQ2Yzd24xVzUyNnF3aG10RQ?oc=5"
+  },
+  {
+   "q": "reform",
+   "t": "중증 환자 많이 맡을수록 더 지원받는다… 병원 평가 13년 만에 개편 - 한국일보",
+   "s": "한국일보",
+   "su": "https://www.hankookilbo.com",
+   "d": "2026-12-03",
+   "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwa1lRbGphNHl1YTBIMzk5MTZodkw3MGFJck1pUFl4ZjF4YV9oWThwOGlDOExFNk11bUFlZ0ZsMjJialhhWng4c0twSy1yN2NmeFRfN09lcTBJUVZjNlBtTzNIQXN2TlRhRzBMbEhB0gFzQVVfeXFMTkY3QVA1ZFJmNUlIZGE1Z3dLQjJST1Z3QzAzdklGU2xaRnN1RDkzRkotbS01OWFzR2Q1LXJnVkE2WXhzWVc0RU95c3g5eEdFeDhyWTgycEV5MlcwT0hLR1R4aGl1Y25IQUcxLUFFQXdqVlgySQ?oc=5"
+  },
+  {
+   "q": "chronic_reg",
+   "t": "내년 12∼26세 여성 HPV 무료접종…질병청 예산 1조5천억원 - 연합뉴스",
+   "s": "연합뉴스",
+   "su": "https://www.yna.co.kr",
+   "d": "2026-12-03",
+   "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0cnhaR3YzanBYcmVjcENZbGNDWFF1MmFrOUEwNzZYOF84NTJOOWQyUUdBQ0VPNEVIVUg5LUhoeXVDMFl5amVjR0FYN015MDFPMWVoNzZxSDlDZ03SAWBBVV95cUxPUndLZnN5NGFfZ0pOcGZlVEJYY0RtS1VINEU1eE0wLXphSWplSnhGRUJiN0FBVXJXUmRKQl9vRlJHcWtQRG1neF9nTzJiZ1h2V25FU2RaZklhZHAtMWVmRnI?oc=5"
   },
   {
    "q": "chronic_reg",
@@ -3055,155 +3199,17 @@
    "su": "http://m.dailymedipharm.com",
    "d": "2026-12-01",
    "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSeVZObWZueUkwNmRTYTZ3SFpFZUxFdjlwQ2xtbVVDeDl3dW80Zkl2TmtkRTVWTkRZZUNKbEowOUg0WUZET3lBQnFkUmlYc0xQazl4ckJWcjBObkFNOVZvUDBnSUQ3Wmw4ZXBhc0NB?oc=5"
-  },
-  {
-   "q": "council",
-   "t": "물리치료사연대 \"도수치료 관리급여 독소조항 그대로…철회하라\" - 의협신문",
-   "s": "의협신문",
-   "su": "https://www.doctorsnews.co.kr",
-   "d": "2026-12-01",
-   "l": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxMG1KaW0yS3o0TkhWRzhBeFpsR0RvSjJPN3pGWmtKYUFPaW9QVUFsV3diNlhVQ25RTkVjd1k3XzdRdmxfUlJ6cUhlUkhjNUJPd1dmZnJ2YlI5amR2SUR0eDhnNVlyZ3B0clVoeXVVdUlKUQ?oc=5"
-  },
-  {
-   "q": "premium",
-   "t": "Oscar Health, Piper Sandler 콘퍼런스서 ACA 전략과 2027년 전망 제시 - Investing.com 한국어",
-   "s": "Investing.com 한국어",
-   "su": "https://kr.investing.com",
-   "d": "2026-12-01",
-   "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tMXFOc25wcU5pMVdnZ0ZFdmZOMTFBVi1xakJmX2FneUZRVXFfZmRRbTRkbDN2c00tYUdyNm9yQVN5azlBZnllYnVaNmxoRUJVTHVqQ1JLRUR2dDRXMzlqdmJ6dzBZbGVabWRSLUR1OA?oc=5"
-  },
-  {
-   "q": "kna",
-   "t": "\"간호 연구를 현장과 정책으로\" 대한간호학회 첫 학술대회 - 메디칼업저버",
-   "s": "메디칼업저버",
-   "su": "https://www.monews.co.kr",
-   "d": "2026-12-01",
-   "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YTDFWVnE3cEJ1MDltNkROMnM0OEh1ekJGYWpOamluMHEtOEh0YmZDU05mSDZ4QjVSVThDRzRva25tTHRCb1M2eHVsLVlCa3NydGRtbFhWZEExOFNTVGluTUJ3SHpoOENjTjhF?oc=5"
-  },
-  {
-   "q": "fee",
-   "t": "삼성전자, 내년 메모리 공급난 지속…HBM 가격 150% 인상 전망 - 엠에스투데이",
-   "s": "엠에스투데이",
-   "su": "https://www.mstoday.co.kr",
-   "d": "2026-12-01",
-   "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJcjZaNFoyQVk4REwySnVHYUl3VUxhU0FMWFNVeGNPekJjclNNcmlPSWpvcGpaXzY1RmM3d0RiNUVfWkJtQkZRUG1OWEtsLTVSX05yYThlN3BQOWJmNVM4N3czVHdOeElvV3F6eNIBcEFVX3lxTE1zY2huWHlrWnRNV3BDN091SEY5MTF4cjBmSEw3SjR4ZEZrMy1UMlVJRG8tLXVtYWF6eEZiRncwUDBMNXp6YlJfZjlLUGowLVV6T2l1SGhmVG11NDZtdnduMFlfMHNpQm9Ic3hGVngydmU?oc=5"
-  },
-  {
-   "q": "mohw",
-   "t": "임강섭 복지부 첫 제약바이오산업과장, 퇴직 4개월 만 김앤장 합류 - 히트뉴스",
-   "s": "히트뉴스",
-   "su": "https://www.hitnews.co.kr",
-   "d": "2026-12-01",
-   "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqRHFoVkhZMGxwX3pHM2ZMajFvZXp1S2JkSmd1Ry1ydFVnLUR4c1hPWEFPcGZrRlZqMDZ5M3NMcFM3Q1loTl90TE5GSUNiUjN6eFhSNWpRNFBCOVVqM2pWaUNXZjBCTFJoVUh3?oc=5"
-  },
-  {
-   "q": "mohw",
-   "t": "희귀·중증난치질환자 136만 명, 12월 1일부터 건보 본인부담 10%→7% - https://www.medicalworldnews.co.kr/",
-   "s": "https://www.medicalworldnews.co.kr/",
-   "su": "https://medicalworldnews.co.kr",
-   "d": "2026-12-01",
-   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzemRrdWdJYXJOWGZlZ1RrSmJfenJ3djJZVmpaMFF2YjZnR3lUUmMyblpoYTBkSk9EeTM3TEUzTmRmeEZ3WkFYLWd4VHBFUlJ3VHFPU2lLWkJxSy1XVWdYX3pzeEZtLUppY2owTGR1QVNjX0ZGQlA4elJR?oc=5"
-  },
-  {
-   "q": "premium",
-   "t": "국회는 부정행위를 예방하고 엄중히 처벌할 것을 요구한다. - Vietnam.vn",
-   "s": "Vietnam.vn",
-   "su": "https://www.vietnam.vn",
-   "d": "2026-12-01",
-   "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZVhzZ0d4ZkJRQnZVVFduU05BZnhkX21hMnlrWjdpMURWdjE2b2kzRnVWRXFTaDJLaVRyTVZlamJzNlV1Qk5Sc2ZncC1odEhya0Z0b3hiNjJISkVpSTQya1plM3FxVEZ5VDBId0pWUDJfNHVOZjZ5UnJQY2RXU1VYM1dvczMxYUVZMUxOaEZn?oc=5"
-  },
-  {
-   "q": "mohw",
-   "t": "국산 면역항암 CAR-T치료제 급여 적용…희귀·난치질환 본인부담 7%로 인하 - DongA Science",
-   "s": "DongA Science",
-   "su": "https://www.dongascience.com",
-   "d": "2026-12-01",
-   "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBMXFoc1lBZUc0R2xvUXlWLXFUb2NYQm45QnBnMG5vZVV1N1JtbW5BbVg1UEY0bFdJYWp5QjktY3ZNS3M2YnlnODlTS0RySnRqS1diMQ?oc=5"
-  },
-  {
-   "q": "kma",
-   "t": "간협 한의사 X-ray 사용 지지 성명에 간무협ㆍ의사단체 협공 - 의약뉴스",
-   "s": "의약뉴스",
-   "su": "https://www.newsmp.com",
-   "d": "2026-12-01",
-   "l": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBldll6TEtrdHVjc0RRSXdLM0U1REV5ZGE1WVFtNXJ0M3hoMEE3WE1KOFd1THNCckZkMl9QVVZiSUhTVTUtQXBwUGxpdUE0OUE4elJVZUpoWWJhWTI4QV9RN0lOQWFEVjhM?oc=5"
-  },
-  {
-   "q": "kna",
-   "t": "대한간호협회, ‘간호인력지원센터’ 대국민 광고 개시 - 메드월드뉴스",
-   "s": "메드월드뉴스",
-   "su": "https://www.medworld.co.kr",
-   "d": "2026-12-01",
-   "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IXzQ2VXprWlVTalo0T1JKdWNnV1NGX2ExZ3Rsblh3VUI4WVI0Ty1WM0hrWkMwMURhZmZZUmtWNGt2VUpCS2JJZ3NiRjZwWGJ1ems0Q3h1cjlXMUhpTk9jcUhZTjZMR0lnZkVJY2p3?oc=5"
-  },
-  {
-   "q": "notice",
-   "t": "검체검사 위·수탁 제도 개편 관련 온라인 설명회 자료 게시 (질의응답 추가)",
-   "s": "건강보험심사평가원",
-   "su": "https://www.hira.or.kr",
-   "d": "2026-12-01",
-   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12387&pageIndex=1&pageIndex2=1"
-  },
-  {
-   "q": "notice",
-   "t": "[보건복지부 공고 제2026 – 929호] 「중증근육성희귀질환 전문요양병원 건강보험 시범사업」 참여기관 선정 결과 안내",
-   "s": "건강보험심사평가원",
-   "su": "https://www.hira.or.kr",
-   "d": "2026-12-01",
-   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12386&pageIndex=1&pageIndex2=1"
-  },
-  {
-   "q": "notice",
-   "t": "[치료재료] 고시 제2026-245호「치료재료 급여.비급여 목록 및 급여상한금액표」 일부개정",
-   "s": "건강보험심사평가원",
-   "su": "https://www.hira.or.kr",
-   "d": "2026-12-01",
-   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12385&pageIndex=1&pageIndex2=1"
-  },
-  {
-   "q": "notice",
-   "t": "[행위 및 치료재료] 고시 제2026-247호 「요양급여의 적용기준 및 방법에 관한 세부사항」 일부개정",
-   "s": "건강보험심사평가원",
-   "su": "https://www.hira.or.kr",
-   "d": "2026-12-01",
-   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12384&pageIndex=1&pageIndex2=1"
-  },
-  {
-   "q": "notice",
-   "t": "[행위 및 치료재료] 고시 제2026-246호 「선별급여 지정 및 실시 등에 관한 기준」 일부개정",
-   "s": "건강보험심사평가원",
-   "su": "https://www.hira.or.kr",
-   "d": "2026-12-01",
-   "l": "https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100&brdScnBltNo=4&brdBltNo=12383&pageIndex=1&pageIndex2=1"
-  },
-  {
-   "q": "reform",
-   "t": "임강섭 전 보건복지부 과장, 김앤장 고문으로 활동 - 병원신문",
-   "s": "병원신문",
-   "su": "https://www.khanews.com",
-   "d": "2026-12-01",
-   "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Wb2ZEVHJ4OGdadDZCNEFOQnRSckRkcmkzQ1Q4dWRNYkExZHBuRGxVUmwtRkg3RGNMSklGNkE2YkpvOUtKZWxPWWdNZjNmVGJzSGNaYTBubWJzSkoyUW1DdDNXY3NEdHU4Mmc?oc=5"
-  },
-  {
-   "q": "mohw",
-   "t": "임강섭 전 복지부 제약바이오산업과장, 김앤장 합류 - 의협신문",
-   "s": "의협신문",
-   "su": "https://www.doctorsnews.co.kr",
-   "d": "2026-12-01",
-   "l": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZOXlEZFRMV0ZGNnlPaFJQNVNrTkZGMHdmd0h6TUF3c2VTZHRuVWxLak83UWhnX3NCSjVoOXU3d0tEQXA3cC1Ebm9sVlFWejZsenVpLXlWbkpDdG5CZ01xQ2RNRjBReS1oX3RJc19XSlphQQ?oc=5"
-  },
-  {
-   "q": "mohw",
-   "t": "희귀·중증난치질환자 136만 명, 12월부터 병원비 부담 줄어든다 - 브랜드경제신문",
-   "s": "브랜드경제신문",
-   "su": "http://knpp.co.kr",
-   "d": "2026-12-01",
-   "l": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1lRk5zVUc3aGsyemtwclpKaHNjM2NWQ1hHdHJBQ2tvUUx6UmEzc0gwNUE4TGstWWZBeXlVd04zVjF2Um8?oc=5"
   }
  ],
- "updatedAt": "2026-12-13T01:25:39.904Z",
+ "updatedAt": "2026-12-14T01:19:54.241Z",
  "source": "auto",
  "queries": 38,
- "failed": 0,
- "errors": []
+ "failed": 9,
+ "errors": [
+  "[복지부] 보도자료 → fetch failed",
+  "[복지부] 보도설명·해명 → fetch failed",
+  "[복지부] 공지사항 → fetch failed",
+  "[복지부] 훈령·예규·고시·지침 → fetch failed",
+  "[복지부] 법률·시행령·시행규칙 공포 → fetch failed"
+ ]
 }
