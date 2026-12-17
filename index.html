@@ -1,4 +1,4 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="monitor-repo" content="hey-n-y/health-policy-monitor"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}html.gate body>*:not(#gate){visibility:hidden}#gate{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:#f3f5fa;visibility:visible}</style><script>document.documentElement.classList.add("gate")</script></head><body>
 <title>[웰체크] 국가정책·제도 모니터링</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -394,7 +394,7 @@ table.matrix th.svc,table.matrix td.svc{background:var(--accent-soft)}
 .nbox{background:var(--panel);border:1px solid var(--line);border-radius:8px;display:flex;flex-direction:column;min-width:0}
 .nbox h3{margin:0;font-size:13.5px;padding:9px 14px;background:var(--soft);border-radius:8px 8px 0 0;display:flex;justify-content:space-between;gap:8px;align-items:center}
 .nbox h3 a{font-weight:500;font-size:12px;color:var(--accent);text-decoration:none}
-.nbox ul{list-style:none;margin:0;padding:4px 0}
+.nbox ul{list-style:none;margin:0;padding:4px 0;max-height:440px;overflow-y:auto}
 .nbox li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:8px;padding:6px 14px;font-size:13px;line-height:1.45}
 .nbox li span{font-family:var(--font-mono);font-size:11.5px;color:var(--muted);padding-top:1px}
 .nbox li a{text-decoration:none}
@@ -487,6 +487,7 @@ table.matrix th.svc,table.matrix td.svc{background:var(--accent-soft)}
 <div class="page" data-page="dashboard">
   <p class="purpose">국가사업·의료 법령·건강보험 제도 변경을 분석해 <b>웰체크 서비스 적용 영향</b>과 <b>현장 의료기관 영향</b>을 함께 보고, 시행 전에 준비할 대응 방향을 정리합니다.</p>
   <div class="mstrip" id="mohwStrip"></div>
+  <div class="mstrip" id="srcStrip" hidden></div>
 
   <section aria-labelledby="h-time">
     <h2 id="h-time">시행 일정 <small>오늘 기준 D-day · 확정과 예정을 구분</small></h2>
@@ -711,7 +712,7 @@ table.matrix th.svc,table.matrix td.svc{background:var(--accent-soft)}
 <!-- ===== 페이지: 실무 정보 ===== -->
 <div class="page" data-page="notices" hidden>
   <h2 class="ptitle">실무 정보</h2>
-  <p class="purpose">보건복지부 · 건강보험심사평가원 · 국민건강보험공단 공지사항 (채용 공고·이벤트 제외). 고시 개정, 행정해석, 수가파일, 지급 일정처럼 현장 실무에 바로 쓰이는 안내입니다.</p>
+  <p class="purpose">보건복지부 · 건강보험심사평가원 · 국민건강보험공단 · 한국보건의료정보원 공지사항과 대한의사협회 ‘건강보험 고시 및 지침 안내’ (채용 공고·이벤트 제외). 고시 개정, 행정해석, 수가파일, 지급 일정처럼 현장 실무에 바로 쓰이는 안내입니다.</p>
   <section aria-labelledby="h-notice">
     <h2 id="h-notice">기관별 최근 공지 <button type="button" class="chip" id="noticeAll">뉴스 피드에서 전체 보기</button></h2>
     <div class="notices" id="notices"></div>
@@ -773,7 +774,7 @@ table.matrix th.svc,table.matrix td.svc{background:var(--accent-soft)}
   <h2 class="ptitle">팩트체크</h2>
   <p class="purpose">보도에 나온 수치와 주장을 정부·공단·심평원 발표, 고시 원문과 대조한 결과입니다. <b>최종 검증 기준은 보건복지부 사이트에 올라온 원문</b>입니다. ‘기준 상이’는 보도마다 다른 기준(점수·금액 등)을 써서 숫자가 달라 보이는 경우입니다.</p>
   <section aria-labelledby="h-mcov">
-    <h2 id="h-mcov">보건복지부 사이트 점검 현황 <small id="mcovMeta">매일 09:00 게시판별로 지난번 읽은 글까지 이어 읽어 누락 여부 확인</small></h2>
+    <h2 id="h-mcov">보건복지부·기관 게시판 점검 현황 <small id="mcovMeta">매일 09:00 게시판별로 지난번 읽은 글까지 이어 읽어 누락 여부 확인</small></h2>
     <div class="tbl"><table>
       <thead><tr><th style="width:24%">게시판</th><th style="width:18%">마지막 점검</th><th style="width:16%">읽은 범위</th><th style="width:14%">최신 글</th><th>상태</th></tr></thead>
       <tbody id="mcov"></tbody>
@@ -843,7 +844,9 @@ const WATCHES = [{
     "「검체검사 위탁에 관한 기준」 개정안 행정예고(11.16, 의견 12.6까지) · 계약현황 신고 11.23~12.18 (1월 청구는 12.31까지 신고 필수)",
     "11.30 확인: 분석·관리료 세부 고시는 아직 없음 (11.26~27 나온 청구방법 고시 제2026-241호는 고가약 특정내역 MT072 개정으로 무관)",
     "12.4 고시 제2026-252호(상대가치점수, 2027.1.1): 검체검사 점수 인하만 있고 분석·관리료는 없음 (별지 전 시트·질의응답 확인)",
-    "🆕 12.8 심평원 수가파일('27.1.1, 의협 ‘건강보험 고시 및 지침 안내’ 게시): 임상결과 분석·관리료 코드 B0002 신설(12.7 수정: 의원급만 단가), 위탁관리료·수탁검사료 산정코드 4번째 자리 A/B 신설, 기존 Z 삭제. ‘위·수탁 개편 고시 발령 이전’ 우선 제공 파일 — 고시 후 수정·재공지 예정"
+    "🆕 12.8 심평원 수가파일('27.1.1, 의협 ‘건강보험 고시 및 지침 안내’ 게시): 임상결과 분석·관리료 코드 B0002 신설(12.7 수정: 의원급만 단가), 위탁관리료·수탁검사료 산정코드 4번째 자리 A/B 신설, 기존 Z 삭제. ‘위·수탁 개편 고시 발령 이전’ 우선 제공 파일 — 고시 후 수정·재공지 예정",
+    "12.11 심평원 공지(12411): 「검체검사 위탁에 관한 기준」 개정(안) 세부사항·추가 안내 — ‘12월 중 고시 예정’",
+    "12.17 확인: 위·수탁 개편 고시 아직 없음. 같은 날 나온 고시 제2026-260호는 제252호 제1장 제1절 오기 정정"
   ],
   todo:"아직 미확정: 복지부 위·수탁 개편 고시(발령 전) · B0002 대상 상병·공유체계 요건·산정 횟수 기준 · 수탁기관 질관리 평가 지표"
 },{
@@ -861,7 +864,8 @@ const WATCHES = [{
     "시행규칙안: 초진 같은 시·도, 처방 7일(1회 30일), 반기 진료의 30% 이내, 의사 월평균 500건",
     "12.7 복지부 보도설명: 시행규칙·행정처분 규칙은 규제합리화위·법제처 심사 남음, ‘비대면진료 실시 및 관리 고시’(11.10 행정예고)도 확정 전 — 12.11 규제합리화위 심사",
     "12.10 의협 정례브리핑: 초진 처방 7일 유지·‘이력 근거 30일 예외’ 삭제 요구, 완화 시 회원과 비대면진료 참여 여부 재검토 경고",
-    "12.11 확인: 비대면 수가 고시·심평원 수가파일·청구 안내 모두 아직 없음 (의협 고시 안내 게시판에도 없음). 현행 시범사업 지침은 10.30 개정본(11.1 시행)"
+    "12.11 확인: 비대면 수가 고시·심평원 수가파일·청구 안내 모두 아직 없음 (의협 고시 안내 게시판에도 없음). 현행 시범사업 지침은 10.30 개정본(11.1 시행)",
+    "12.17 확인: 비대면 진찰료 고시·코드 아직 없음 (복지부 고시 게시판·심평원·의협). 심평원 수가파일 안내(12397)는 ‘가8-2 관련 수가’와 ‘시범사업 수가코드 일체’를 추후 공지로 표시"
   ],
   todo:"건정심·고시가 나오면 확인할 것: 관리료 폐지 의결 여부와 시행일 · 청구코드/특정내역 기재 방법 · 본인부담 변화 · 약국 조제료 가산 · 신설 수가(협진·자문 등) 여부 · 시행규칙 확정본(처방일수·건수 한도)"
 }];
@@ -907,7 +911,7 @@ const catName = k => (CATS.find(c=>c.k===(LEGACY[k]||k))||{name:k}).name;
 
 const TIERS = {
   gov:   {label:"공식기관", names:["보건복지부","보건복지부(고시·지침)","대한민국 정책브리핑","국민건강보험공단","건강보험심사평가원","국토교통부","국회","식품의약품안전처","질병관리청","한국보건의료정보원"], dom:[/\.go\.kr/,/khis\.kr/,/korea\.kr/,/nhis\.or\.kr/,/hira\.or\.kr/,/assembly/]},
-  assoc: {label:"협회·기관지", names:["의협신문","병원신문","간호사신문","약사공론","치의신보","한의신문","의사신문"], dom:[/kha\.or\.kr/,/kma\.org/,/koreanurse/,/kpanet/,/doctorsnews/,/khanews/,/nursenews/,/kpanews/,/dailydental/,/akomnews/,/doctorstimes/]},
+  assoc: {label:"협회·기관지", names:["대한의사협회(고시·지침 안내)","의협신문","병원신문","간호사신문","약사공론","치의신보","한의신문","의사신문"], dom:[/kha\.or\.kr/,/kma\.org/,/koreanurse/,/kpanet/,/doctorsnews/,/khanews/,/nursenews/,/kpanews/,/dailydental/,/akomnews/,/doctorstimes/]},
   major: {label:"주요 언론", names:["연합뉴스","연합뉴스TV","뉴스1","뉴시스","중앙일보","조선일보","Chosunbiz","동아일보","한겨레","경향신문","서울경제","서울경제TV","매일경제","한국경제","한경매거진","SBS","SBS Biz","KBS","MBC 뉴스","YTN","서울신문","머니투데이","이투데이","아시아경제","파이낸셜뉴스","헤럴드경제","국민일보","세계일보","전자신문","쿠키뉴스","더팩트","노컷뉴스","오마이뉴스"], dom:[]},
   trade: {label:"전문지", names:["청년의사","데일리메디","MEDI:GATE NEWS","메디게이트뉴스","메디칼타임즈","메디파나뉴스","데일리팜","약업신문","히트뉴스","의학신문","메디칼업저버","라포르시안","의약뉴스","팜뉴스","메디포뉴스","후생신보","메디컬투데이","한국의약통신","팍스메디컬뉴스","경기메디뉴스","데일리메디팜","뉴스더보이스헬스케어","코리아헬스로그","메디소비자뉴스","헬스경향","매경헬스","의료&복지뉴스","보험신보","보험저널","팜이데일리","의약일보"], dom:[]},
 };
@@ -1128,7 +1132,13 @@ const todayStr = () => { const d=new Date(), p=n=>String(n).padStart(2,"0"); ret
 
 function planErr(e){
   const code = e && e.code;
-  notice(code==="permission_denied"||code==="not_granted" ? "저장할 권한이 없습니다. 아티팩트 소유자에게 편집 권한을 요청해 주세요."
+  notice(code==="need_github" ? "지금은 보기 전용입니다. 고치려면 ‘기획·준비 관리’ 맨 위에서 GitHub 연결을 먼저 해 주세요."
+    : code==="gh_token" ? "GitHub 토큰이 맞지 않거나 만료됐습니다. 토큰을 다시 만들어 연결해 주세요."
+    : code==="gh_forbidden" ? "이 GitHub 계정에는 저장소 쓰기 권한이 없습니다. 저장소 관리자에게 공동작업자(Collaborator) 추가를 요청하거나, 토큰에 public_repo 권한이 있는지 확인해 주세요."
+    : code==="gh_conflict" ? "다른 사람이 동시에 저장하고 있어 저장하지 못했습니다. 잠시 후 다시 시도해 주세요."
+    : code==="gh_repo" ? "GitHub Pages 주소에서 열었을 때만 저장할 수 있습니다."
+    : code==="gh_store" ? "이 브라우저에 연결 정보를 저장할 수 없습니다(저장 공간 차단)."
+    : code==="permission_denied"||code==="not_granted" ? "저장할 권한이 없습니다. 아티팩트 소유자에게 편집 권한을 요청해 주세요."
     : code==="quota_exceeded"||code==="quota_or_state" ? "저장 공간이 가득 찼습니다. 오래된 항목이나 파일을 정리해 주세요."
     : `저장하지 못했습니다 (${errText(e)}). 잠시 후 다시 시도해 주세요.`);
 }
@@ -2014,6 +2024,9 @@ const BADGE = {gov:["b-gov","공식확인"],cross:["b-cross","교차확인"],sin
 
 // ---------- state ----------
 let items = [], brief = null, updatedAt = null;
+let feedMeta = null;                       // {collector, sources, alerts} — 기관 게시판별 수집 상태
+const NEED_COLLECTOR = "2026-12-17";       // 이 화면이 기대하는 수집기(scripts/collect.mjs) 버전. 수집기를 고치면 두 곳을 함께 올린다
+const feedMetaOf = d => d ? {collector:d.collector||"", sources:d.sources||null, alerts:d.alerts||[]} : null;
 let view = "date", catSel = "", termSel = "";
 const $ = id => document.getElementById(id);
 const esc = s => String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -2059,14 +2072,35 @@ function chronicCat(cat, title){
   const hits = [reg&&"chronic_reg", pc&&"chronic_pc", fee&&"chronic"].filter(Boolean);
   return hits.length===1 ? hits[0] : "chronic_etc";   // 둘 이상 섞인 제목·판단 불가는 '미분류'로 (억지로 붙이지 않음)
 }
+// 기관 원문은 글 번호로 구분한다(scripts/collect.mjs 의 docKey 와 같은 기준). 제목이 같은 다른 고시가 서로 덮지 않게.
+function docKey(l){
+  const m = /^https?:\/\/(?:www\.)?((?:[\w-]+\.)*(?:mohw\.go\.kr|lawmaking\.go\.kr|law\.go\.kr|hira\.or\.kr|nhis\.or\.kr|khis\.kr|kma\.org))(\/[^?#]*)/.exec(String(l||""));
+  if (!m) return "";
+  const id = /[?&](?:list_no|brdBltNo|articleNo|nnidx|MST)=(\d+)/.exec(l);
+  return id ? `${m[1]}${m[2]}#${id[1]}` : `${m[1]}${m[2]}`;
+}
+const OFFICIAL_DAYS = 60, NEWS_KEEP = 400;
+// 보관 한도: 뉴스는 최신 400건, 기관 원문은 건수와 무관하게 60일. maxBytes 를 주면 오래된 뉴스부터 줄여 맞춘다.
+function capItems(list, maxBytes){
+  const since = new Date(Date.now()-OFFICIAL_DAYS*864e5).toISOString().slice(0,10);
+  let off = list.filter(it=>docKey(it.l) && it.d>=since), news = list.filter(it=>!docKey(it.l)).slice(0,NEWS_KEEP);
+  const size = a => new TextEncoder().encode(JSON.stringify(a.map(it=>({q:it.cat,t:it.title,s:it.s,su:it.su,d:it.d,l:it.l})))).length;
+  if (maxBytes){
+    while (news.length>100 && size(off)+size(news)>maxBytes) news = news.slice(0, Math.floor(news.length*0.9));
+    while (off.length && size(off)+size(news)>maxBytes) off = off.slice(0, Math.floor(off.length*0.9));
+  }
+  return off.concat(news).sort((a,b)=>b.d.localeCompare(a.d));
+}
 function normalize(raw){
-  const seen = new Map();
+  const seen = new Map(), ids = new Set();
   for (const r of raw||[]){
     const s = r.s||"";
     const title = cleanTitle(r.t, s);
-    const key = title.replace(/\s+/g,"");
+    const flat = title.replace(/\s+/g,""), dk = docKey(r.l), key = dk || flat;
     if (!title || seen.has(key)) continue;
-    seen.set(key, {id:key.slice(0,60), cat:chronicCat(LEGACY[r.q]||r.q, title), title, s, su:r.su||"", d:r.d||"", l:r.l||"", tier:tierOf(s, r.su)});
+    let id = flat.slice(0,60); if (ids.has(id)) id += "#" + (dk.split("#")[1] || seen.size);
+    ids.add(id);
+    seen.set(key, {id, cat:chronicCat(LEGACY[r.q]||r.q, title), title, s, su:r.su||"", d:r.d||"", l:r.l||"", tier:tierOf(s, r.su)});
   }
   const list = [...seen.values()].sort((a,b)=>b.d.localeCompare(a.d));
   crossCheck(list);
@@ -2248,6 +2282,28 @@ function renderMohwStrip(){
       : `<b>보건복지부 게시판 ${h.bad.length}곳 점검 이상</b><span>${h.bad.map(([k,b])=>esc(b.name)+(b.gap?" (누락 의심)":" (읽기 실패)")).join(", ")} · 해당 게시판을 직접 확인하세요.</span><a href="#factcheck">점검 현황 →</a>`;
   if (nf){ nf.textContent = h.state==="ok" ? "" : "!"; nf.title = h.state==="ok" ? "" : "복지부 점검 이상"; }
 }
+// 복지부 외 기관 게시판(심평원·공단·보건의료정보원·의협) 수집 상태
+function renderSrcStrip(){
+  const el = $("srcStrip"); if (!el) return;
+  if (!updatedAt){ el.hidden = true; return; }
+  el.hidden = false;
+  const src = feedMeta && feedMeta.sources ? Object.values(feedMeta.sources) : [];
+  const old = !feedMeta || !feedMeta.collector || feedMeta.collector < NEED_COLLECTOR;
+  const bad = src.filter(b=>!b.ok || b.gap), other = ((feedMeta&&feedMeta.alerts)||[]).filter(a=>!a.startsWith("["));
+  el.className = "mstrip" + (old || bad.length || other.length ? " warn" : "");
+  el.innerHTML = old
+    ? `<b>수집기가 옛 버전입니다</b><span>의협 고시 안내 등 일부 게시판이 수집되지 않거나 글이 빠질 수 있습니다. 저장소에 새 scripts/collect.mjs 를 올린 뒤 ‘뉴스 수집’을 한 번 실행해 주세요.</span>`
+    : bad.length || other.length
+      ? `<b>기관 공지 수집 이상</b><span>${bad.map(b=>esc(b.name)+(b.ok?" (누락 의심)":` (읽기 실패${b.okAt?" · 마지막 성공 "+esc(fmtTime(b.okAt)):""})`)).concat(other.map(esc)).join(", ")} · 다음 수집 때 빠진 구간부터 다시 읽습니다.</span><a href="#factcheck">점검 현황 →</a>`
+      : `<b>기관 공지 수집 정상</b><span>${src.map(b=>esc(b.name.split(" ")[0])).filter((x,i,a)=>a.indexOf(x)===i).join(" · ")} · 새 글 ${src.reduce((n,b)=>n+(b.added||0),0)}건</span><a href="#notices">실무 정보 →</a>`;
+}
+function renderSrcCoverage(){
+  const tb = $("mcov"); if (!tb || !feedMeta || !feedMeta.sources) return;
+  tb.insertAdjacentHTML("beforeend", Object.values(feedMeta.sources).map(b=>{
+    const st = !b.ok ? `<span class="mv bad">읽기 실패</span> ${esc(b.err||"")}` : b.gap ? `<span class="mv bad">누락 의심</span> 다음 수집 때 다시 읽음` : `<span class="mv ok">정상</span> 새 글 ${b.added}건${b.dropped?` · 채용·이벤트 제외 ${b.dropped}건`:""}`;
+    return `<tr><td><a href="${esc(safeUrl(b.url))}" target="_blank" rel="noopener">${esc(b.name)} ↗</a></td><td>${esc(fmtTime(b.checkedAt))}</td><td>${b.pages}쪽 · ${b.scanned}건</td><td>${esc(b.newest||"-")}</td><td>${st}</td></tr>`;
+  }).join(""));
+}
 function renderMohwCoverage(){
   const tb = $("mcov"); if (!tb) return;
   if (!mohw || !mohw.boards){ tb.innerHTML = `<tr><td colspan="5">아직 점검 기록이 없습니다. GitHub 자동 수집(매일 09:00)이 처음 실행되면 채워집니다.</td></tr>`; $("mcovMeta").textContent = "점검 기록 없음"; return; }
@@ -2293,7 +2349,7 @@ document.addEventListener("click", e=>{
   renderMohwAll();
 });
 document.addEventListener("change", e=>{ if (e.target && e.target.id==="mBoardSel") renderMohwAll(); });
-function renderMohwAllViews(){ renderMohwStrip(); renderMohwCoverage(); renderMohwVerify(); renderMohwAll(); renderFacts(); }
+function renderMohwAllViews(){ renderMohwStrip(); renderSrcStrip(); renderMohwCoverage(); renderSrcCoverage(); renderMohwVerify(); renderMohwAll(); renderFacts(); }
 
 function renderFacts(){
   $("facts").innerHTML = FACTS.map(f=>{
@@ -2311,7 +2367,9 @@ function renderBrief(){
   }
   $("briefMeta").textContent = `${brief.by==="claude-session"?"Claude 검증 요약":"새로고침 자동 요약"} · ${fmtTime(brief.updatedAt)}`;
   const byId = new Map(items.map(i=>[i.id,i]));
-  box.innerHTML = brief.points.map(p=>{
+  const bAge = Math.floor((Date.now() - new Date(brief.updatedAt)) / 864e5);
+  const bOld = bAge > 7 ? `<div class="notice" style="grid-column:1/-1">이 요약은 <b>${bAge}일 전</b>(${esc(fmtTime(brief.updatedAt))}) 내용입니다. 그 뒤 바뀐 내용은 반영돼 있지 않으니 아래 최신 목록과 대시보드를 확인하세요.</div>` : "";
+  box.innerHTML = bOld + brief.points.map(p=>{
     const [cls,label] = BADGE[p.status]||BADGE.single;
     const refs = (p.refs||[]).map(r=>{
       if (typeof r==="string"){ const it=byId.get(r); return it?[it.s,it.l]:null; }
@@ -2386,13 +2444,14 @@ const NOTICE_ORGS = [
   {s:"건강보험심사평가원", board:"https://www.hira.or.kr/bbsDummy.do?pgmid=HIRAA020002000100"},
   {s:"국민건강보험공단", board:"https://www.nhis.or.kr/nhis/together/wbhaea01000m01.do"},
   {s:"한국보건의료정보원", board:"https://www.khis.kr/board.es?mid=a10301000000&bid=0001"},
+  {s:"대한의사협회(고시·지침 안내)", board:"https://www.kma.org/notice/sub16.asp"},
 ];
 function renderNotices(){
   const box = $("notices"); if (!box) return;
   const all = items.filter(it=>it.cat==="notice" && !/당첨자|이벤트|경품|공모전|당선작|대학수학능력|수능|채용|합격자/.test(it.title));
   const recent = new Date(Date.now()-3*864e5).toISOString().slice(0,10);
   box.innerHTML = NOTICE_ORGS.map(o=>{
-    const list = all.filter(it=>it.s===o.s).sort((a,b)=>b.d.localeCompare(a.d)).slice(0,15);
+    const list = all.filter(it=>it.s===o.s).sort((a,b)=>b.d.localeCompare(a.d)).slice(0,30);
     return `<div class="nbox"><h3>${esc(o.s)}<a href="${esc(o.board)}" target="_blank" rel="noopener">게시판 ↗</a></h3>
       ${list.length ? `<ul>${list.map(it=>`<li class="${it.d>=recent?"new":""}"><span>${esc(it.d)}</span><a href="${esc(safeUrl(it.l))}" target="_blank" rel="noopener">${esc(it.title)}</a></li>`).join("")}</ul>`
         : `<ul><li><span></span><span>아직 수집된 공지가 없습니다. 다음 수집 때 채워집니다.</span></li></ul>`}
@@ -2449,30 +2508,261 @@ function startPlanning(dbx){
   sub("events", a=>{ events=a; });
   sub("releases", a=>{ releases=a; });
 }
-// 공개 페이지용: localStorage에 저장하는 작은 저장소 (db와 같은 호출 방식)
-function localPlanDb(){
-  const KEY = "wellcheck-planning-v1";
-  let store = {}; try{ store = JSON.parse(localStorage.getItem(KEY)||"{}") || {}; }catch(e){ store = {}; }
+// 공개 페이지용: GitHub 저장소의 data/planning.json 을 팀 공용 저장소로 쓴다 (db와 같은 호출 방식).
+// 보기: 누구나(공개 페이지의 data/planning.json). 저장: 저장소 쓰기 권한이 있는 GitHub 계정의 토큰을 연결한 사람만.
+// 저장할 때마다 최신 파일을 다시 읽어 그 위에 변경을 적용하므로, 여러 사람이 고쳐도 서로 덮어쓰지 않는다.
+const OLD_LOCAL_KEY = "wellcheck-planning-v1";
+function githubPlanDb(){
+  const TOKEN_KEY = "wellcheck-gh-token", FILE = "data/planning.json", COLS = ["plans","posts","events","releases"];
+  const repo = repoInfo();
+  let data = {}, sha = null, login = "", lastText = null;
   const subs = [];
-  const persist = () => { try{ localStorage.setItem(KEY, JSON.stringify(store)); }catch(e){ notice("이 브라우저에 저장할 수 없습니다(저장 공간 차단 또는 부족)."); } };
-  // shared: 저장소의 data/edu.json 으로 함께 배포되는 게시물·항목(읽기 전용 원본). 이 브라우저에서 고치면 여기 저장된 사본이 우선한다.
-  let shared = {};
-  const hidden = col => ((store.__hidden||{})[col]||[]);
-  const merged = col => { const m = {...(shared[col]||{}), ...(store[col]||{})}; hidden(col).forEach(id=>delete m[id]); return m; };
+  const tokenOf = () => { try{ return localStorage.getItem(TOKEN_KEY)||""; }catch(e){ return ""; } };
+  const ghHeaders = tok => ({Accept:"application/vnd.github+json", Authorization:`Bearer ${tok}`, "X-GitHub-Api-Version":"2022-11-28"});
+  const api = (path, opt={}) => fetch(`https://api.github.com/repos/${repo.owner}/${repo.repo}${path}`, {...opt, cache:"no-store", headers:{...ghHeaders(tokenOf()), ...(opt.headers||{})}});
+  const b64dec = s => new TextDecoder().decode(Uint8Array.from(atob(String(s||"").replace(/\s/g,"")), c=>c.charCodeAt(0)));
+  const b64enc = s => { const b = new TextEncoder().encode(s); let out = ""; for (let i=0;i<b.length;i+=0x8000) out += String.fromCharCode.apply(null, b.subarray(i,i+0x8000)); return btoa(out); };
+  const norm = j => { const o = {}; COLS.forEach(c=>{ o[c] = (j && j[c] && typeof j[c]==="object" && !Array.isArray(j[c])) ? j[c] : {}; }); return o; };
+  const parse = text => { try{ return norm(JSON.parse(text||"{}")); }catch(e){ return norm({}); } };
+  const snap = col => { const m = data[col]||{}; const docs = Object.keys(m).map(id=>({id, exists:true, data:()=>m[id]})); return {docs, size:docs.length, empty:!docs.length}; };
   const fire = () => subs.forEach(s=>setTimeout(()=>s.fn(snap(s.col)),0));
-  const snap = col => { const m = merged(col); const docs = Object.keys(m).map(id=>({id, exists:true, data:()=>m[id]})); return {docs, size:docs.length, empty:!docs.length}; };
-  const uid = () => "l" + Date.now().toString(36) + Math.random().toString(36).slice(2,7);
+  const accept = text => { if (text===lastText) return; lastText = text; data = parse(text); fire(); };
+  const ghErr = st => ({code: st===401 ? "gh_token" : (st===403||st===404) ? "gh_forbidden" : "gh_"+st});
+
+  async function readApi(){
+    const r = await api(`/contents/${FILE}`);
+    if (r.status===404){ sha = null; return "{}"; }
+    if (!r.ok) throw ghErr(r.status);
+    const j = await r.json(); sha = j.sha; return b64dec(j.content);
+  }
+  async function readPublic(){
+    const r = await fetch(`${FILE}?ts=${Date.now()}`, {cache:"no-store"});
+    if (r.status===404) return "{}";
+    if (!r.ok) throw {code:"load_"+r.status};
+    return r.text();
+  }
+  async function load(){
+    try{ accept(tokenOf() && repo ? await readApi() : await readPublic()); return true; }
+    catch(e){
+      if (e && e.code==="gh_token"){ disconnect(); notice("GitHub 연결이 만료됐습니다. 기획·준비 관리 맨 위에서 다시 연결해 주세요."); }
+      try{ accept(await readPublic()); }catch(_){ if (lastText===null) notice("공용 기획 데이터(data/planning.json)를 불러오지 못했습니다."); }
+      return false;
+    }
+  }
+  // 저장: 최신본을 읽어 변경을 적용하고 올린다. 그 사이 다른 사람이 저장했으면(409/422) 다시 읽어 재시도.
+  async function commit(mutate, msg){
+    if (!repo) throw {code:"gh_repo"};
+    if (!tokenOf()) throw {code:"need_github"};
+    for (let i=0; i<4; i++){
+      const cur = parse(await readApi());
+      mutate(cur);
+      const text = JSON.stringify({updatedAt:new Date().toISOString(), ...cur}, null, 1) + "\n";
+      const r = await api(`/contents/${FILE}`, {method:"PUT", headers:{"Content-Type":"application/json"},
+        body: JSON.stringify({message: msg + (login?` (${login})`:""), content: b64enc(text), ...(sha?{sha}:{})})});
+      if (r.ok){ const j = await r.json(); sha = j.content && j.content.sha; accept(text); return; }
+      if (r.status===409 || r.status===422) continue;
+      throw ghErr(r.status);
+    }
+    throw {code:"gh_conflict"};
+  }
+  let chain = Promise.resolve();
+  const serial = fn => { const p = chain.then(fn); chain = p.catch(()=>{}); return p; };
+  const clone = d => JSON.parse(JSON.stringify(d));
+  const uid = () => "g" + Date.now().toString(36) + Math.random().toString(36).slice(2,7);
   const doc = (col, id) => ({ id,
-    set: async d => { (store[col] ||= {})[id] = JSON.parse(JSON.stringify(d)); persist(); fire(); },
-    update: async d => { const base = (store[col]||{})[id] || (hidden(col).includes(id) ? null : (shared[col]||{})[id]); if (!base) throw {code:"invalid_argument"}; (store[col] ||= {})[id] = {...base, ...JSON.parse(JSON.stringify(d))}; persist(); fire(); },
-    delete: async () => { if (store[col]) delete store[col][id]; if ((shared[col]||{})[id]){ const h=(store.__hidden ||= {}); (h[col] ||= []).includes(id) || h[col].push(id); } persist(); fire(); } });
-  return { loadShared: obj => { shared = (obj && typeof obj==="object") ? obj : {}; fire(); },
+    set: d => serial(()=>commit(cur=>{ cur[col][id] = clone(d); }, `기획 저장: ${col}/${id}`)),
+    update: d => serial(()=>commit(cur=>{ if (!cur[col][id]) throw {code:"invalid_argument"}; cur[col][id] = {...cur[col][id], ...clone(d)}; }, `기획 수정: ${col}/${id}`)),
+    delete: () => serial(()=>commit(cur=>{ delete cur[col][id]; }, `기획 삭제: ${col}/${id}`)) });
+
+  async function verify(tok){
+    const u = await fetch("https://api.github.com/user", {cache:"no-store", headers:ghHeaders(tok)});
+    if (!u.ok) throw {code:"gh_token"};
+    const who = (await u.json()).login || "";
+    const r = await fetch(`https://api.github.com/repos/${repo.owner}/${repo.repo}`, {cache:"no-store", headers:ghHeaders(tok)});
+    if (!r.ok) throw {code:"gh_forbidden"};
+    const j = await r.json();
+    if (j.permissions && j.permissions.push === false) throw {code:"gh_forbidden"};
+    return who;
+  }
+  async function connect(tok){
+    tok = String(tok||"").trim();
+    if (!repo) throw {code:"gh_repo"};
+    if (!tok) throw {code:"gh_token"};
+    login = await verify(tok);
+    try{ localStorage.setItem(TOKEN_KEY, tok); }catch(e){ throw {code:"gh_store"}; }
+    planUid = login; lastText = null; await load();
+  }
+  function disconnect(){ try{ localStorage.removeItem(TOKEN_KEY); }catch(e){} login = ""; planUid = null; sha = null; }
+  // 예전 방식(브라우저에만 저장)으로 쓰던 내용을 공용 파일로 옮긴다. 이미 있는 id는 건드리지 않는다.
+  function oldLocal(){ try{ const s = JSON.parse(localStorage.getItem(OLD_LOCAL_KEY)||"{}")||{}; const n = COLS.reduce((a,c)=>a+Object.keys(s[c]||{}).length,0); return n ? {store:s, n} : null; }catch(e){ return null; } }
+  async function importLocal(){
+    const o = oldLocal(); if (!o) return 0;
+    await serial(()=>commit(cur=>{ COLS.forEach(c=>Object.entries(o.store[c]||{}).forEach(([id,d])=>{ if (!cur[c][id]) cur[c][id] = clone(d); })); }, `이 브라우저에 있던 기획 내용 ${o.n}건 올리기`));
+    try{ localStorage.setItem(OLD_LOCAL_KEY+"-uploaded", localStorage.getItem(OLD_LOCAL_KEY)); localStorage.removeItem(OLD_LOCAL_KEY); }catch(e){}
+    return o.n;
+  }
+  async function init(){
+    const tok = tokenOf();
+    if (tok && repo){ try{ login = await verify(tok); planUid = login; }catch(e){ if (e.code==="gh_token"||e.code==="gh_forbidden"){ disconnect(); notice("저장된 GitHub 연결이 더 이상 유효하지 않습니다. 기획·준비 관리 맨 위에서 다시 연결해 주세요."); } } }
+    await load();
+  }
+  return {
+    init, load, connect, disconnect, importLocal, oldLocal,
+    info: () => ({repo, connected: !!tokenOf(), login}),
     collection: col => ({
-    doc: id => doc(col, id || uid()),
-    add: async d => { const r = doc(col, uid()); await r.set(d); return r; },
-    onSnapshot: fn => { const s={col, fn}; subs.push(s); setTimeout(()=>fn(snap(col)),0); return ()=>{ const i=subs.indexOf(s); if (i>=0) subs.splice(i,1); }; } }) };
+      doc: id => doc(col, id || uid()),
+      add: async d => { const r = doc(col, uid()); await r.set(d); return r; },
+      onSnapshot: fn => { const s={col, fn}; subs.push(s); if (lastText!==null) setTimeout(()=>fn(snap(col)),0); return ()=>{ const i=subs.indexOf(s); if (i>=0) subs.splice(i,1); }; } }) };
 }
-if (STATIC_MODE){ const pg=document.querySelector('.page[data-page="planning"] .purpose'); if (pg) pg.insertAdjacentHTML("afterend", `<div class="notice">공개 페이지에서는 기획·준비 관리 내용이 <b>지금 쓰는 이 브라우저에만</b> 저장되고 다른 사람과 공유되지 않습니다(저장소에 함께 올린 교육 게시물은 모두에게 보입니다). 팀과 함께 쓰려면 사내 Claude 아티팩트를 이용하세요. 교육자료 파일 첨부는 링크로만 가능합니다.</div>`); }
+let ghDb = null;
+function renderGhBar(){
+  const bar = $("ghBar"); if (!bar || !ghDb) return;
+  const s = ghDb.info();
+  const repoTxt = s.repo ? `${s.repo.owner}/${s.repo.repo}` : "";
+  const old = ghDb.oldLocal();
+  if (!s.repo){
+    bar.innerHTML = `기획·준비 관리는 GitHub 저장소(data/planning.json)에 저장되어 팀이 함께 봅니다. <b>GitHub Pages 주소에서 열었을 때만</b> 저장할 수 있습니다.`;
+  } else if (s.connected){
+    bar.innerHTML = `✅ <b>GitHub 연결됨${s.login?`: ${esc(s.login)}`:""}</b> · 저장하면 <b>${esc(repoTxt)}</b> 저장소의 data/planning.json에 바로 기록되어 페이지를 여는 모든 사람에게 보입니다(공개 페이지 반영은 1~2분).
+      <button type="button" class="linkbtn" data-gh="off">연결 해제</button>
+      ${old?`<div style="margin-top:6px">이 브라우저에만 저장돼 있던 예전 기획 내용이 <b>${old.n}건</b> 있습니다. <button type="button" class="btn" data-gh="import">공용으로 올리기</button></div>`:""}`;
+  } else {
+    bar.innerHTML = `👀 <b>보기 전용</b> · 기획·준비 관리 내용은 팀 공용(저장소의 data/planning.json)이라 누구나 같은 내용을 봅니다. 고치려면 저장소 쓰기 권한이 있는 GitHub 계정으로 연결하세요.
+      <div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap;align-items:center">
+        <input id="ghToken" type="password" autocomplete="off" placeholder="GitHub 토큰 붙여넣기" style="flex:1;min-width:220px;padding:6px 8px;border:1px solid var(--line,#ccd);border-radius:6px">
+        <button type="button" class="btn" data-gh="on">GitHub 연결</button></div>
+      <details style="margin-top:6px"><summary>토큰 만드는 방법</summary>
+        <ol style="margin:6px 0 0 18px;padding:0">
+          <li>저장소 관리자(${esc(s.repo.owner)})가 <b>Settings → Collaborators</b>에서 내 GitHub 계정을 공동작업자로 추가합니다(관리자 본인은 생략).</li>
+          <li>GitHub에 로그인한 상태로 <a href="https://github.com/settings/tokens/new?scopes=public_repo&description=wellcheck-monitor" target="_blank" rel="noopener">토큰 만들기(classic)</a>를 열고, <b>public_repo</b>만 체크된 상태로 만료일을 정한 뒤 <b>Generate token</b>을 누릅니다.</li>
+          <li>나온 토큰(ghp_로 시작)을 위 칸에 붙여넣고 <b>GitHub 연결</b>을 누릅니다. 토큰은 이 브라우저에만 저장되고, GitHub 외 다른 곳으로 보내지 않습니다.</li>
+        </ol>
+        <div class="muted" style="margin-top:4px">공용 PC에서는 다 쓴 뒤 ‘연결 해제’를 눌러 주세요.</div></details>`;
+  }
+}
+if (STATIC_MODE){
+  const pg = document.querySelector('.page[data-page="planning"] .purpose');
+  if (pg) pg.insertAdjacentHTML("afterend", `<div class="notice" id="ghBar"></div><div class="muted" style="margin:-4px 0 10px">공개 페이지에서는 교육자료 파일 첨부는 링크로만 가능합니다.</div>`);
+  const bar = $("ghBar");
+  if (bar) bar.addEventListener("click", async ev => {
+    const b = ev.target.closest("[data-gh]"); if (!b || !ghDb) return;
+    const act = b.dataset.gh; b.disabled = true;
+    try{
+      if (act==="on"){ status("GitHub 연결 확인 중…"); await ghDb.connect(($("ghToken")||{}).value); notice(""); status("GitHub에 연결했습니다. 이제 저장하면 팀 모두에게 보입니다"); }
+      else if (act==="off"){ ghDb.disconnect(); status("GitHub 연결을 해제했습니다(보기 전용)"); }
+      else if (act==="import"){ status("예전 기획 내용을 올리는 중…"); const n = await ghDb.importLocal(); status(`예전 기획 내용 ${n}건을 공용으로 올렸습니다`); }
+    }catch(e){ planErr(e); }
+    finally{ b.disabled = false; renderGhBar(); }
+  });
+}
+
+// ---------- 공개 페이지 입장 비밀번호 (화면 가리기용 — 저장소가 공개라 데이터 파일 자체는 누구나 열 수 있음) ----------
+// 비밀번호는 data/access.json 에 해시(PBKDF2)로만 저장. 변경은 저장소 관리자(Admin) 권한 GitHub 계정만.
+const GATE_FILE = "data/access.json", GATE_KEY = "wellcheck-gate", GATE_ITER = 150000;
+let gateCfg = null, gateCanClose = false;
+const hexOf = b => [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("");
+async function pwHash(pw, salt, iter){
+  const k = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveBits"]);
+  return hexOf(await crypto.subtle.deriveBits({name:"PBKDF2", hash:"SHA-256", salt:new TextEncoder().encode(salt), iterations:iter||GATE_ITER}, k, 256));
+}
+function gateOpen(){ document.documentElement.classList.remove("gate"); const g = $("gate"); if (g) g.remove(); }
+function gateShow(mode, msg){
+  let g = $("gate");
+  if (!g){ g = document.createElement("div"); g.id = "gate"; document.body.appendChild(g); }
+  const r = repoInfo();
+  const field = (id, ph, type) => `<input id="${id}" type="${type||"password"}" autocomplete="off" placeholder="${ph}" style="width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #cfd6e4;border-radius:8px;font-size:15px;margin-top:8px">`;
+  const box = inner => `<div style="width:min(420px,92vw);background:#fff;border-radius:14px;box-shadow:0 10px 40px rgba(20,30,60,.18);padding:26px 24px">
+      <div style="font-weight:700;font-size:18px;margin-bottom:4px">[웰체크] 국가정책·제도 모니터링</div>${inner}
+      <div id="gateMsg" style="min-height:18px;margin-top:10px;font-size:13px;color:#c0392b">${msg?esc(msg):""}</div></div>`;
+  const savedTok = (()=>{ try{ return !!localStorage.getItem("wellcheck-gh-token"); }catch(e){ return false; } })();
+  let html;
+  if (mode==="login"){
+    html = box(`<div style="color:#667;font-size:13.5px;margin-bottom:6px">팀 전용 페이지입니다. 입장 비밀번호를 입력해 주세요.</div>
+      ${field("gatePw","비밀번호")}
+      <label style="display:flex;gap:6px;align-items:center;margin-top:10px;font-size:13px;color:#556"><input type="checkbox" id="gateRemember" checked> 이 브라우저에서 기억하기</label>
+      <button type="button" class="btn" data-gate="enter" style="width:100%;margin-top:12px;padding:10px">입장</button>
+      <div style="margin-top:12px;font-size:12.5px;text-align:right"><button type="button" class="linkbtn" data-gate="tochange">비밀번호 변경 (관리자)</button></div>`);
+  } else {
+    const setup = mode==="setup";
+    html = box(`<div style="color:#667;font-size:13.5px;margin-bottom:6px">${setup
+        ? "아직 입장 비밀번호가 정해지지 않았습니다. 저장소 관리자가 처음 비밀번호를 정해 주세요."
+        : "입장 비밀번호를 바꿉니다. 바꾸면 모든 사람이 새 비밀번호로 다시 들어와야 합니다."}</div>
+      <div style="font-size:12.5px;color:#556;margin-top:6px">관리자 확인: ${r?`<b>${esc(r.owner)}/${esc(r.repo)}</b> 저장소의 관리자(Admin) GitHub 토큰`:"GitHub Pages 주소에서만 가능"}${savedTok?" · 이 브라우저에 연결된 토큰이 있으면 비워 두어도 됩니다":""}</div>
+      ${field("gateTok", savedTok ? "GitHub 토큰 (비워 두면 연결된 토큰 사용)" : "GitHub 토큰 (ghp_…)")}
+      ${field("gateNew","새 비밀번호 (6자 이상)")}
+      ${field("gateNew2","새 비밀번호 확인")}
+      <button type="button" class="btn" data-gate="change" style="width:100%;margin-top:12px;padding:10px">${setup?"비밀번호 정하기":"비밀번호 바꾸기"}</button>
+      ${setup ? "" : `<div style="margin-top:12px;font-size:12.5px;text-align:right"><button type="button" class="linkbtn" data-gate="cancel">취소</button></div>`}`);
+  }
+  g.innerHTML = html;
+  const first = g.querySelector("input"); if (first) setTimeout(()=>first.focus(), 0);
+}
+async function gateChange(){
+  const msg = t => { const m = $("gateMsg"); if (m) m.textContent = t; };
+  const r = repoInfo(); if (!r){ msg("GitHub Pages 주소에서 열었을 때만 바꿀 수 있습니다."); return; }
+  let tok = ($("gateTok").value||"").trim(); if (!tok){ try{ tok = localStorage.getItem("wellcheck-gh-token")||""; }catch(e){} }
+  const p1 = $("gateNew").value, p2 = $("gateNew2").value;
+  if (!tok){ msg("관리자 GitHub 토큰을 넣어 주세요."); return; }
+  if (p1.length < 6){ msg("새 비밀번호는 6자 이상으로 정해 주세요."); return; }
+  if (p1 !== p2){ msg("새 비밀번호와 확인이 다릅니다."); return; }
+  msg("GitHub 관리자 확인 중…");
+  const H = {Accept:"application/vnd.github+json", Authorization:`Bearer ${tok}`, "X-GitHub-Api-Version":"2022-11-28"};
+  const base = `https://api.github.com/repos/${r.owner}/${r.repo}`;
+  try{
+    const rr = await fetch(base, {cache:"no-store", headers:H});
+    if (rr.status===401){ msg("GitHub 토큰이 맞지 않거나 만료됐습니다."); return; }
+    const rj = rr.ok ? await rr.json() : {};
+    if (!rj.permissions || !rj.permissions.admin){ msg("저장소 관리자(Admin) 계정의 토큰만 비밀번호를 바꿀 수 있습니다."); return; }
+    const salt = hexOf(crypto.getRandomValues(new Uint8Array(16)));
+    const cfg = {v:1, alg:"PBKDF2-SHA256", iter:GATE_ITER, salt, hash: await pwHash(p1, salt, GATE_ITER), updatedAt:new Date().toISOString()};
+    const cur = await fetch(`${base}/contents/${GATE_FILE}`, {cache:"no-store", headers:H});
+    const sha = cur.ok ? (await cur.json()).sha : null;
+    const text = JSON.stringify(cfg, null, 1) + "\n";
+    const b = new TextEncoder().encode(text); let bin = ""; b.forEach(x=>bin += String.fromCharCode(x));
+    const put = await fetch(`${base}/contents/${GATE_FILE}`, {method:"PUT", headers:{...H, "Content-Type":"application/json"},
+      body: JSON.stringify({message:"입장 비밀번호 변경", content:btoa(bin), ...(sha?{sha}:{})})});
+    if (!put.ok){ msg(`저장하지 못했습니다 (GitHub ${put.status}). 잠시 후 다시 시도해 주세요.`); return; }
+    gateCfg = cfg; try{ localStorage.setItem(GATE_KEY, cfg.hash); }catch(e){}
+    gateOpen(); status("입장 비밀번호를 바꿨습니다. 다른 사람 화면에는 1~2분 뒤부터 새 비밀번호가 적용됩니다");
+  }catch(e){ msg("GitHub에 연결하지 못했습니다. 네트워크를 확인해 주세요."); }
+}
+async function gateEnter(){
+  const msg = t => { const m = $("gateMsg"); if (m) m.textContent = t; };
+  const pw = $("gatePw").value; if (!pw){ msg("비밀번호를 입력해 주세요."); return; }
+  if (!gateCfg || !gateCfg.hash){ msg("비밀번호 설정을 불러오지 못했습니다. 새로고침해 주세요."); return; }
+  msg("확인 중…");
+  const h = await pwHash(pw, gateCfg.salt, gateCfg.iter);
+  if (h !== gateCfg.hash){ msg("비밀번호가 맞지 않습니다."); $("gatePw").select(); return; }
+  try{ if ($("gateRemember").checked) localStorage.setItem(GATE_KEY, h); else { localStorage.removeItem(GATE_KEY); sessionStorage.setItem(GATE_KEY, h); } }catch(e){}
+  gateOpen();
+}
+async function gateStart(){
+  let r = null;
+  try{ r = await fetch(`${GATE_FILE}?ts=${Date.now()}`, {cache:"no-store"}); }catch(e){}
+  if (r && r.status===404){ gateCfg = null; gateShow("setup"); return; }
+  if (!r || !r.ok){ gateShow("login", "비밀번호 설정을 불러오지 못했습니다. 잠시 후 새로고침해 주세요."); return; }
+  try{ gateCfg = await r.json(); }catch(e){ gateCfg = null; }
+  if (!gateCfg || !gateCfg.hash){ gateShow("setup"); return; }
+  let saved = ""; try{ saved = localStorage.getItem(GATE_KEY) || sessionStorage.getItem(GATE_KEY) || ""; }catch(e){}
+  if (saved === gateCfg.hash){ gateOpen(); return; }
+  gateShow("login");
+}
+if (STATIC_MODE){
+  document.addEventListener("click", ev => {
+    const b = ev.target.closest("[data-gate]"); if (!b) return;
+    const a = b.dataset.gate;
+    if (a==="enter") gateEnter();
+    else if (a==="change") gateChange();
+    else if (a==="tochange"){ gateCanClose = false; gateShow("change"); }
+    else if (a==="cancel"){ if (gateCanClose) gateOpen(); else gateShow("login"); }
+    else if (a==="open-change"){ gateCanClose = true; document.documentElement.classList.add("gate"); gateShow("change"); }
+  });
+  document.addEventListener("keydown", ev => { if (ev.key==="Enter" && ev.target && ev.target.id==="gatePw") gateEnter(); });
+  const nav = document.querySelector("nav.side");
+  if (nav) nav.insertAdjacentHTML("beforeend", `<button type="button" class="linkbtn" data-gate="open-change" style="margin:14px 12px 0;font-size:12.5px">🔒 입장 비밀번호 변경</button>`);
+  if (window.crypto && crypto.subtle) gateStart();
+  else gateShow("login", "이 브라우저에서는 비밀번호 확인을 할 수 없습니다(https 주소로 열어 주세요).");
+}
 
 // ---------- data: db ----------
 // 각 기능을 따로 연결한다. 하나가 늦거나 실패해도 나머지(특히 저장된 기사 표시)는 막히지 않게.
@@ -2510,7 +2800,7 @@ async function loadStatic(quiet){
       fetch(`data/mohw.json?ts=${Date.now()}`,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)
     ]);
     const changed = f.updatedAt !== updatedAt;
-    items = normalize(f.items||[]); updatedAt = f.updatedAt||null; if (b) brief = b;
+    items = normalize(f.items||[]); updatedAt = f.updatedAt||null; feedMeta = feedMetaOf(f); if (b) brief = b;
     setMohw(mo);
     setLastRun(updatedAt);
     setCap("db","ok",`${items.length}건`);
@@ -2536,10 +2826,13 @@ function openWorkflow(){
 }
 
 if (STATIC){
-  const ldb = localPlanDb();
-  startPlanning(ldb);   // 공개 페이지: 기획·준비 관리는 이 브라우저에 저장
-  // 함께 배포한 교육 게시물(data/edu.json)을 불러와 보여 준다. 파일이 없으면 조용히 넘어간다.
-  fetch(`data/edu.json?ts=${Date.now()}`,{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{ if (j) ldb.loadShared({posts:j.posts||{}, plans:j.plans||{}}); }).catch(()=>{});
+  // 공개 페이지: 기획·준비 관리는 GitHub 저장소의 data/planning.json 에 저장해 팀이 함께 본다
+  ghDb = githubPlanDb();
+  startPlanning(ghDb);
+  ghDb.init().finally(renderGhBar);
+  renderGhBar();
+  setInterval(()=>ghDb.load(), 60*1000);   // 다른 사람이 고친 내용을 1분마다 반영
+  window.addEventListener("focus", ()=>ghDb.load());
   CAP_LABEL.mcp = "새로 수집"; CAP_LABEL.sample = "자동 요약";
   setCap("mcp","ok", SCHEDULE_LABEL + " · 버튼은 관리자용");
   setCap("db","wait","불러오는 중"); setCap("sample","wait","확인 중");
@@ -2560,7 +2853,7 @@ if (STATIC){
       if (!snap.fromCache){ dbLoaded=true; clearTimeout(timer); }
       const d = snap.exists ? snap.data() : null;
       if (busy) return;                       // 수집 중에는 화면을 덮어쓰지 않음
-      items = normalize(d && d.items || []);
+      items = normalize(d && d.items || []); feedMeta = feedMetaOf(d);
       updatedAt = d && d.updatedAt || null;
       setLastRun(updatedAt);
       setCap("db", items.length?"ok":"wait", items.length?`${items.length}건`:(dbLoaded?"비어 있음":"불러오는 중"));
@@ -2626,10 +2919,11 @@ const PUBLIC_FEED = "https://hey-n-y.github.io/health-policy-monitor/data/feed.j
 async function fetchPublicNotices(){
   const opt = ()=>{ const o={cache:false}; if (typeof AbortSignal!=="undefined" && AbortSignal.timeout) o.signal=AbortSignal.timeout(45000); return o; };
   await mcp.callTool("host:claude_browser","navigate",{url:PUBLIC_FEED+"?ts="+Date.now()},opt());
-  const text = textOf(await mcp.callTool("host:claude_browser","get_page_text",{max_chars:400000},opt()));
+  const text = textOf(await mcp.callTool("host:claude_browser","get_page_text",{max_chars:2000000},opt()));
   const a = text.indexOf("{"), b = text.lastIndexOf("}");
   if (a<0 || b<a) throw {code:"bad_page", message:"공개 수집본을 읽지 못함"};
   const data = JSON.parse(text.slice(a,b+1));
+  feedMeta = feedMetaOf(data);
   // 공지·복지부 보도자료뿐 아니라 GitHub이 매일 모은 기사 전체를 합친다 (이 화면의 검색이 일부 실패해도 빠지지 않게)
   return (data.items||[]).filter(r=>r && r.t && r.l);
 }
@@ -2723,14 +3017,14 @@ $("refreshBtn").addEventListener("click", async ()=>{
   }catch(e){ errs.push(`[복지부 점검본] ${errText(e)}`); notice("보건복지부 게시판 점검본을 가져오지 못했습니다. 팩트체크 → 점검 현황에서 마지막 점검 시각을 확인하세요."); }
   if (!raw.length) return finish("새 기사를 가져오지 못했습니다", `검색 ${jobs.length}개가 모두 실패했습니다. 첫 오류: ${errs[0]||"결과 없음"}`);
   if (errs.length) console.warn("일부 검색 실패", errs);
-  // merge with previous, keep newest 400
+  // 이전 기록과 합치기: 뉴스 최신 400건 + 기관 원문 60일
   const prev = prevRaw;
   const mergedRaw = raw.concat(prev);
-  const merged = normalize(mergedRaw).slice(0,400);
+  const merged = capItems(normalize(mergedRaw), 225000);   // 저장소 한 문서 한도(256KB) 안으로
   const store = merged.map(it=>({q:it.cat,t:it.title,s:it.s,su:it.su,d:it.d,l:it.l}));
   const now = new Date().toISOString();
   items = merged; updatedAt = now; renderWatch(); renderNotices(); renderFeed();
-  try{ if (db) await db.doc("feed/latest").set({items:store, updatedAt:now, queries:jobs.length, failed, errors:errs.slice(0,5)}); setCap("db","ok",`${store.length}건`); }
+  try{ if (db) await db.doc("feed/latest").set({items:store, updatedAt:now, queries:jobs.length, failed, errors:errs.slice(0,5), ...(feedMeta||{})}); setCap("db","ok",`${store.length}건`); }
   catch(e){ notice("수집 결과를 저장하지 못했습니다(권한 또는 용량). 이 화면에만 표시됩니다."); }
   status(`요약 작성 중 · 기사 ${merged.length}건`);
   prog.style.width="92%";
