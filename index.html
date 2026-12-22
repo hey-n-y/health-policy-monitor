@@ -428,6 +428,10 @@ table.matrix th.svc,table.matrix td.svc{background:var(--accent-soft)}
 /* Watch banner */
 .watch{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--warn);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;margin-bottom:10px}
 .watch.hit{border-left-color:var(--bad);background:var(--bad-soft)}
+.wtopbar{border:1px solid var(--accent,#2f6bff);border-left-width:5px;background:var(--panel);border-radius:8px;padding:12px 16px;margin:0 0 10px;display:flex;flex-direction:column;gap:4px}
+.wtopbar b{font-size:15px}
+.wtopbar a{color:var(--ink);font-weight:600}
+.wtopbar span{color:var(--muted);font-size:12.5px}
 .watch .wtop{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .watch h3{margin:0;font-size:15.5px}
 .watch .known{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:6px 18px;font-size:13px;margin:0;padding:0;list-style:none}
@@ -486,6 +490,7 @@ table.matrix th.svc,table.matrix td.svc{background:var(--accent-soft)}
 <!-- ===== 페이지: 대시보드 ===== -->
 <div class="page" data-page="dashboard">
   <p class="purpose">국가사업·의료 법령·건강보험 제도 변경을 분석해 <b>웰체크 서비스 적용 영향</b>과 <b>현장 의료기관 영향</b>을 함께 보고, 시행 전에 준비할 대응 방향을 정리합니다.</p>
+  <div id="watchTop" role="status" hidden></div>
   <div class="mstrip" id="mohwStrip"></div>
   <div class="mstrip" id="srcStrip" hidden></div>
 
@@ -823,11 +828,30 @@ const CATS = [
   {k:"hira",  name:"심평원·청구",  q:["심평원 청구 심사","요양급여 청구 변경 2027"]},
   {k:"press",  name:"복지부 보도자료", q:[]},  // 정부 원문: 복지부 보도자료 게시판에서 직접 수집 (건정심 의결 등)
   {k:"notice", name:"실무 정보",   q:[]},  // 복지부·심평원·건보공단 공지사항 (검색어 없이 게시판에서 직접 수집)
-  {k:"watch", name:"고시 감시",    q:["임상결과 분석관리료 고시","검체검사 위수탁 고시 개정","검체검사 구분지급 고시","상대가치점수 고시 개정 검체검사","비대면진료 관리료 가산 폐지 건정심","비대면진료 수가 고시","비대면진료 청구 심평원"]},
+  {k:"watch", name:"고시 감시",    q:["임상결과 분석관리료 고시","검체검사 위수탁 고시 개정","검체검사 구분지급 고시","상대가치점수 고시 개정 검체검사","비대면진료 관리료 가산 폐지 건정심","비대면진료 수가 고시","비대면진료 청구 심평원","일차의료 만성질환관리 시범사업 환자관리료","일차의료 만성질환관리 시범사업 연장"]},
 ];
 
 // ---------- 고시 감시 목록 (사용자 요청 2026-11-19) ----------
+// top:true  → 자동 감지된 정부·협회 공지를 대시보드 맨 위에 띄움 (언론 기사는 아래 고시 감시 칸에만)
+// alert     → 원문을 확인한 자료. 대시보드 맨 위에 띄움 {d:"날짜", t:"한 줄 내용", l:"원문 주소"}
 const WATCHES = [{
+  id:"ib-care-fee",
+  title:"환자관리료 IB023~IB025 (일차의료 만성질환관리 시범사업) 2027년 변경 여부",
+  since:"2026-12-22",
+  top:true,
+  alert:null,
+  match:["환자관리료","일차의료 만성질환","만관제","만성질환 통합관리료","만성질환 통합관리 수가","시범사업수가","시범사업 수가"],
+  trigger:/고시|지침|수가|연장|종료|개정|본사업|공고|안내/,
+  known:[
+    "일차의료 만성질환관리 사업의 시범사업 수가. 전화·메신저 등 비대면으로 이루어지지만 비대면진료 본사업(비대면 진찰료)과는 별개 제도",
+    "현행(지침 2025.12, 2026년 의원 단가 95.6원): IB023 저위험 118.31점 11,310원 · IB024 중위험 124.54점 11,910원 · IB025 고위험 136.99점 13,100원, 월 1회·연 12회, 본인부담 20%",
+    "현행 지침 질의응답 11번: 비대면으로 환자관리를 한 경우 ‘비대면진료 시범사업’ 진찰료·관리료와 동시 산정 불가",
+    "12.18 심평원 비대면 수가파일(12427, 고시 제2026-262호): IB023~IB025 없음",
+    "12.21 심평원 시범사업수가 1차 공지(12431): 일차의료 만성질환관리 시범사업은 ‘추후공지예정’",
+    "12.22 확인: 2027년 변경·연장 공지 아직 없음"
+  ],
+  todo:"고시가 나오면 확인할 것: 시범사업 연장 여부와 기간 · 코드 유지 여부 · 점수와 2027년 금액(의원 단가 96.5원) · 비대면 진찰료와 동시 산정 기준 · 횟수·본인부담·청구 특정내역(S012)"
+},{
   id:"consign-cond",
   title:"검체검사 위·수탁 조건부 보상 고시 (위탁기관 ‘임상결과 분석·관리료’)",
   since:"2026-11-19",
@@ -853,6 +877,7 @@ const WATCHES = [{
   id:"telemed-fee",
   title:"비대면진료 본사업 수가·청구코드 (관리료 30% 가산 폐지 건정심·고시)",
   since:"2026-11-19",
+  alert:{d:"2026-12-17", t:"비대면 진찰료 고시 제2026-262호 발령 (2027.1.1 시행) — 의원 초진 BB154 219.82점 21,210원 · 재진 BB254 145.44점 14,030원 (단가 96.5원)", l:"https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1492994"},
   match:["비대면진료","비대면 진료","비대면"],
   trigger:/고시|행정예고|건정심|건강보험정책심의위원회|의결|수가|관리료|가산|청구|코드|산정/,
   known:[
@@ -860,14 +885,16 @@ const WATCHES = [{
     "현행: 진찰료·조제료 + 시범사업 관리료 30% 가산",
     "✅ 11.27 제21차 건정심 의결(복지부 보도자료): 일률 30% 가산 삭제, 야간·공휴·토요·소아 가산 적용(중복 가능), 의원 ‘초·재진 비대면 진찰료’·약국 ‘비대면 약제비’, 같은 기관 월 최대 2회, 2027.1 시행 — 남은 것: 연내 고시 원문·청구코드",
     "폐지 시 연 약 120억원 절감 (의료기관 107억 · 약국 13억)",
-    "신설 수가·새 청구코드는 아직 보도 없음",
+
     "시행규칙안: 초진 같은 시·도, 처방 7일(1회 30일), 반기 진료의 30% 이내, 의사 월평균 500건",
     "12.7 복지부 보도설명: 시행규칙·행정처분 규칙은 규제합리화위·법제처 심사 남음, ‘비대면진료 실시 및 관리 고시’(11.10 행정예고)도 확정 전 — 12.11 규제합리화위 심사",
     "12.10 의협 정례브리핑: 초진 처방 7일 유지·‘이력 근거 30일 예외’ 삭제 요구, 완화 시 회원과 비대면진료 참여 여부 재검토 경고",
     "12.11 확인: 비대면 수가 고시·심평원 수가파일·청구 안내 모두 아직 없음 (의협 고시 안내 게시판에도 없음). 현행 시범사업 지침은 10.30 개정본(11.1 시행)",
-    "12.17 확인: 비대면 진찰료 고시·코드 아직 없음 (복지부 고시 게시판·심평원·의협). 심평원 수가파일 안내(12397)는 ‘가8-2 관련 수가’와 ‘시범사업 수가코드 일체’를 추후 공지로 표시"
+    "✅ 12.17 고시 제2026-262호(비대면진료 수가 신설, 2027.1.1 시행) · 12.18 심평원 수가파일(12427): 의원 초진 BB154 219.82점 21,210원, 재진 BB254 145.44점 14,030원 (단가 96.5원). 심평원은 ‘최종 확정 전 우선 안내’로 표시",
+    "12.20 복지부 보도자료: 6개월 내 같은 기관·같은 증상 대면진료 환자는 처방일수 제한 없음, 초진은 7일 이내(환자별 연 1회 30일 이내), 6개월 계도기간",
+    "비대면진료 실시 안내(2026.12) 14쪽: 해당 의료기관 기준 월 2회까지 급여, 초과 시 본인부담 100%"
   ],
-  todo:"건정심·고시가 나오면 확인할 것: 관리료 폐지 의결 여부와 시행일 · 청구코드/특정내역 기재 방법 · 본인부담 변화 · 약국 조제료 가산 · 신설 수가(협진·자문 등) 여부 · 시행규칙 확정본(처방일수·건수 한도)"
+  todo:"남은 확인: 2026.12.24~12.31 진료분 청구 방법 · 본인부담 세부 · 청구 특정내역 기재 방법 · 시행규칙 확정본 · 심평원 2027.1.1 기준 전체판 수가파일"
 }];
 function watchHits(w){
   // 감지: 감시 시작일 이후, 주제어 + 고시·행정예고 등 결정 표현이 제목에 있는 보도/공지
@@ -880,10 +907,19 @@ function watchRelated(w){
   const hit = new Set(watchHits(w));
   return items.filter(it=>it.cat==="notice" && it.d>=from && !hit.has(it) && w.match.some(m=>it.title.includes(m)));
 }
+function renderWatchTop(){
+  const box=$("watchTop"); if(!box) return;
+  const rows = WATCHES.map(w=>{
+    const found = w.alert ? [{d:w.alert.d, s:"원문 확인함", title:w.alert.t, l:w.alert.l}] : w.top ? watchHits(w).filter(it=>it.tier==="gov"||it.tier==="assoc").slice(0,3) : [];
+    return found.length ? `<div class="wtopbar"><b>📢 새 자료: ${esc(w.title)}</b>${found.map(it=>`<div><a href="${esc(safeUrl(it.l))}" target="_blank" rel="noopener">${esc(it.title)} ↗</a> <span>${esc(it.d)} · ${esc(it.s)}${w.alert?"":" · 자동 감지, 원문 확인 필요"}</span></div>`).join("")}</div>` : "";
+  }).join("");
+  box.innerHTML = rows; box.hidden = !rows;
+}
 function renderWatch(){
+  renderWatchTop();
   $("watch").innerHTML = WATCHES.map(w=>{
     const hits = watchHits(w);
-    const state = hits.length ? `<span class="badge b-conflict">고시 관련 보도 감지 ${hits.length}건 · 원문 확인 필요</span>` : `<span class="badge b-single">대기 중 · 아직 고시 보도 없음</span>`;
+    const state = w.alert ? `<span class="badge b-gov">자료 나옴 · 원문 확인함 (${esc(w.alert.d)})</span>` : hits.length ? `<span class="badge b-conflict">고시 관련 보도 감지 ${hits.length}건 · 원문 확인 필요</span>` : `<span class="badge b-single">대기 중 · 아직 고시 보도 없음</span>`;
     return `<article class="watch${hits.length?" hit":""}">
       <div class="wtop">${state}<span class="cat">${w.since}부터 감시</span></div>
       <h3>${esc(w.title)}</h3>
@@ -2278,7 +2314,7 @@ function renderMohwStrip(){
   el.innerHTML = h.state==="ok"
     ? `<b>보건복지부 사이트 점검 정상</b><span>게시판 ${h.n}곳 · 마지막 점검 ${esc(fmtTime(mohw.updatedAt))} · 최근 3일 보건의료 관련 새 글 ${fresh}건</span><a href="#notices">복지부 전체 목록 →</a><a href="#factcheck">원문 대조 →</a>`
     : h.state==="stale"
-      ? `<b>보건복지부 사이트 점검이 ${Math.round(h.age)}시간 동안 없었습니다</b><span>자동 수집이 멈췄을 수 있습니다. GitHub Actions 실행 기록을 확인하세요.</span><a href="#factcheck">점검 현황 →</a>`
+      ? `<b>보건복지부 사이트 점검이 ${Math.round(h.age)}시간 동안 없었습니다</b><span>${STATIC ? "자동 수집이 멈췄을 수 있습니다. GitHub Actions 실행 기록을 확인하세요." : "이 화면의 저장본이 오래됐습니다. 오른쪽 위 ‘새로 수집’을 누르면 최신으로 바뀝니다."}</span><a href="#factcheck">점검 현황 →</a>`
       : `<b>보건복지부 게시판 ${h.bad.length}곳 점검 이상</b><span>${h.bad.map(([k,b])=>esc(b.name)+(b.gap?" (누락 의심)":" (읽기 실패)")).join(", ")} · 해당 게시판을 직접 확인하세요.</span><a href="#factcheck">점검 현황 →</a>`;
   if (nf){ nf.textContent = h.state==="ok" ? "" : "!"; nf.title = h.state==="ok" ? "" : "복지부 점검 이상"; }
 }
@@ -2292,7 +2328,7 @@ function renderSrcStrip(){
   const bad = src.filter(b=>!b.ok || b.gap), other = ((feedMeta&&feedMeta.alerts)||[]).filter(a=>!a.startsWith("["));
   el.className = "mstrip" + (old || bad.length || other.length ? " warn" : "");
   el.innerHTML = old
-    ? `<b>수집기가 옛 버전입니다</b><span>의협 고시 안내 등 일부 게시판이 수집되지 않거나 글이 빠질 수 있습니다. 저장소에 새 scripts/collect.mjs 를 올린 뒤 ‘뉴스 수집’을 한 번 실행해 주세요.</span>`
+    ? `<b>${STATIC ? "수집기가 옛 버전입니다" : "기관 공지 저장본을 다시 받아야 합니다"}</b><span>${STATIC ? "의협 고시 안내 등 일부 게시판이 수집되지 않거나 글이 빠질 수 있습니다. 저장소에 새 scripts/collect.mjs 를 올린 뒤 ‘뉴스 수집’을 한 번 실행해 주세요." : "기관 공지 저장본이 완전하지 않습니다. 오른쪽 위 ‘새로 수집’을 누르면 다시 받아 옵니다."}</span>`
     : bad.length || other.length
       ? `<b>기관 공지 수집 이상</b><span>${bad.map(b=>esc(b.name)+(b.ok?" (누락 의심)":` (읽기 실패${b.okAt?" · 마지막 성공 "+esc(fmtTime(b.okAt)):""})`)).concat(other.map(esc)).join(", ")} · 다음 수집 때 빠진 구간부터 다시 읽습니다.</span><a href="#factcheck">점검 현황 →</a>`
       : `<b>기관 공지 수집 정상</b><span>${src.map(b=>esc(b.name.split(" ")[0])).filter((x,i,a)=>a.indexOf(x)===i).join(" · ")} · 새 글 ${src.reduce((n,b)=>n+(b.added||0),0)}건</span><a href="#notices">실무 정보 →</a>`;
@@ -2916,6 +2952,15 @@ async function fetchQuery(q){
 }
 // GitHub Pages에 매일 올라가는 수집본 (복지부·심평원·건보공단 공지 포함)
 const PUBLIC_FEED = "https://hey-n-y.github.io/health-policy-monitor/data/feed.json";
+// GitHub에서 읽지 못한 게시판(의협 등)을 이 PC에서 30시간 안에 읽어 둔 기록이 있으면 그 상태를 유지한다
+function keepFresherSources(prev, next){
+  if (!prev || !prev.sources || !next || !next.sources) return next;
+  for (const [k,b] of Object.entries(next.sources)){
+    const p = prev.sources[k];
+    if (!b.ok && p && p.ok && Date.now()-new Date(p.okAt||0) < 30*36e5){ next.sources[k] = p; next.alerts = next.alerts.filter(a=>!a.includes(b.name)); }
+  }
+  return next;
+}
 async function fetchPublicNotices(){
   const opt = ()=>{ const o={cache:false}; if (typeof AbortSignal!=="undefined" && AbortSignal.timeout) o.signal=AbortSignal.timeout(45000); return o; };
   await mcp.callTool("host:claude_browser","navigate",{url:PUBLIC_FEED+"?ts="+Date.now()},opt());
@@ -2923,7 +2968,7 @@ async function fetchPublicNotices(){
   const a = text.indexOf("{"), b = text.lastIndexOf("}");
   if (a<0 || b<a) throw {code:"bad_page", message:"공개 수집본을 읽지 못함"};
   const data = JSON.parse(text.slice(a,b+1));
-  feedMeta = feedMetaOf(data);
+  feedMeta = keepFresherSources(feedMeta, feedMetaOf(data));
   // 공지·복지부 보도자료뿐 아니라 GitHub이 매일 모은 기사 전체를 합친다 (이 화면의 검색이 일부 실패해도 빠지지 않게)
   return (data.items||[]).filter(r=>r && r.t && r.l);
 }
@@ -2970,6 +3015,10 @@ ${JSON.stringify(top)}`;
   if (!out || !Array.isArray(out.points)) return null;
   return {points: out.points.slice(0,8).map(p=>({title:String(p.title||""),body:String(p.body||""),clinic:String(p.clinic||""),service:String(p.service||""),action:String(p.action||""),status:["gov","cross","single","conflict"].includes(p.status)?p.status:"single",cats:(p.cats||[]).map(String).slice(0,3),refs:(p.refs||[]).map(String).slice(0,4)})), updatedAt:new Date().toISOString(), by:"refresh"};
 }
+// 호출 한도에 걸리면 20초 간격으로 두 번 더 시도
+async function retryLimited(fn){
+  for (let i=0;;i++){ try{ return await fn(); }catch(e){ if (i>=2 || !e || e.code!=="rate_limited") throw e; await new Promise(r=>setTimeout(r,20000)); } }
+}
 const FATAL = new Set(["not_granted","consent_required","server_not_connected","not_in_manifest","capability_disabled","not_declared","cancelled"]);
 $("refreshBtn").addEventListener("click", async ()=>{
   if (busy) return;
@@ -2987,10 +3036,23 @@ $("refreshBtn").addEventListener("click", async ()=>{
   if (db){ try{ const snap = await withTimeout(db.doc("feed/latest").get(), 10000); if (snap && snap!=="__timeout__" && snap.exists){ const d=snap.data(); if (Array.isArray(d.items) && d.items.length>prevRaw.length) prevRaw=d.items; } }catch(e){} }
   const jobs = CATS.flatMap(c=>c.q.map(q=>({k:c.k,q})));
   const raw=[]; let done=0, failed=0; const errs=[];
+  // 3) 매일 수집본(기관 공지·복지부 점검본)을 검색보다 먼저 가져온다.
+  //    검색을 먼저 하면 호출 한도에 걸려 정작 이 두 가지를 못 받는다 (2026-12-18 장애 원인)
+  let gotPublic = false;
+  status("복지부 원문·기관 공지·매일 수집본 가져오는 중…");
+  try{ (await retryLimited(fetchPublicNotices)).forEach(r=>raw.push(r)); gotPublic = true; }
+  catch(e){ errs.push(`[공지] ${errText(e)}`); }
+  status("보건복지부 게시판 점검본 가져오는 중…");
+  try{
+    const mo = await retryLimited(fetchPublicMohw);
+    setMohw(mo); renderMohwAllViews();
+    if (db) await db.doc("feed/mohw").set(mo);
+  }catch(e){ errs.push(`[복지부 점검본] ${errText(e)}`); notice("보건복지부 게시판 점검본을 가져오지 못했습니다. 팩트체크 → 점검 현황에서 마지막 점검 시각을 확인하세요."); }
   for (const j of jobs){
     status(`검색 중 <b>${done+1}/${jobs.length}</b> · ${esc(catName(j.k))} “${esc(j.q)}”`);
     try{ (await fetchQuery(j.q)).forEach(r=>raw.push({...r,q:j.k})); }
     catch(e){
+      if (gotPublic && e && e.code==="rate_limited"){ errs.push(`검색 ${jobs.length-done}개 건너뜀(호출 한도) · 매일 수집본으로 대신함`); break; }
       failed++; errs.push(`${j.q} → ${errText(e)}`);
       if (e && FATAL.has(e.code)){
         setCap("mcp","bad","허용 안 됨/연결 안 됨 ("+e.code+")");
@@ -3003,18 +3065,7 @@ $("refreshBtn").addEventListener("click", async ()=>{
     }
     done++; prog.style.width = (done/jobs.length*85)+"%";
   }
-  // 3) 실무 정보(기관 공지): GitHub 자동 수집본에서 가져온다 (기관 게시판은 링크 추출이 필요해 GitHub 수집기가 담당)
-  status("복지부 원문·기관 공지·매일 수집본 가져오는 중…");
-  try{
-    const notes = await fetchPublicNotices();
-    notes.forEach(r=>raw.push(r));
-  }catch(e){ errs.push(`[공지] ${errText(e)}`); }
-  status("보건복지부 게시판 점검본 가져오는 중…");
-  try{
-    const mo = await fetchPublicMohw();
-    setMohw(mo); renderMohwAllViews();
-    if (db) await db.doc("feed/mohw").set(mo);
-  }catch(e){ errs.push(`[복지부 점검본] ${errText(e)}`); notice("보건복지부 게시판 점검본을 가져오지 못했습니다. 팩트체크 → 점검 현황에서 마지막 점검 시각을 확인하세요."); }
+
   if (!raw.length) return finish("새 기사를 가져오지 못했습니다", `검색 ${jobs.length}개가 모두 실패했습니다. 첫 오류: ${errs[0]||"결과 없음"}`);
   if (errs.length) console.warn("일부 검색 실패", errs);
   // 이전 기록과 합치기: 뉴스 최신 400건 + 기관 원문 60일
@@ -3038,7 +3089,7 @@ $("refreshBtn").addEventListener("click", async ()=>{
   }
   prog.style.width="100%"; setTimeout(()=>prog.style.width="0",800);
   setLastRun(now);
-  status(`수집 완료 · 검색 ${jobs.length-failed}/${jobs.length} 성공 · 새 기사 ${raw.length}건 · 보관 ${items.length}건`);
+  status(`수집 완료 · 검색 ${done-failed}/${jobs.length} 성공${done<jobs.length?" (나머지는 매일 수집본으로 대신함)":""} · 새 기사 ${raw.length}건 · 보관 ${items.length}건`);
   busy=false; btn.disabled=false; btn.classList.remove("busy");
 });
 })();

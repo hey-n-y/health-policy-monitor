@@ -154,7 +154,9 @@ const mohwId = (l) => (/list_no=(\d+)/.exec(l) || /MST=(\d+)/.exec(l) || /ogLmPp
 async function getHtml(url, tries = 3) {
   for (let i = 1; ; i++) {
     try {
-      const res = await fetch(url, { headers: { "User-Agent": BROWSER_UA }, signal: AbortSignal.timeout(30000) });
+      // 의협은 GitHub 서버에서 https 연결이 실패한다. 2번째 시도부터는 http 로도 읽어 본다 (공개 게시판 목록이라 보안 정보 없음)
+      const target = i > 1 && url.startsWith("https://www.kma.org/") ? url.replace("https:", "http:") : url;
+      const res = await fetch(target, { headers: { "User-Agent": BROWSER_UA }, signal: AbortSignal.timeout(30000) });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       return await res.text();
     } catch (e) {
@@ -193,7 +195,7 @@ async function scanBoard(b, { isKnown, cutoff, firstRun, maxPages, firstPages, r
     }
     info.gap = !b.onePage && !firstRun && !reached;
     info.ok = true;
-  } catch (e) { info.err = e.message; }
+  } catch (e) { info.err = e.message + (e.cause && (e.cause.code || e.cause.message) ? ` (${e.cause.code || e.cause.message})` : ""); }
   return { info, rows, fresh };
 }
 async function scanMohw(prevArchive) {
